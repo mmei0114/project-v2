@@ -1,0 +1,41 @@
+\section{Fixed endpoint estimation}
+\begin{frame}{PX-MCEM followed by joint Newton refinement}
+\begin{enumerate}
+\item Initialize at the first archived data-driven start. Use the existing Gibbs label step, conditional Student-$t$ MH and joint class-score refresh.
+\item Fit the weighted response regressions and update the auxiliary score covariance. Reduce the loading after each PX update.
+\item Once the warm phase stalls or reaches its budget, refine the mixture logits, fixed effects and identifiable loadings jointly by damped observed-likelihood Newton.
+\item Hold the returned parameters fixed while checking numerical accuracy and MCMC precision.
+\end{enumerate}
+\FN{Same observed mixture, rank and simulated data as the archived study. The Newton moments are quadrature approximations.}
+\end{frame}
+
+\begin{frame}{Regression and loading interact in the observed information}
+For subject $i$, write $s_i$ for its complete-data score and $H_i$ for its negative complete-data Hessian.
+\[
+g_i=E[s_i\mid y_i],\qquad
+I_{\mathrm{obs}}=\sum_i\left\{E[H_i\mid y_i]-
+\operatorname{Cov}(s_i\mid y_i)\right\}.
+\]
+For vectorized free loading coordinates, the design row is the retained part of $z_{it}\otimes u$. The complete-data $\beta$--$A$ block is $X_i^\mathsf T V_i B_i(u)$. Its observed counterpart additionally subtracts the posterior score cross-covariance.
+\FN{Fisher scores and the subjectwise Louis identity use both the class label and score as missing data.}
+\end{frame}
+
+\begin{frame}{A local chart handles rotational indeterminacy}
+\begin{itemize}
+\item Rotate the loading so its pivoted independent row block is lower triangular. Keep the $qr-r(r-1)/2$ free coordinates per class.
+\item Scale the observed information by the diagonal of complete information. Floor small or negative eigenvalues and bound the Newton direction.
+\item Backtrack the step and require observed ascent under independently checked Hermite and scrambled Sobol estimates.
+\item Keep the last accepted point if no further move clears the likelihood guard.
+\end{itemize}
+\FN{The optimization makes no change to the rank constraint or to the target likelihood.}
+\end{frame}
+
+\begin{frame}{Independent tests certify a fixed endpoint}
+\begin{enumerate}
+\item Higher-order Hermite and scrambled Sobol likelihoods agree. The identifiable score is small and the adjusted Louis information is positive definite.
+\item Two deterministic PX maps agree. Their covariance movement is below $0.015$, and their surrogate and observed likelihood gains are small.
+\item The conservative gap to the local numerical reference is at most $0.005$ nats per subject.
+\item Independent chains meet the original $\widehat R$, ESS and MCSE limits with the parameters fixed.
+\end{enumerate}
+\FN{The certificate concerns local numerical accuracy. The PX audit proposal and the subsequent MCMC samples leave the endpoint unchanged.}
+\end{frame}

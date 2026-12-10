@@ -1,0 +1,212 @@
+{
+  "rep": 0,
+  "seed": 2448805413,
+  "protocol_sha256": "f7a461ffa559ff798ecddae05792dcd4b057fff57fc09a58c3e7bc817a56e4a6",
+  "comparison": {
+    "joint": {
+      "linear_gain": 7.634866977335062,
+      "full_quadratic_prediction": 13.864903358212953,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": -19.41594474745216
+              },
+              {
+                "order": 7,
+                "gain": -19.420694788903347
+              }
+            ],
+            "margin": 0.02450008290237747,
+            "precision": true,
+            "consistent": false,
+            "confirmed_decrease": true
+          },
+          "guards": [],
+          "accepted": false,
+          "loading_movement": 0.377202794390887
+        },
+        {
+          "fraction": 0.5,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": 0.8345019375956326
+              },
+              {
+                "order": 7,
+                "gain": 0.8292168849002337
+              }
+            ],
+            "margin": 0.025570105390797834,
+            "precision": true,
+            "consistent": true,
+            "confirmed_decrease": false
+          },
+          "guards": [
+            {
+              "power": 8,
+              "gains": [
+                0.7911293808392657,
+                1.4122214122253354
+              ],
+              "margin": 1.2571840627721393,
+              "min_ess": [
+                25.674715775643698,
+                40.73658422853627
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 0.8345019375956326
+                },
+                {
+                  "order": 7,
+                  "gain": 0.8292168849002337
+                }
+              ],
+              "hermite_margin": 0.025570105390797834,
+              "cross_rule_difference": 0.5830045273251017,
+              "accepted": false
+            },
+            {
+              "power": 9,
+              "gains": [
+                0.26768806090331054,
+                0.3719755765523587
+              ],
+              "margin": 0.2235750312980963,
+              "min_ess": [
+                57.426954861896924,
+                78.7785593247266
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 0.8345019375956326
+                },
+                {
+                  "order": 7,
+                  "gain": 0.8292168849002337
+                }
+              ],
+              "hermite_margin": 0.025570105390797834,
+              "cross_rule_difference": 0.5615288239969232,
+              "accepted": false
+            },
+            {
+              "power": 10,
+              "gains": [
+                0.7828780415220535,
+                0.8333624863917066
+              ],
+              "margin": 0.11596888973930618,
+              "min_ess": [
+                112.83343316885856,
+                143.19267346343216
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 0.8345019375956326
+                },
+                {
+                  "order": 7,
+                  "gain": 0.8292168849002337
+                }
+              ],
+              "hermite_margin": 0.025570105390797834,
+              "cross_rule_difference": 0.04633884337818017,
+              "accepted": true
+            }
+          ],
+          "accepted": true,
+          "loading_movement": 0.18333560736039628
+        }
+      ]
+    },
+    "beta_loading_cross_zeroed": {
+      "linear_gain": 2.700536214457499,
+      "full_quadratic_prediction": 2.214302900232464,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": 1.738734660895716
+              },
+              {
+                "order": 7,
+                "gain": 1.7332308541244856
+              }
+            ],
+            "margin": 0.026007613542460603,
+            "precision": true,
+            "consistent": true,
+            "confirmed_decrease": false
+          },
+          "guards": [
+            {
+              "power": 8,
+              "gains": [
+                2.027450495039375,
+                1.8716237568969518
+              ],
+              "margin": 0.326653476284846,
+              "min_ess": [
+                40.56572824534385,
+                40.15385539762372
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 1.738734660895716
+                },
+                {
+                  "order": 7,
+                  "gain": 1.7332308541244856
+                }
+              ],
+              "hermite_margin": 0.026007613542460603,
+              "cross_rule_difference": 0.29421964091488917,
+              "accepted": false
+            },
+            {
+              "power": 9,
+              "gains": [
+                1.6948332917345397,
+                1.5145007853170682
+              ],
+              "margin": 0.3756650128349429,
+              "min_ess": [
+                71.72349499062143,
+                71.9805307184334
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 1.738734660895716
+                },
+                {
+                  "order": 7,
+                  "gain": 1.7332308541244856
+                }
+              ],
+              "hermite_margin": 0.026007613542460603,
+              "cross_rule_difference": 0.2187300688074174,
+              "accepted": true
+            }
+          ],
+          "accepted": true,
+          "loading_movement": 0.15447280856114784
+        }
+      ]
+    }
+  }
+}

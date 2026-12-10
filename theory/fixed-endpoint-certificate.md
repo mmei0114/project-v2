@@ -1,0 +1,41 @@
+# Fixed-parameter certification for the reduced mixture
+
+The previous certificate combined properties of the endpoint with a particular stochastic stopping path. It required three consecutive accepted PX moves, plus precision and stability checks. A deterministic Newton optimizer can enter a neighborhood where the likely effect of a finite-sample PX update is to move away from the optimum. The new protocol measures endpoint properties at a fixed reduced parameter. Historical fit status and certification remain part of each source record. Retrospective audit results carry the new protocol and are diagnostic evidence only.
+
+## Deterministic map and relation to stationarity
+
+Let \(p=(\pi,\beta,A)\) and \(F_{\rm PX}(p)\) be the exact PX map in the existing reduced model. At the frozen anchor, let \(\tau_{ik}=\Pr(k\mid y_i,p)\) and \(h_{ik}(u)=p(u\mid y_i,k,p)\). Use the following population sufficient quantities, for the observed sample:
+$$
+N_k=\sum_i\tau_{ik},\qquad
+\Psi'_k=N_k^{-1}\sum_i\tau_{ik}\int uu^\top h_{ik}(u)\,du .
+$$
+Update the weights to \(N_k/n\) and maximize \(\sum_i\tau_{ik} E_{h_{ik}}[\log L_{ik}(u;\beta'_k,A'_k)]\) over the original response coefficients. Reduce \(A'_k\) with the Cholesky factor of \(\Psi'_k\). The resulting map is tested without replacing the endpoint. Two adaptive Hermite grids with orders 7 and 9 construct the maps independently. Each conditional maximization has the original per-visit gradient tolerance \(2\times10^{-6}\). The surrogate gain includes the mixture weight log ratio, GLM objective gain, and Gaussian covariance gain \(-\sum_k N_k(\log|\Psi'_k|+r-\operatorname{tr}\Psi'_k)/2\).
+
+At an interior stationary point, the logit score gives \(N_k=n\pi_k\), and the conditional GLM score at the frozen state vanishes by Fisher's identity. For full-rank regular posterior support and a full-rank effective design, a zero score maximizes the concave conditional GLM criterion. Also, differentiation in the score direction and Gaussian integration by parts give
+$$
+E_{h_{ik}}[uu^\top-I]
+=E_{h_{ik}}[\nabla_u \log L_{ik}(u)\,u^\top].
+$$
+Summing the right-hand side over subjects with weights \(\tau_{ik}\) gives \(A_k^\top G_{A,k}\), where \(G_{A,k}\) is the observed loading score. Thus \(\Psi'_k=I\) at an interior stationary point and the reduced map is fixed up to rotation. Conversely, for exact EM expectations the increase in observed likelihood is the expanded surrogate increase plus a posterior KL divergence before reduction. A fixed observed likelihood under the PX map therefore restricts both increases. These identities motivate a fixed-point probe. They do not prove convergence of a noisy or finite-quadrature map.
+
+The map residual uses the maximum absolute weight displacement, the maximum componentwise fixed-effect displacement divided by \(\max(1,\|\beta_k\|_2)\), and the largest componentwise relative Frobenius displacement in \(D_k=A_kA_k^\top\). All three must be below 0.015 and their two map estimates must agree to 0.005 in the same displacement measures. Procrustes-aligned loading motion is also recorded. The deterministic surrogate gain and a conservative upper bound on the observed gain must satisfy the original 0.005-nat-per-subject bound. For the latter, hold the high-order map candidate fixed, evaluate both Hermite gains and two paired scrambled Sobol gains, require 0.15-nat cross-rule agreement and the existing importance ESS minimum, and take the largest gain plus twice the spread and the 0.015-nat numerical margin. This is an empirical precision bound. A tiny positive change can be accepted as consistent with a fixed point without asking a stochastic optimizer to improve the fit.
+
+## Independent endpoint checks
+
+The endpoint and a separate local direct-likelihood refinement must pass the existing high-order Hermite and scrambled Sobol absolute-likelihood agreement criteria. The conservative gap is the maximum independently evaluated local reference likelihood minus the minimum independently evaluated endpoint likelihood. It must be at most 0.005 nats per subject, with the reference also passing the score check. The local reference is initialized only after the endpoint is frozen. It never supplies a proposal or stopping target. Previous fixed-data comparators share the same stored numerical reference for all arms. These references are local. A negative gap can occur when the checkpoint exceeds an earlier comparator.
+
+The observed score checks retain the original 0.005 tolerance under all retained independent integrations. The rotation-invariant residual uses logits, per-visit fixed-effect norms and per-visit loading norms. The horizontal loading score projects out tangent directions \(A_k\Omega\) for skew-symmetric \(\Omega\); the chart-based scaled score is also reported. Softmax weights and rank are checked against the original guards. Louis information is computed in the independent-row QR chart under GH7 and GH9. After congruence scaling by the positive diagonal of complete information, require the smallest eigenvalue under GH9 to exceed twice the spectral norm of the inter-order difference in the same scaling. Weyl's inequality motivates subtracting a spectral error allowance. The inter-order difference is an empirical error indicator. This check provides evidence for a locally concave regular chart and is deliberately inconclusive at near-boundary or nearly singular optima. The stationarity residual, positive curvature and finite reference gap must be read together.
+
+## Fixed-parameter MCMC
+
+Run independent terminal Gibbs/MH and joint MH chains with the parameters held fixed. Retain rank-normalized split/folded R-hat at most 1.01 and bulk ESS at least 400. The existing entropy-quantile subject probe checks scores and membership statistics. A separate full-data validation bank computes the expanded Q contrast between the frozen endpoint and the single GH9 PX proposal. Its four chains do not train that proposal. Require MCSE per subject at most 0.0005, and agreement with the deterministic contrast within the larger of that full-data tolerance and three estimated standard errors. Report the MCSE for every monitored statistic. The sign of the stochastic Q contrast is never a convergence criterion. No terminal sample is used to update parameters.
+
+## Frozen verification design
+
+The fitting path starts from archived initialization 0, with unchanged adaptive PX-MCEM and existing conditional and joint proposals. It switches to the already developed damped joint Newton step after three numerically supported small-gain PX moves with a small observed score, after adaptive PX returns, or at the fixed warm-phase budget. Newton stops at an independently guarded small step with small likelihood gain and covariance displacement, on unresolved ascent, or on budget exhaustion. The same fixed-parameter certificate audits the returned state in each case, with an independent check of all accepted fit steps. An optimization stop alone conveys no certification. The final path omits SQUAREM, which had no clear matched-accuracy wall-clock advantage in the prior comparison.
+
+The protocol audits the selected earlier endpoints without altering their original conclusions. The frozen external validation uses the untouched replicate indices 10–19, corresponding to datasets 11–20, and requires 9/10 complete certificates under the new rule. The ten end-to-end fits supply part of the conditional 50-fit inventory. None of the six earlier optimizer comparisons enters this gate.
+
+The distinction between a reduced PX fixed point and the behavior of its Monte Carlo approximation follows the general PX reduction and fixed-point argument of Liu, Rubin and Wu. Neath describes why stochastic Monte Carlo EM sequences require separate convergence assumptions. Louis's subjectwise complete-minus-missing information gives the independent curvature check here. [Liu, Rubin and Wu, §3](https://citeseerx.ist.psu.edu/document?doi=5ab65853382eeb61e9b513b69971ebc60e37b660&repid=rep1&type=pdf#page=6) · [Neath](https://arxiv.org/abs/1206.4768) · [Louis](https://markirwin.net/stat221/Refs/louis1982.pdf#page=3)
+
+[PX proof and safeguards](guarded-px-squarem.md) · [Fisher and Louis derivation](joint-observed-refinement.md) · [Frozen budgets and rules](../configs/endpoint_certificate.json)

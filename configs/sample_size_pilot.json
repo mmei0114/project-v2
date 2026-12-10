@@ -1,0 +1,10 @@
+{
+  "protocol": "sample-size-pilot-v1",
+  "seed_base": 3917147,
+  "settings": {"T": 50, "K": 4, "p": 12, "q": 10, "r": 4, "scenario": "main", "delta": 0.6, "variance": 1.0, "contrast": 1.0, "family": "binary", "irregular": false},
+  "repeats": {"1000": 5, "2000": 3, "5000": 1},
+  "jobs": {"1000": 3, "2000": 2, "5000": 1},
+  "native_threads": 1,
+  "sample_interval_seconds": 1.0,
+  "frozen_protocol_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5"
+}

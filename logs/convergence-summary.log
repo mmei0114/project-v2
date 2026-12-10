@@ -1,0 +1,8 @@
+7 completed adaptive fits, 5 intentionally deferred, and 0 pending run records.
+0 0 mcem iteration budget exhausted gap -15.822 stationarity 0.00085 certified False post hoc warm False
+0 0 pxmcem iteration budget exhausted gap -10.93 stationarity 0.00099 certified False post hoc warm False
+0 0 pxsquare stable accepted updates gap -16.05 stationarity 0.0004 certified False post hoc warm True
+0 0 pxecme stable accepted updates gap 4.789 stationarity 0.00036 certified False post hoc warm False
+0 1 mcem iteration budget exhausted gap 11.357 stationarity 0.00049 certified False post hoc warm False
+1 0 pxsquare stable accepted updates gap 0.505 stationarity 0.00037 certified True post hoc warm False
+1 0 pxecme stable accepted updates gap 1.157 stationarity 0.00048 certified False post hoc warm False

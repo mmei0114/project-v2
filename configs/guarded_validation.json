@@ -1,0 +1,24 @@
+{
+  "protocol": "guarded-validation-v1",
+  "primary_replicates": [0,1,2,3,4,5,6,7,8,9],
+  "start": 0,
+  "ablation_replicates": [2,5],
+  "ablation_arms": ["mcem","pxmcem","pxsquare_no_observed"],
+  "iterations": 75,
+  "draws": {"initial_per_chain":16,"max_per_chain":256,"chains":4,"initial_burn":20},
+  "thresholds": {
+    "legacy_score":0.005,"recent_covariance_change":0.015,
+    "recent_q_gain_per_subject":0.005,"stable_updates":3,
+    "reference_gap_per_subject":0.005,"m_step_score_per_visit":0.000002,
+    "rhat":1.01,"bulk_ess":400,"q_mcse_per_subject":0.0005
+  },
+  "guard": {"rqmc_powers":[8,9,10],"hermite_orders":[5,7,9],"margin":0.015,
+            "agreement_multiplier":2,"min_importance_ess":8},
+  "growth": {"consecutive_rescues":2,"max_subject_observed_gain":0.005},
+  "audit": {"hermite_orders":[7,9,11],"rqmc_powers":[11,12,13],
+            "hermite_agreement":0.15,"rqmc_agreement":0.75,
+            "check_every":5,"reference_stages":[[5,25],[7,15]]},
+  "rollout": {"minimum_certified":9,"require_all_numerical_audits":true,
+              "require_no_failed_accepted_move_audits":true,
+              "sensitivity_scenarios":["n100","n1000","T20","r2","r6","tail","weakcov","irregular"]}
+}

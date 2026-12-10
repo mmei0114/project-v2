@@ -1,0 +1,324 @@
+\begin{frame}{Course report questions}
+\begin{tabular}{cll}
+\toprule & Section 6 question & Where to look\\\midrule
+1 & Model and likelihood & Probability model, response likelihoods\\
+2 & Algorithm & Adaptive MCEM, M-step derivatives\\
+3 & Initialization & Data-driven starts, exact feature scales\\
+4 & Convergence & Chain and population checks, numerical validation\\
+5 & Connection to literature & Algorithmic lineage\\
+6 & Modern extension & Structured VB, intervals and local error\\
+7 & Simulation and clustering & Pilot, contrasts, recovery and sensitivity\\
+8 & Advantages and limitations & Discussion, BIC and compute limits\\
+9 & Simulation-design issues & Same marginals and short-series design rank\\
+\bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Response likelihoods and derivatives}
+Let $m=e^\eta$, $b=\operatorname{logit}^{-1}(\eta)$, and $a=m/(m+\kappa)$ with $\kappa=3$. Write $\ell(\eta)$ up to terms depending only on $y,\kappa$.
+\begin{center}
+\small
+\begin{tabular}{llll}
+\toprule Family & $\ell(\eta)$ & $s(\eta)$ & $h(\eta)=-s'(\eta)$\\\midrule
+Bernoulli & $y\eta-\log(1+e^\eta)$ & $y-b$ & $b(1-b)$\\
+Poisson & $y\eta-m$ & $y-m$ & $m$\\
+Neg. binomial & $y\log a+\kappa\log(1-a)$ & $y-(y+\kappa)a$ & $(y+\kappa)a(1-a)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the count models the omitted constants are $-\log\Gamma(y+1)$ for Poisson and $\log\Gamma(y+\kappa)-\log\Gamma(\kappa)-\log\Gamma(y+1)$ for NB. Quadrature log scores restore these constants.
+\[
+\operatorname{Var}(Y\mid\eta)=m\quad\text{(Poisson)},\qquad
+\operatorname{Var}(Y\mid\eta)=m+m^2/\kappa\quad\text{(NB)}.
+\]
+\end{frame}
+
+\begin{frame}{Likelihood recovery and conditional Gaussian scores}
+With full covariance, the complete-data density for the course model is
+\[
+\prod_{ik}\Bigl[\pi_k\phi_q(b_i;0,D_k)
+ \prod_j f(y_{ij}\mid x_{ij}\T\beta_k+z_{ij}\T b_i)\Bigr]^{\omega_{ik}}.
+\]
+Its observed counterpart sums over each class and integrates each conditional trajectory density against $\phi_q$. Under PCA, $b_i=A_k u_i$ has an induced Gaussian law on the column space of $A_k$. Change the complete-data representation to $(U_i,u_i)$ and integrate against $\phi_r$.
+\[
+p(u_i\mid U_i=k,y_i,\Omega)=
+\frac{L_{ik}(u_i)\phi_r(u_i)}
+{\int L_{ik}(v)\phi_r(v)\,dv}.
+\]
+The $I_r$ term in the conditional negative Hessian ensures strict log concavity for the three implemented families.
+\end{frame}
+
+\begin{frame}{The covariance contrast survives observation through a link}
+Within a fixed-effect group, compare two visits with Gaussian predictors
+$(H_t,H_s)$ of fixed marginal means and variances, and covariance $c$.
+With $h=\operatorname{logit}^{-1}$, conditional independence gives
+$$p(Y_t=1,Y_s=1)=\E[h(H_t)h(H_s)].$$
+Gaussian differentiation in $c$ followed by integration by parts gives
+$$\frac{\partial}{\partial c}\E[h(H_t)h(H_s)]
+       =\E[h'(H_t)h'(H_s)]>0.$$
+Thus changing $C(t,s)$ changes the observed Bernoulli pair law. Under a log link the response covariance for distinct visits is
+$$\exp\!\left(\E H_t+\E H_s+\tfrac12\operatorname{Var}H_t+
+\tfrac12\operatorname{Var}H_s\right)(e^{c}-1).$$
+\FN{The log-link formula applies to both count families here. The NB size changes the conditional within-visit variance.}
+\end{frame}
+
+\begin{frame}{Rank imposes a lower bound on full covariance error}
+The Frobenius-optimal rank-$r$ approximation to $D_k^*$ retains the first $r$ eigendirections. Its squared error is
+$$\min_{\operatorname{rank}(D)\le r}\|D-D_k^*\|_F^2
+  =\sum_{\ell=r+1}^q(\lambda_{k\ell}^*)^2.$$
+The minimizer is positive semidefinite. A gap at the cutoff makes its leading subspace unique. For full-column-rank $A$ the fiber $\{AR:R\in O(r)\}$ has dimension $r(r-1)/2$. Hence the covariance contributes $qr-r(r-1)/2$ free parameters per class, and the baseline model has $187$ population degrees of freedom.
+\par\medskip
+Observed likelihood compares distributions after passage through $Z_i$, the link and the response family. It can prefer a reduced covariance away from the Frobenius-optimal target.
+\end{frame}
+
+\begin{frame}{Why the M-step is convex within a component}
+For $b_{ijm}=(x_{ij}\T,(u_i^{(m)}\otimes z_{ij})\T)\T$
+and $\theta_k=(\beta_k\T,\operatorname{vec}(A_k)\T)\T$, set
+$\eta_{ijkm}=b_{ijm}\T\theta_k$. At fixed $w_{ikm}$,
+\[
+\nabla Q_k=M^{-1}\sum_{ijm} w_{ikm}s_{ij}(\eta_{ijkm})b_{ijm},\qquad
+-\nabla^2 Q_k=M^{-1}\sum_{ijm}w_{ikm} h_{ij}(\eta_{ijkm})b_{ijm}b_{ijm}\T.
+\]
+$-\nabla^2 Q_k$ is positive semidefinite. Exact maximization can be ill-conditioned under separation or weak component membership. The implementation uses bounded optimization work and checks the attained training objective. It stops a start when any estimated effective membership fraction is below $0.002$.
+\par\medskip
+The simplex Lagrangian is $\sum_k N_k\log\pi_k+\lambda(1-\sum_k\pi_k)$. This gives $\pi_k=N_k/\sum_hN_h$ for positive $N_k=\sum_{im}w_{ikm}$.
+\end{frame}
+
+\begin{frame}{Reproducible initialization and termination rules}
+\begin{itemize}
+\item Subject fits maximize $\sum_j\ell_{ij}(x_{ij}\T b)-\|b\|^2/(2\cdot0.72^2)$. Start 1 weights coefficient coordinates by $(.38,\ldots,.38,1,2)$ and multiplies the energy features by $1.6$. Start 2 uses unit weights.
+\item Loading seeds truncate $0.85S_k+0.15(S_{\rm pool}+0.1I)$ to rank $r$. Use the stabilized pooled covariance if a group has fewer than three subjects.
+\item Training chains discard 10 sweeps and can use the previous score state. Validation chains start independently from $N_r(0,I)$ and discard 20 sweeps.
+\item A stability candidate requires three consecutive accepted attempts with $\Delta_D<0.015$ and $0<\overline d/n<0.005$. Certification also considers unresolved-ascent termination. It requires all three recent attempts to satisfy $\Delta_D<0.025$, $|\overline d|/n<0.005$, and a score residual below $0.005$ at the terminal fit.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Fisher's identity gives an interpretable score residual}
+At the current fit,
+\[
+\nabla_{\theta_k}\ell
+ =\sum_i\tau_{ik}\,\E\!\left[
+   \sum_j s_{ijk}b_{ij}(u_i)\mid U_i=k,y_i,\Omega\right].
+\]
+On softmax logits $\zeta$ the score is
+$\nabla_{\zeta_k}\ell=\sum_i(\tau_{ik}-\pi_k)$.
+\[
+\mathcal R(\Omega)
+=\max\!\left(
+\frac{\|\nabla_{\beta,A}\ell\|_\infty}{\sum_iT_i},
+\frac{\|\nabla_{\zeta}\ell\|_\infty}{n}\right).
+\]
+We estimate both terms with self-normalized quadrature weights. The tolerance is a scale-dependent operational criterion. A small residual can occur at a local stationary point.
+\end{frame}
+
+\begin{frame}{A Student-$t$ importance sampler estimates observed component masses}
+Generate $s_b$ using a scrambled Sobol sequence in $r+1$ dimensions. Map the first $r$ coordinates through normal quantiles and scale by $\sqrt{7/W_b}$ with $W_b\sim\chi^2_7$ from the last coordinate. Rotate and shift by the proposal scale root and mode.
+\[
+\widehat m_{ik}=M^{-1}\sum_b
+  \frac{L_{ik}(u_b)\phi_r(u_b)}{q_{ik}(u_b)},\qquad
+\widehat\tau_{ik}=\frac{\pi_k\widehat m_{ik}}{\sum_h\pi_h\widehat m_{ih}}.
+\]
+Normalize those weights for moments and derivatives. The weight diagnostic is $(\sum_b v_b)^2/\sum_b v_b^2$. It measures concentration and has no direct interpretation as a chain ESS.
+\FN{Oracle scoring uses 512 points, versus 256 in fit assessments. On audited datasets we integrate using a separate scramble with 1,024 points.}
+\end{frame}
+
+\begin{frame}{Quadrature precision across response and covariance settings}
+\begin{center}\small
+\begin{tabular}{llrrrr}\toprule
+Setting & Oracle & Min. weight ESS & Membership MAE & MAP shift & $|\Delta\ell|/n$\\
+\midrule\resultrows{generated/oracle_audit.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{The first dataset for each listed setting. We compare a 512-point scramble with an independent 1,024-point scramble. Exact posterior ties can shift a hard MAP label even when membership masses agree to floating-point precision.}
+\end{frame}
+
+\begin{frame}{Numerical checks precede the simulation study}
+\begin{itemize}
+\item Scalar log masses agree with SciPy for each response family. Finite differences check scalar scores, curvatures and the weighted loading and fixed-effect gradient.
+\item Check Gibbs normalization, detailed balance of the joint MH move, cancellation of the prior proposal, M-step objective improvement, PSD and rank constraints, label alignment and simulation reproducibility.
+\item Conditional rank-two validation uses $60\times60$ Gauss--Hermite nodes. At 8,192 points, importance quadrature's maximum component log-mass error is $2.97\times10^{-5}$.
+\item On three subjects with 10,000 retained sweeps, membership probability MAE has maximum $0.00560$. The maximum conditional posterior-mean error for classes with reference membership probability above $0.10$ is $0.00800$.
+\end{itemize}
+\FN{The tests check selected cases and identities. They do not certify the adequacy of every finite E-step run.}
+\end{frame}
+
+\begin{frame}{The initial fit exposes differences between estimands}
+\begin{center}\small
+\begin{tabular}{lllrrrr}\toprule
+Stage & Proposal & Estimand & Max. $\widehat R$ & ESS/s & MCSE & Abs. error\\
+\midrule\resultrows{generated/inner_initial.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{Means across three subjects. Class statistics use the most probable class under quadrature. Four chains contribute 2,048 sweeps each. The display uses $>100$ when near-constant chains disagree on their level.}
+\end{frame}
+
+\begin{frame}{The final fit probes mixing on a different posterior}
+\begin{center}\small
+\begin{tabular}{lllrrrr}\toprule
+Stage & Proposal & Estimand & Max. $\widehat R$ & ESS/s & MCSE & Abs. error\\
+\midrule\resultrows{generated/inner_final.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{Subjects at the 10th, 50th and 90th percentiles of posterior entropy. The conditional Student-$t$ protocol omits the joint label--score proposal. ESS/s includes proposal construction and all four chains.}
+\end{frame}
+
+\begin{frame}{Conditional and blocked transitions measure different movement}
+\begin{center}\small
+\begin{tabular}{llrrr}\toprule
+Stage & Protocol & Conditional MH & Label switches & Joint MH\\
+\midrule\resultrows{generated/samplers.tex}\bottomrule
+\end{tabular}
+\end{center}
+Terminal Gibbs labels can switch even when the numerical score changes little. The score and membership MCSE in the previous tables measure precision on their own scales.
+\FN{MH columns report acceptance rates. Rates average retained sweeps and diagnostic subjects. Joint acceptance is zero by construction for protocols without that move.}
+\end{frame}
+
+\begin{frame}{A larger Monte Carlo cap tests whether ascent can resume}
+\begin{center}\small
+\begin{tabular}{rrrrrrl}\toprule
+Dataset & Gain in $\ell$ & Before $\mathcal R$ & After $\mathcal R$ & Updates & Seconds & Stop\\
+\midrule\resultrows{generated/continuation.tex}\bottomrule
+\end{tabular}
+\end{center}
+Continue each of the first three primary datasets from its already selected fit. Retain the same objective, proposal and certification thresholds. Start at 24 sweeps, allow up to 96, and run at most 12 further iterations.
+\FN{The preassigned replicate indices avoid selecting runs according to their outcomes. These continuations assess computational sensitivity and do not replace the primary fits.}
+\end{frame}
+
+\begin{frame}{Computation and mixing under the ablations}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Method & MH acc. & Accepted iterations & Subject-sweeps & Final MCSE & Certified\\
+\midrule\resultrows{generated/ablation_mc.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item Subject-sweeps include training and validation burn-in and draws, summed across both starts. The extra joint move within a sweep has its own cost.
+\item Average terminal MCSE measures the estimated $\Delta Q$ uncertainty at each method's final attempt. Different candidate sizes and endpoints limit direct comparisons.
+\item The fixed-parameter diagnostics compare estimands on the same draws. Ranking raw and Rao--Blackwellized ESS does not alone measure the absolute precision of memberships.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Coefficient and mixing-weight recovery}
+\begin{center}\small
+\begin{tabular}{crrrrrr}\toprule
+Class & RMS $\beta$ bias & $\beta$ RMSE & Mean $\beta$ SD
+      & $\pi$ bias & $\pi$ RMSE & $\pi$ SD\\
+\midrule\resultrows{generated/parameter.tex}\bottomrule
+\end{tabular}
+\end{center}
+Coefficients are aligned to truth by the same training-set permutation as memberships. RMS bias is the Euclidean norm of the vector of replicate mean errors divided by $\sqrt p$. RMSE averages squared errors over coefficients and replications before taking the square root.
+\FN{Per-coordinate biases, RMSE and across-replicate standard deviations are saved in the result summary.}
+\end{frame}
+
+\begin{frame}{Subspace and trajectory covariance metrics}
+The projector comparison is
+\[
+d_{\rm sub}=\frac{\|\widehat V_r\widehat V_r\T-V_r^*V_r^{*\mathsf T}\|_F}{\sqrt{2r}}
+=\sqrt{r^{-1}\sum_{j=1}^r \sin^2\theta_j},
+\quad \cos\theta_j=\sigma_j((V_r^*)\T\widehat V_r).
+\]
+A repeated eigenvalue across the truncation boundary leaves the target subspace ambiguous. The simulation stores principal angles when both subspaces are defined.
+\[
+\mathrm{RE}_{C,k}
+=\sqrt{\frac{\sum_i T_i^{-2}\|Z_i(\widehat D_k-D_k^*)Z_i\T\|_F^2}
+{\sum_i T_i^{-2}\|Z_iD_k^*Z_i\T\|_F^2}}.
+\]
+The visit-pair normalization prevents longer trajectories from dominating by their matrix size. On the primary common orthogonal grid $Z\T Z=T I_q$, $\mathrm{RE}_C$ and $\mathrm{RE}_D$ coincide.
+\end{frame}
+
+\begin{frame}{Rank and class selection are descriptive under misspecification}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Fit & BIC & Test log score & $\mathrm{RE}_D$ & Seconds & Certified\\
+\midrule\resultrows{generated/rank_quality.tex}\bottomrule
+\end{tabular}
+\end{center}
+$\mathrm{BIC}=-2\widehat\ell+d(K,r)\log n$, with
+$d(K,r)=(K-1)+K[p+qr-r(r-1)/2]$. The independent units are subjects. Compare the same replicates and DGP. Mixture singularities, reduced-rank misspecification and unresolved likelihood optimization limit standard BIC arguments.
+\FN{This observed-likelihood criterion differs from the Monte Carlo $Q$-based ICQ criterion discussed by \citework{huang}. There is no true reduced rank in the DGP.}
+\end{frame}
+
+\begin{frame}{Variational interval calibration is conditional on the fitted mode}
+\begin{center}\small
+\begin{tabular}{lrrrrrr}\toprule
+Fit & $\beta$ cov. & $\beta$ width & $\pi$ cov. & $\pi$ width & Full $D$ cov. & PCA $D$ cov.\\
+\midrule\resultrows{generated/vb_intervals.tex}\bottomrule
+\end{tabular}
+\end{center}
+The reported coverages average coordinatewise inclusions in 90\% intervals across fitted classes and datasets. Mean covariance entry interval width at $s_A=0.65$ is \VBWidth. Covariance coverage includes off-diagonal entries and treats the rank-four PCA truncation as a second comparison target.
+\end{frame}
+
+\begin{frame}{The variational objective stabilizes over the Adam schedule}
+\resultfig{.71}{elbo}
+\FN{First baseline dataset and loading prior standard deviation 0.65. Each checkpoint uses 32 new variational draws. The ELBO excludes terms that depend only on the observations.}
+\end{frame}
+
+\begin{frame}{The Bayesian local gap has a conditional KL interpretation}
+With global parameters held at the variational location $\widetilde\Omega$, define
+\[
+g_i=\log p_{\widetilde\Omega}(y_i)
+ -\E_{q_i}\log \sum_k\widetilde\pi_k L_{ik}(u_i;\widetilde\Omega)
+ +\KL(q_i\|\phi_r).
+\]
+Then $g_i=\KL(q_i(u_i)\|p_{\widetilde\Omega}(u_i\mid y_i))$. The exact categorical conditional cancels. Estimate the first term by separate quadrature and the second from 192 variational draws.
+\par\medskip
+This diagnoses the local score approximation at a fixed population estimate. Global variational bias and unrepresented modes remain outside this check. The full Bayes posterior for global parameters is not evaluated by quadrature.
+\par\smallskip
+The priors place mean $r s_A^2$ on each covariance diagonal, which gives $1.69$ versus $0.49$ at rank four.
+\end{frame}
+
+\begin{frame}{Exact simulation coefficients and variance schedules}
+\small
+$X$ contains $q/2$ harmonic pairs scaled by $\sqrt2$, a constant and
+$\sqrt2\cos(2\pi(q/2+1)t)$. The balanced grid is
+$t_j=(j-1+0.37)/T$ for $j=1,\ldots,T$.
+\[
+\beta_{A,B}=\beta_0\pm\delta_\beta h,\qquad
+(\beta_{0,1},\beta_{0,4},\beta_{0,q+1})=(.24,-.18,-.45),\quad
+(h_3,h_6,h_{q+2})=(.26,-.35,.90).
+\]
+Other entries vanish. At $q=10$, the main variance sequences are
+\[
+\lambda_A=(1.10,.65,.10,\sqrt{.005},.05),\quad
+\lambda_B=(.10,.65,1.10,\sqrt{.005},.05).
+\]
+Repeat each variance for sine and cosine. For other $q$, use a geometric sequence from $.10$ to $.05$ for the $q/2-2$ small pairs. Tail uses $(.32,.05)$ versus $(.05,.32)$ at pairs 3--4. The eigenvalue contrast moves $.35$ from pair 1 to 2 in group B. Slow decay linearly interpolates $1.10$ to $.32$ before swapping the first and last pairs for group B.
+\end{frame}
+
+\begin{frame}{Observed counts and visit schedules}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+Pilot & Mean & Variance & Zero fraction & Max. & Oracle acc.\\
+\midrule\resultrows{generated/pilot_count.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item The log link and Gaussian effects yield heavy right tails. The negative-binomial mechanism adds conditional overdispersion, but finite pilot maxima and marginal variances also depend on the independently sampled effects.
+\item Irregular schedules draw $t_{ij}=(j-1+V_{ij})/T$ with $V_{ij}\sim U(0,1)$. Select $T_i$ uniformly from $\lfloor0.55T\rfloor$ to $T$ and retain that many randomly chosen visits.
+\item At $T=10$, apply jitter and keep all visits. A common grid of length 10 cannot give a fixed design of rank 12.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The pilot measures distinct observable class distributions}
+At full truth, let $m_{ik}=p(y_i\mid U_i=k,X_i,Z_i)$ and let $a(k)$ switch only the covariance group. The population expectation
+\[
+\operatorname{E}_{Y_i\mid U_i=k}\left[
+\log m_{ik}-\log m_{i,a(k)}\right]
+=\KL(p_k(Y_i)\|p_{a(k)}(Y_i))
+\]
+is zero only when the two observed trajectory laws agree. Estimate it by averaging the paired log-mass difference over pilot subjects, using each generated class only for this check.
+\par\medskip
+For the primary pilot the covariance-only mean log ratio is \PilotCovRatio{} nats (SE \PilotCovRatioSE). The fixed-effect-only contrast is \PilotFixedRatio{} nats (SE \PilotFixedRatioSE). These diagnostics test the targeted contrasts in observed space. They provide limited evidence about identification of individual covariance parameters.
+\end{frame}
+
+\begin{frame}{What the literature contributes to the implementation}
+\small
+\begin{itemize}
+\item \citework{zeger} used conditional simulation for Bayesian GLMMs. The present sampler applies Gibbs and MH to class and score variables at fixed population parameters.
+\item \citework{mcculloch} developed GLMM MCEM and discussed Monte Carlo Newton--Raphson and simulated likelihood. We use its conditional simulation principle inside a mixture EM update.
+\item \citework{booth} automated Monte Carlo effort and used a multivariate-$t$ importance proposal. We reuse the geometry in corrected MH and estimate correlated Monte Carlo error with batch means.
+\item \citework{caffo} linked adaptive sampling to EM ascent. Here the gate uses a separate chain to score each candidate.
+\item \citework{huang} connected spectral representation and clustering for paired trajectories. We use finite-dimensional covariance loadings learned from the mixture likelihood.
+\item \citework{vehtari} motivates rank-normalized split and folded chains for $\widehat R$ and bulk ESS.
+\end{itemize}
+\end{frame}

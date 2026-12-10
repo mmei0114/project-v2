@@ -1,0 +1,31 @@
+{
+  "inputs": [
+    "a2830af7ffa17537f5a3ff764a2fad5c352a77bdc8f45979fc423869a223a318",
+    "d80669a93e0979ac1baed477e10137a34379319a55a5acc395f92c60bf2ae0af",
+    "d48b5b4e19e2608b833068c362c0c4a7dff2fb99cc2324d7ad0732ad25176968",
+    "f32326af0185badf34346c08cb94267cb231858bb7dee93fd6821aed983c68f9"
+  ],
+  "comparison": {
+    "rep": 5,
+    "target": -11235.606747381942,
+    "reference_upper": -11233.606747381942,
+    "comparisons": [
+      {
+        "method": "pxsquare",
+        "first": null
+      },
+      {
+        "method": "mcem",
+        "first": null
+      },
+      {
+        "method": "pxmcem",
+        "first": null
+      },
+      {
+        "method": "pxsquare_no_observed",
+        "first": null
+      }
+    ]
+  }
+}

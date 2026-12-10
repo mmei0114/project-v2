@@ -1,0 +1,1 @@
+{"rollout": {"certified": 2, "planned": 10, "finished": 6, "minimum": 9, "numerical_ok": false, "moves_ok": false, "authorized": false}, "primary_stops": {"stable accepted updates": 6}, "pending": ["pxsquare-06.json", "pxsquare-07.json", "pxsquare-08.json", "pxsquare-09.json", "pxmcem-05.json", "pxsquare_no_observed-05.json"]}

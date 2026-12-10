@@ -1,0 +1,40 @@
+{
+  "px_covariance_error": 4.440892098500626e-16,
+  "px_predictor_error": 2.6645352591003757e-15,
+  "normal_block_gain": 3.6196191618529103,
+  "max_identity_delta_error": 1.1191048088221578e-13,
+  "frozen_gradient_error": 3.389510450091393e-09,
+  "loading_rotation_change": 5.848422638295726,
+  "gh": [
+    {
+      "order": 5,
+      "ll": -220.2179401361284,
+      "rotated_ll": -220.217918733764,
+      "rotation_gradient": 0.0038370946498433737,
+      "max_membership_rotation_error": 0.00010393191215890552
+    },
+    {
+      "order": 7,
+      "ll": -220.2166164510267,
+      "rotated_ll": -220.21657676780566,
+      "rotation_gradient": 0.0006277280010798976,
+      "max_membership_rotation_error": 1.04154788467814e-05
+    },
+    {
+      "order": 9,
+      "ll": -220.2165035893232,
+      "rotated_ll": -220.2164987369207,
+      "rotation_gradient": 0.0001015632601875324,
+      "max_membership_rotation_error": 7.177383304357576e-07
+    },
+    {
+      "order": 11,
+      "ll": -220.21650016167735,
+      "rotated_ll": -220.2165002650238,
+      "rotation_gradient": 1.1021761223473397e-05,
+      "max_membership_rotation_error": 1.6072945879797018e-07
+    }
+  ],
+  "final_gh_qmc_ll_difference": 0.000925402153967525,
+  "final_gh_qmc_membership_mae": 6.4063562992352415e-06
+}

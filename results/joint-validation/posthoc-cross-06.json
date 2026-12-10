@@ -1,0 +1,159 @@
+{
+  "rep": 6,
+  "seed": 2979275668,
+  "protocol_sha256": "f7a461ffa559ff798ecddae05792dcd4b057fff57fc09a58c3e7bc817a56e4a6",
+  "comparison": {
+    "joint": {
+      "linear_gain": 23.785807695691588,
+      "full_quadratic_prediction": 24.881851334578485,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": -5.963742758023727
+              },
+              {
+                "order": 7,
+                "gain": -5.957276197575993
+              }
+            ],
+            "margin": 0.027933120895468164,
+            "precision": true,
+            "consistent": false,
+            "confirmed_decrease": true
+          },
+          "guards": [],
+          "accepted": false,
+          "loading_movement": 0.28550876284235455
+        },
+        {
+          "fraction": 0.5,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": 7.290541562186263
+              },
+              {
+                "order": 7,
+                "gain": 7.2931905378027295
+              }
+            ],
+            "margin": 0.020297951232932973,
+            "precision": true,
+            "consistent": true,
+            "confirmed_decrease": false
+          },
+          "guards": [
+            {
+              "power": 8,
+              "gains": [
+                6.949802320461458,
+                6.570517744792596
+              ],
+              "margin": 0.7735691513377242,
+              "min_ess": [
+                59.07536370412616,
+                62.92747974073705
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 7.290541562186263
+                },
+                {
+                  "order": 7,
+                  "gain": 7.2931905378027295
+                }
+              ],
+              "hermite_margin": 0.020297951232932973,
+              "cross_rule_difference": 0.7226727930101333,
+              "accepted": true
+            }
+          ],
+          "accepted": true,
+          "loading_movement": 0.1341727705247355
+        }
+      ]
+    },
+    "beta_loading_cross_zeroed": {
+      "linear_gain": 23.409682167512646,
+      "full_quadratic_prediction": 16.318773288451798,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": -1.4944815060061956
+              },
+              {
+                "order": 7,
+                "gain": -1.4885615371422318
+              }
+            ],
+            "margin": 0.026839937727927463,
+            "precision": true,
+            "consistent": false,
+            "confirmed_decrease": true
+          },
+          "guards": [],
+          "accepted": false,
+          "loading_movement": 0.2872149224182614
+        },
+        {
+          "fraction": 0.5,
+          "numerical": {
+            "checks": [
+              {
+                "order": 5,
+                "gain": 6.969996841517059
+              },
+              {
+                "order": 7,
+                "gain": 6.972303324122549
+              }
+            ],
+            "margin": 0.0196129652109812,
+            "precision": true,
+            "consistent": true,
+            "confirmed_decrease": false
+          },
+          "guards": [
+            {
+              "power": 8,
+              "gains": [
+                7.022655043347186,
+                6.318374491424038
+              ],
+              "margin": 1.4235611038462956,
+              "min_ess": [
+                61.39672213445223,
+                59.75252318359052
+              ],
+              "hermite": [
+                {
+                  "order": 5,
+                  "gain": 6.969996841517059
+                },
+                {
+                  "order": 7,
+                  "gain": 6.972303324122549
+                }
+              ],
+              "hermite_margin": 0.0196129652109812,
+              "cross_rule_difference": 0.6539288326985115,
+              "accepted": true
+            }
+          ],
+          "accepted": true,
+          "loading_movement": 0.13197559756901744
+        }
+      ]
+    }
+  }
+}

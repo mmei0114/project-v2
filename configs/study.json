@@ -1,0 +1,26 @@
+{
+  "defaults": {"n": 400, "T": 50, "q": 10, "r": 4, "K": 4, "delta": 0.6},
+  "seed_base": 682031,
+  "primary_reps": 50,
+  "sensitivity_reps": 3,
+  "comparison_reps": 4,
+  "starts": 2,
+  "oracle_power": 9,
+  "test_n": 120,
+  "budget": {"iterations": 22, "draws": 12, "cap": 48, "burn": 10, "steps": 4},
+  "scenarios": {
+    "main": {},
+    "n100": {"n":100}, "n1000": {"n":1000},
+    "T10": {"T":10}, "T20": {"T":20},
+    "q6": {"q":6}, "q20": {"q":20},
+    "r2": {"r":2}, "r6": {"r":6}, "r8": {"r":8},
+    "K3": {"K":3}, "K5": {"K":5},
+    "hard": {"delta":0.38}, "easy": {"delta":0.85},
+    "lowvar": {"variance":0.5}, "highvar": {"variance":1.5},
+    "weakcov": {"contrast":0.45}, "slow": {"scenario":"slow"},
+    "eigenvalue": {"scenario":"eigenvalue"}, "tail": {"scenario":"tail"},
+    "irregular": {"irregular":true},
+    "poisson": {"family":"poisson"}, "nb": {"family":"nb"},
+    "fullfit": {"r":10}
+  }
+}

@@ -1,0 +1,104 @@
+\section{MCEM convergence follow-up}
+\input{generated/convergence_followup.tex}
+
+\begin{frame}{The old ascent gate rejects some useful proposals}
+Two fixed primary datasets, each at its archived selected fit. Hold the 48 training sweeps fixed and solve the weighted M-step to tolerance.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule Dataset & Quadrature $\Delta Q$ & Observed log-likelihood gain & Old gate\\
+\midrule
+1 & $-0.33$ & $2.05$ & Reject\\
+2 & $0.61$ & $4.21$ & Reject\\
+\bottomrule
+\end{tabular}
+\end{center}
+Increasing the M-step budget changes the gains by at most $0.02$ nats on these comparisons. On dataset 1, ten quadrature EM steps leave a $28.9$-nat gap to the re-anchored reference even when the M-step score falls below $10^{-6}$.
+\FN{Observed ascent can coexist with a negative $\Delta Q$. Likelihood change equals $\Delta Q$ plus a nonnegative posterior KL divergence.}
+\end{frame}
+
+\begin{frame}{Parameter expansion adjusts score covariance before reduction}
+Expand $u_i\mid U_i=k\sim N_r(0,\Psi_k)$. Relative to the original complete-data objective, the covariance term adds
+\[
+ -\tfrac12\sum_{ik}1\{U_i=k\}
+ \left[\log|\Psi_k|+u_i\T(\Psi_k^{-1}-I)u_i\right].
+\]
+With E-step weights $w_{ikm}$ the expanded M-step fits the original weighted GLM and updates
+\[
+ \Psi_k^{\rm raw}=\frac{\sum_{im} w_{ikm}u_i^{(m)} u_i^{(m)\mathsf T}}
+                          {\sum_{im}w_{ikm}},
+ \qquad
+ A_k^{\rm new}=A_k^{\rm raw} L_k,\quad L_k L_k\T=\Psi_k^{\rm raw}.
+\]
+Changing variables to $u_i=L_k v_i$ gives $v_i\sim N_r(0,I)$. The independent validation chain evaluates the raw expanded $Q$ before reduction. Likelihood checks use the reduced state.
+\FN{The observed covariance remains $A_k^{\rm raw}\Psi_k^{\rm raw} A_k^{\rm raw\,\mathsf T}$. The follow-up implements the reduction principle of \citework{pxem}.}
+\end{frame}
+
+\begin{frame}{The retained draw count governs the covariance noise floor}
+At the independently fitted reference on dataset 2, train one M-step on nested prefixes from four Gibbs/MH chains.
+\begin{center}
+\begin{tabular}{rrr}
+\toprule Draws per chain & Ordinary $\Delta_D$ & Parameter-expanded $\Delta_D$\\
+\midrule 16 & 0.0213 & 0.0232\\
+64 & 0.0125 & 0.0118\\
+256 & 0.0057 & 0.0047\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every perturbed endpoint loses observed likelihood on independent quadrature. At 16 draws per chain the numerical update alone exceeds the 0.015 covariance-stability threshold. In identifiable loading-scale directions, the estimated missing-information fractions are 0.730 and 0.739 at the two diagnostic states.
+\FN{The fractions describe selected directions. They do not estimate the spectral radius of the complete EM map.}
+\end{frame}
+
+\begin{frame}{A matched likelihood target gives a limited timing comparison}
+On dataset 1 both algorithms start from the same initialization. The early target is five nats above the archived fit, whose likelihood is recomputed with adaptive Gauss--Hermite quadrature.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule Method & First audited update & Audit log likelihood & Elapsed seconds\\
+\midrule
+Adaptive MCEM & 10 & $-11187.61$ & 133.4\\
+PX-MCEM & 9 & $-11187.95$ & 123.7\\
+\bottomrule
+\end{tabular}
+\end{center}
+This target compares preterminal progress. At a stationary target, noisy covariance motion and additional sampling can dominate the cost. Extrapolation uses Procrustes-aligned coordinates and is accepted only after independent observed-likelihood checks.
+\FN{The archived-fit threshold is $-11188.12$. Audit parameters are reconstructed from the original training streams. The main 50-dataset estimates still describe the original fixed-budget procedure.}
+\end{frame}
+
+\begin{frame}{A local convergence result on the second fixed dataset}
+Guarded PX-MCEM with squared extrapolation, original start 1. The 28 accepted updates end with consecutive covariance changes
+\[
+0.01469,\qquad 0.00772,\qquad 0.00835.
+\]
+\begin{center}
+\begin{tabular}{lr}
+\toprule Independent check & Value\\
+\midrule
+Gauss--Hermite endpoint log likelihood & \CnvEndLL\\
+Gap to the same-start numerical reference & \CnvGap{} nats\\
+Normalized observed score residual & \CnvResidual\\
+Largest terminal rank-normalized split $\widehat R$ & 1.0052\\
+Smallest terminal bulk ESS & 714\\
+Final full-data $\Delta Q$ MCSE & 0.013 nats\\
+\bottomrule
+\end{tabular}
+\end{center}
+\FN{The observed-likelihood check accepted the final candidate. This fixed-dataset result does not extend the certification count of the original 50 replications.}
+\end{frame}
+
+\ifdefined\CnvWarm
+\begin{frame}{A post hoc reference verifies a higher likelihood on dataset 1}
+\begin{center}
+\begin{tabular}{lrrl}
+\toprule Algorithm & Updates & Audited log likelihood & Termination\\
+\midrule
+Adaptive MCEM & 75 & $-11144.55$ & Iteration budget\\
+PX-MCEM & 75 & $-11149.44$ & Iteration budget\\
+Guarded PX + SQUAREM & 68 & $-11144.32$ & Stable updates\\
+\bottomrule
+\end{tabular}
+\end{center}
+The cold direct-likelihood starts reach $-11160.37$ and $-11181.29$ nats. A direct refinement initialized at the completed ordinary MCEM fit reaches \CnvWarm{} nats. The guarded PX endpoint is \CnvWarmGap{} nats below that post hoc reference.
+\par\medskip
+The guarded endpoint's final covariance changes are 0.01425, 0.01226 and 0.00697. The lower cold-start likelihood illustrates the importance of independent integration and checking several starting points.
+\FN{The post hoc refinement is a numerical reference and was unavailable to the stochastic fits.}
+\end{frame}
+\fi

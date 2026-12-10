@@ -1,0 +1,33 @@
+{
+  "binary": {
+    "logmass_error": 7.105427357601002e-15,
+    "score_error": 3.5132785569658154e-11,
+    "curvature_error": 1.0350859058760875e-11,
+    "weighted_gradient_error": 3.7883609138589236e-08,
+    "Mstep_gain_per_visit": 0.04481713780065366
+  },
+  "poisson": {
+    "logmass_error": 4.547473508864641e-13,
+    "score_error": 1.8306423044123221e-09,
+    "curvature_error": 6.461577939376184e-10,
+    "weighted_gradient_error": 8.200468619179446e-05,
+    "Mstep_gain_per_visit": 0.046879292530827565
+  },
+  "nb": {
+    "logmass_error": 3.410605131648481e-13,
+    "score_error": 7.32336502551334e-09,
+    "curvature_error": 8.927401040637051e-10,
+    "weighted_gradient_error": 3.4672780202527065e-09,
+    "Mstep_gain_per_visit": 0.06378829251041951
+  },
+  "quadrature": {
+    "gh_nodes_per_axis": 60,
+    "qmc_points": 8192,
+    "draws": 10000,
+    "qmc_log_mass_max_error": 2.9644608170897868e-05,
+    "qmc_mean_max_error": 0.00013621023101928476,
+    "rb_probability_max_error": 0.00559747116140219,
+    "posterior_mean_max_error": 0.007999516879660884,
+    "acceptance": 0.8783666666666666
+  }
+}

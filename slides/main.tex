@@ -1,0 +1,546 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage{lmodern}
+\usepackage[round,authoryear]{natbib}
+\pdfstringdefDisableCommands{\def\translate#1{#1}}
+\usetheme{default}
+\definecolor{Ink}{HTML}{112F40}
+\definecolor{Teal}{HTML}{007E80}
+\definecolor{Mist}{HTML}{ECEFF0}
+\definecolor{Slate}{HTML}{486273}
+\definecolor{Ochre}{HTML}{AA6329}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{frametitle}{fg=Ink,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Ink}
+\setbeamercolor{block body}{fg=Ink,bg=Mist}
+\setbeamercolor{footline}{fg=Slate,bg=white}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{bibliography item}[text]
+\setbeamerfont{bibliography entry author}{size=\small}
+\setbeamerfont{bibliography entry title}{size=\small}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamercolor{bibliography entry location}{fg=Slate}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamertemplate{frametitle}{
+  \vskip1.4mm
+  \usebeamerfont{frametitle}\insertframetitle\par\vskip1mm}
+\setbeamertemplate{footline}{\leavevmode
+  \begin{beamercolorbox}[wd=\paperwidth,ht=3.1ex,dp=1.5ex,leftskip=8mm,rightskip=8mm]{footline}
+  \scriptsize\insertsectionhead\hfill\insertframenumber
+  \end{beamercolorbox}}
+\graphicspath{{../figures/}}
+\newcommand{\E}{\operatorname{E}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\KL}{\operatorname{KL}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\citework}[1]{\citeauthor{#1}~(\citeyear{#1})}
+\newcommand{\FN}[1]{\par\vspace{1.5mm}{\footnotesize\color{Slate}#1}}
+\newcommand{\resultfig}[2]{\par{\centering\includegraphics[width=#1\linewidth,height=.66\textheight,keepaspectratio]{#2}\par}\vspace{1mm}}
+\makeatletter
+\newcommand{\resultrows}[1]{\@@input #1 }
+\makeatother
+\newcommand{\sensitivitytable}[1]{\begin{center}\small
+\begin{tabular}{lrrrrrr}\toprule
+Scenario & Datasets & ARI & Full oracle ARI & Fixed acc. & Cov. acc. & $\mathrm{RE}_D$\\
+\midrule\resultrows{generated/#1.tex}\bottomrule
+\end{tabular}\end{center}}
+\input{generated/stats.tex}
+\IfFileExists{generated/hybrid_stats.tex}{\input{generated/hybrid_stats.tex}}{}
+
+\begin{document}
+{
+\setbeamercolor{background canvas}{bg=Ink}
+\begin{frame}[plain]
+\vspace{6mm}
+{\color{white!73!Teal}\large Bayesian Statistics Project}\par\vspace{6mm}
+{\color{white}\fontsize{26}{30}\selectfont\bfseries
+PCA-reduced mixtures for\\[.5mm] discrete longitudinal clustering\par}
+\vspace{4mm}{\color{white!80!Teal}\rule{20mm}{1pt}}\par\vspace{2mm}
+{\color{white}\large
+Covariance as a source of class information\\
+in generalized linear mixed models\par}
+\end{frame}
+}
+
+\section{Research question}
+\begin{frame}{Abstract}
+\begin{itemize}
+\item Four simulated classes cross two regression structures with two latent covariance structures. Within each regression group, the covariance contrast leaves every one-visit marginal unchanged.
+\ifdefined\HybridN
+\item Adaptive PX-MCEM initializes joint observed-likelihood Newton refinement. An independent fixed-parameter audit certifies \HybridCertified{} of \HybridN{} fits.
+\item The hybrid yields mean ARI \HybridARI{} and covariance-group accuracy \HybridCov{}. The full-covariance oracle yields \MainOracleCov{} covariance-group accuracy.
+\else
+\item An adaptive Monte Carlo EM algorithm learns class-specific regression and rank-four covariance jointly. A variational Bayesian fit uses the same reduced likelihood.
+\item Across \MainN{} primary datasets, adaptive MCEM yields mean ARI \MainARI{} and covariance-group accuracy \MainCov. The full-covariance oracle yields \MainOracleCov{} covariance-group accuracy.
+\fi
+\item In the tail contrast, direct truncation makes the two covariance groups observationally identical within each regression group.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{What information can distinguish trajectories?}
+\begin{columns}[T,onlytextwidth]
+\column{.52\textwidth}
+\begin{block}{One-visit distribution}
+Supports regression-group separation when the marginal response shape changes across time.
+\end{block}
+\column{.45\textwidth}
+\begin{block}{Joint distribution}
+Supports covariance-group separation when the same marginal responses co-occur differently at pairs of visits.
+\end{block}
+\end{columns}
+\vspace{2mm}
+\begin{itemize}
+\item Can a reduced covariance model recover the leading latent variation?
+\item What happens when class information lies in directions of low variance?
+\item How much of the estimation error reflects finite data, truncation and unresolved optimization?
+\end{itemize}
+\end{frame}
+
+\section{Probability model}
+\begin{frame}{A single mixture of generalized linear mixed models}
+For independent individuals, let $U_i\sim\operatorname{Cat}(\pi)$ with $\pi$ in the $K$-class simplex. Individual $i$ has $T_i$ known visit times and designs $X_i\in\R^{T_i\times p}$, $Z_i\in\R^{T_i\times q}$. Each $z_{ij}$ selects entries of $x_{ij}$.
+\begin{align*}
+ b_i\mid U_i=k &\sim N_q(0,D_k^*), & D_k^*&\succ0,\\
+ Y_{ij}\mid U_i=k,b_i&\sim f(\cdot\mid \eta_{ijk}), &
+ \eta_{ijk}&=x_{ij}\T\beta_k+z_{ij}\T b_i.
+\end{align*}
+Visits are conditionally independent. The distribution $f$ links its mean $\mu_{ijk}$ to $\eta_{ijk}=g(\mu_{ijk})$.
+\[
+\Cov(b_i\mid U_i=k)=D_k^*,\qquad
+\Cov(\eta_i\mid U_i=k)=Z_iD_k^*Z_i\T.
+\]
+\FN{The second matrix is the covariance on the linear predictor scale.}
+\end{frame}
+
+\begin{frame}{PCA moves integration to the retained score space}
+\[
+D_k^*=V_k\Lambda_kV_k\T
+\quad\Longrightarrow\quad
+D_{k,r}^{\mathrm{PCA}}=V_{kr}\Lambda_{kr}V_{kr}\T.
+\]
+The estimator learns $A_k\in\R^{q\times r}$, with $\widehat D_k=A_kA_k\T$ and
+\[
+u_i\sim N_r(0,I_r),\qquad
+\eta_{ijk}=x_{ij}\T\beta_k+z_{ij}\T A_k u_i.
+\]
+\begin{columns}[T,onlytextwidth]
+\column{.54\textwidth}
+\begin{block}{Covariance parameters per class}
+$qr-r(r-1)/2$ instead of $q(q+1)/2$. At $q=10,r=4$ this is $34$ compared with $55$.
+\end{block}
+\column{.43\textwidth}
+\begin{block}{Integral dimension}
+The prior density is evaluated in the four-dimensional score space. The fitted coefficient covariance has rank at most four.
+\end{block}
+\end{columns}
+\FN{The spectral construction adapts the FPCA principle in \citework{huang} to known, finite-dimensional designs.}
+\end{frame}
+
+\begin{frame}{The covariance is invariant to the loading basis}
+For $R\in O(r)$, $A_kR(A_kR)\T=A_kA_k\T$ and $Ru_i\stackrel{d}{=}u_i$.
+\[
+A_k=P_k S_k R_k\T\quad\Longrightarrow\quad
+\widehat V_{kr}=P_k,\qquad \widehat\Lambda_{kr}=S_k^2.
+\]
+\begin{itemize}
+\item A thin SVD yields ordered eigenvalues. Use a deterministic sign convention only for displaying isolated eigenvectors. A repeated eigenvalue identifies an eigenspace.
+\item Component labels are exchangeable. Fit using the observed likelihood and align labels to simulation truth only when scoring.
+\item Design rank is a prerequisite for linear separation. Distinct observed trajectory distributions and enough subjects per component also matter for statistical identification.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Likelihoods and the MCEM objective}
+Let $L_{ik}(u;\Omega)=\prod_j f(y_{ij}\mid x_{ij}\T\beta_k+z_{ij}\T A_k u)$, $\omega_{ik}=1\{U_i=k\}$ and $\phi_r$ the standard normal density.
+\begin{align*}
+\ell_c(\Omega)
+  &=\sum_{ik}\omega_{ik}\{\log\pi_k+\log L_{ik}(u_i;\Omega)\}
+       +\sum_i\log\phi_r(u_i),\\
+\ell(\Omega)
+  &=\sum_i\log\!\left(\sum_k\pi_k
+          \int_{\R^r}L_{ik}(u;\Omega)\phi_r(u)\,du\right),\\
+Q(\Omega\mid\Omega^a)&=\E_{\Omega^a}[\ell_c(\Omega)\mid Y].
+\end{align*}
+MCEM maximizes a sampled approximation to $Q$. Separate importance quadrature evaluates $\ell$ and its score for assessment and selection among starts.
+\end{frame}
+
+\ifdefined\HybridN
+\section{Archived adaptive Monte Carlo EM}
+\else
+\section{Adaptive Monte Carlo EM}
+\fi
+\begin{frame}{Gibbs updates class labels at fixed scores}
+At fixed $\Omega^a$, the per-subject joint target is
+\[
+p_a(k,u\mid y_i)\ \propto\ \pi^a_k L_{ik}(u;\Omega^a)\phi_r(u).
+\]
+Draw $U_i$ from probabilities
+\[
+\rho_{ik}(u)=\frac{\pi_k^a L_{ik}(u;\Omega^a)}
+{\sum_h\pi_h^a L_{ih}(u;\Omega^a)}.
+\]
+Then update $u_i\mid U_i=k,y_i$ by independence MH. One extra joint MH move updates the class and score together to improve movement between modes.
+\FN{The class labels and scores are latent variables. MCEM estimates the population parameters by likelihood optimization.}
+\end{frame}
+
+\begin{frame}{A Student-$t$ proposal follows the conditional posterior geometry}
+Write $W_{ik}=Z_iA_k^a$ and $f_i=X_i\beta_k^a$. For $\eta=f_i+W_{ik}u$, define the visit score $s_j=\partial\ell_j/\partial\eta_j$ and curvature $h_j=-\partial^2\ell_j/\partial\eta_j^2$.
+\begin{align*}
+\nabla_u\{\log L_{ik}-u\T u/2\}&=W_{ik}\T s-u,\\
+-\nabla^2_u\{\log L_{ik}-u\T u/2\}&=I_r+W_{ik}\T\operatorname{diag}(h)W_{ik}.
+\end{align*}
+A damped Newton solve gives mode $\widehat u_{ik}$ and curvature $H_{ik}$ there. Draw $v\sim q_{ik}=t_7(\widehat u_{ik},1.15H_{ik}^{-1})$ with the second argument the scale matrix. Accept with
+\[
+1\wedge\frac{L_{ik}(v)\phi_r(v)q_{ik}(u)}
+{L_{ik}(u)\phi_r(u)q_{ik}(v)}.
+\]
+\end{frame}
+
+\begin{frame}{The joint move uses an explicit MH correction}
+Define $a_{ik}=\pi_k^a L_{ik}(\widehat u_{ik})\phi_r(\widehat u_{ik})
+\lvert H_{ik}\rvert^{-1/2}$ and $\alpha_{ik}=a_{ik}/\sum_h a_{ih}$.
+\[
+(k',u')\sim g_i(k',u')=\alpha_{ik'}q_{ik'}(u').
+\]
+Accept the blocked proposal with
+\[
+1\wedge\frac{\pi_{k'}^a L_{ik'}(u')\phi_r(u')\,g_i(k,u)}
+{\pi_k^a L_{ik}(u)\phi_r(u)\,g_i(k',u')}.
+\]
+The mode-based approximation only constructs a proposal. The exact conditional likelihood enters both acceptance ratios. Proposal geometry is cached at $\Omega^a$.
+\end{frame}
+
+\begin{frame}{Rao--Blackwellized weights turn the M-step into weighted regressions}
+For retained $u_i^{(m)}$, use $w_{ikm}=\rho_{ik}(u_i^{(m)})$ evaluated once at $\Omega^a$. The classical label-indicator version uses $w_{ikm}=1\{U_i^{(m)}=k\}$.
+\[
+\widehat Q(\Omega\mid\Omega^a)=
+\frac{1}{M}\sum_{ikm}w_{ikm}\!\left[\log\pi_k+
+ \sum_j\ell_{ij}(\eta_{ijkm})\right]+\text{constant}.
+\]
+\[
+\pi_k^{a+1}=\frac{1}{nM}\sum_{im}w_{ikm},\quad
+\eta_{ijkm}=w_{ij}(u_i^{(m)})\T\theta_k,\qquad
+w_{ij}(u)=
+\begin{pmatrix}x_{ij}\\u\otimes z_{ij}\end{pmatrix}.
+\]
+Here $\theta_k=(\beta_k,\operatorname{vec}(A_k))$ uses column-major vectorization. The code contracts $Z_i$, $A_k$ and $u_i$ directly. Limited-memory BFGS takes up to four steps per class and retains updates with nonnegative training gain.
+\end{frame}
+
+\begin{frame}{An independent E-step checks whether a candidate ascends}
+\begin{enumerate}
+\item Start with $M=12$ retained sweeps. Fit the candidate using the training chain.
+\item At the old parameter, run a fresh validation chain. Form sweep-level differences $d_m=\widehat Q_m(\Omega^{\star})-\widehat Q_m(\Omega^a)$ and estimate MCSE by length-four batches.
+\item Accept when $\bar d>1.645\widehat{\mathrm{MCSE}}$. Otherwise refit and reevaluate with $2M$ draws up to $M=48$. Stop if ascent remains unresolved at the cap.
+\end{enumerate}
+\vspace{1mm}
+\[
+\ell(\Omega^{\star})-\ell(\Omega^a)
+=\Delta Q+\KL\!\left(p_a(U,u\mid Y)\,\|\,p_{\star}(U,u\mid Y)\right).
+\]
+\FN{Batch means account for short-range autocorrelation. With three batches at the starting budget and sequential retries, the nominal threshold is a heuristic.}
+\end{frame}
+
+\begin{frame}{Initial classes and loadings come from the responses}
+\begin{enumerate}
+\item Fit ridge-stabilized GLMs separately to each subject. Save coefficient estimates $\widetilde\beta_i$ and dispersion features $\log(1+\widetilde\beta_{i,j}^2)$ for selected random-effect coordinates.
+\item Run two k-means starts using different relative feature scales. Each run estimates its own mixture weights and group regression means.
+\item Initialize $A_k$ using a rank-$r$ truncation of the group covariance of subject coefficients, shrunk toward the pooled covariance. All $K$ components are free in the fit.
+\item Select the final start with the larger independently integrated observed log likelihood.
+\end{enumerate}
+\FN{The ridge appears only in initialization. The MCEM objective is unpenalized. Starts share observed designs and responses.}
+\end{frame}
+
+\begin{frame}{Inner mixing and outer stationarity are separate checks}
+\begin{columns}[T,onlytextwidth]
+\column{.46\textwidth}
+\textbf{Conditional chains}\par\smallskip
+Four independent chains at the selected start's initial and final parameters. Compare low, median and high membership-entropy subjects. Report acceptance, label transitions, rank-normalized split $\widehat R$, ESS and MCSE.
+\column{.51\textwidth}
+\textbf{Population updates}\par\smallskip
+Maximum 22 EM iterations. Track likelihood, $\Delta Q$ uncertainty and the largest relative covariance movement. At termination, estimate the normalized score using Fisher's identity and independent quadrature.
+\end{columns}
+\vspace{3mm}
+\[
+\Delta_D^a=\max_k\frac{\|D_k^{a+1}-D_k^a\|_F}{\max(\|D_k^a\|_F,10^{-10})}.
+\]
+Certification requires a stability or unresolved-ascent termination, three small changes, and stationarity residual below $0.005$. Details appear in the appendix.
+\end{frame}
+
+\ifdefined\HybridN\input{formal-hybrid-method.tex}\fi
+\section{Bayesian extension}
+\begin{frame}{Variational Bayes uses the same reduced likelihood}
+Put $\pi=\operatorname{softmax}(H\gamma)$ with $H$ an orthonormal contrast basis and $\gamma\sim N_{K-1}(0,I)$. Independently use
+\[
+\beta_{kj}\sim N(0,1.25^2),\qquad A_{k,j\ell}\sim N(0,s_A^2),\qquad s_A\in\{0.65,0.35\}.
+\]
+Scales are on the linear predictor scale. The loading prior is right-orthogonally invariant. Retain proper standard normal score priors.
+\[
+q(\Omega,u,U)=q_G(\gamma,\beta,A)\prod_i q_i(u_i)
+          p_\Omega(U_i\mid u_i,y_i).
+\]
+$ q_G$ and the $q_i$ are diagonal Gaussians. The categorical conditional retains class--score dependence and is integrated analytically. The approximation represents a single fitted region of the posterior.
+\end{frame}
+
+\begin{frame}{Optimize a collapsed variational lower bound}
+\[
+\mathcal L=
+\sum_i\E_{q_Gq_i}\!\left[\log\sum_k\pi_k L_{ik}(u_i)\right]
+-\KL(q_G\|p_G)-\sum_i\KL(q_i\|\phi_r).
+\]
+\begin{itemize}
+\item Initialize with the first data-driven start. Optimize using pathwise gradients, three joint draws per step and 650 Adam steps.
+\item Average the conditional membership probabilities over 192 joint variational draws for training subjects. Evaluate held-out likelihood by quadrature at the fitted global location.
+\item Transform 2,048 global draws to $D=AA\T$. Use a single class permutation from the point fit and report marginal 90\% intervals on covariance entries, weights and regression coefficients.
+\end{itemize}
+\FN{The variational gradient uses the reparameterization principle of \citework{advi}. A diagonal approximation can underestimate posterior uncertainty and depends on the represented label and rotation mode.}
+\end{frame}
+
+\section{Controlled simulation}
+\begin{frame}{Four classes cross two sources of separation}
+\begin{columns}[T,onlytextwidth]
+\column{.42\textwidth}
+\begin{tabular}{cll}
+\toprule Class & Fixed effect & Covariance\\\midrule
+1 & $\beta_A$ & $D_A^*$\\
+2 & $\beta_A$ & $D_B^*$\\
+3 & $\beta_B$ & $D_A^*$\\
+4 & $\beta_B$ & $D_B^*$\\\bottomrule
+\end{tabular}
+\column{.54\textwidth}
+\textbf{Covariance alone}\quad 1 vs.~2 and 3 vs.~4\par\medskip
+\textbf{Fixed effects alone}\quad 1 vs.~3 and 2 vs.~4\par\medskip
+\textbf{Both differences}\quad 1 vs.~4 and 2 vs.~3
+\end{columns}
+\vspace{4mm}
+\[
+K=4,\qquad n=400,\qquad T=50,\qquad
+(p,q,r)=(12,10,4),\qquad \pi=(.25,.25,.25,.25).
+\]
+Each data generator uses strictly positive covariance eigenvalues. The model learns the four sets of parameters independently.
+\end{frame}
+
+\begin{frame}{Identical visit marginals can coexist with distinct dependence}
+\resultfig{.85}{design}
+For harmonic pair $h$, $z_h(t)=\sqrt{2}(\cos 2\pi ht,\sin 2\pi ht)$. With common variance $\lambda_{gh}$ within a pair,
+\[
+C_g(t,s)=2\sum_h\lambda_{gh}\cos(2\pi h(t-s)),
+\qquad C_g(t,t)=2\sum_h\lambda_{gh}.
+\]
+Equal sums give exactly equal latent pointwise variance. Within a fixed-effect group the entire single-visit response distribution agrees because the Gaussian linear predictor has the same mean and variance.
+\end{frame}
+
+\begin{frame}{The spectral contrasts control where information lies}
+\resultfig{.90}{contrasts}
+\begin{itemize}
+\item \textbf{Primary.} Exchange leading and trailing harmonic pairs while preserving the spectrum and its trace.
+\item \textbf{Eigenvalue contrast.} Redistribute variance between the first two pairs while keeping their span and the trace.
+\item \textbf{Tail contrast.} Exchange the third and fourth pairs. The rank-four covariance of groups A and B is identical, so the rank-four oracle has covariance-group risk $1/2$.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The pilot checks geometry before measuring recovery}
+\begin{center}
+\begin{tabular}{rrcccc}\toprule
+Seed & $\delta_\beta$ & Event rate & Oracle accuracy & Fixed acc. & Cov. acc.\\
+\midrule\resultrows{generated/pilot.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item The primary $X_i$ and $Z_i$ have full column rank and condition number 1. The minimum true eigenvalue is $0.05$.
+\item In the middle pilot, $\max_{ij}|C_A(t_{ij},t_{ij})-C_B(t_{ij},t_{ij})|<10^{-14}$ and $\|C_A-C_B\|_F=100$ on the 50-visit grid.
+\item The $T=10$ pilot uses subject-specific visit schedules. Its pooled fixed design has rank 12 and condition number 1.08.
+\end{itemize}
+\FN{Pilot datasets are separate from the formal runs. The pilot score is conditional on known truth; it quantifies available classification information.}
+\end{frame}
+
+\begin{frame}{Two oracles separate sampling difficulty from truncation}
+\begin{columns}[T,onlytextwidth]
+\column{.48\textwidth}
+\begin{block}{Full covariance oracle}
+Evaluate memberships at true $(\pi_k,\beta_k,D_k^*)$ using only a subject's observed trajectory. Exact integration gives the Bayes classifier for the DGP.
+\end{block}
+\column{.48\textwidth}
+\begin{block}{PCA oracle}
+Evaluate memberships at true $(\pi_k,\beta_k,D_{k,r}^*)$. This isolates direct spectral truncation. A likelihood-optimal reduced covariance could differ from $D_{k,r}^*$.
+\end{block}
+\end{columns}
+\vspace{2mm}
+Scrambled Sobol importance quadrature with conditional Student-$t$ geometry computes component masses. Selected runs use independent scrambles with twice as many points to check posterior and hard-label sensitivity.
+\end{frame}
+
+\ifdefined\HybridN
+\input{formal-hybrid-results.tex}
+\section{Archived experiment and controls}
+\else
+\section{Experimental results}
+\fi
+\begin{frame}{Fixed-effect groups are easier than covariance groups}
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule Method & ARI & Accuracy & Fixed acc. & Cov. acc. & Brier\\
+\midrule\resultrows{generated/primary.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item Adaptive MCEM ARI is \MainARI{} $\pm$ \MainARICI{} (95\% Monte Carlo interval for the replicate mean). Misclassification is \MainMisclass.
+\item An independent 120-subject test set per dataset gives mean ARI \MainHeldoutARI{} and mean log score \MainHeldoutLog{} nats per subject.
+\item Group accuracies use posterior masses summed over the two relevant classes. The Brier score averages $\sum_k(\widehat\tau_{ik}-1\{U_i=k\})^2$.
+\end{itemize}
+\FN{Means of \MainN{} independent training datasets. Hungarian alignment uses training labels only for scoring and carries the same permutation to the test set.}
+\end{frame}
+
+\begin{frame}{Confusion is concentrated within fixed-effect groups}
+\resultfig{1}{confusion}
+Row percentages use all primary datasets. Off-diagonal entries $(1,2),(2,1),(3,4),(4,3)$ isolate swaps between covariance groups at the same fixed effect. Swaps $(1,3),(3,1),(2,4),(4,2)$ isolate fixed-effect errors.
+\end{frame}
+
+\begin{frame}{Recovery depends on the covariance target}
+\begin{center}
+\begin{tabular}{crrrrr}
+\toprule
+Class & Full $\mathrm{RE}_D$ & PCA floor & Est. vs. PCA & $\mathrm{RE}_C$ & Subspace\\
+\midrule\resultrows{generated/recovery.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item The first three columns divide the relevant Frobenius distances by $\|D_k^*\|_F$. The PCA floor is the smallest possible full-covariance distance at rank four.
+\item $\mathrm{RE}_C$ compares latent covariances on each subject's observed grid, normalized by their number of visit pairs.
+\item The subspace score measures projector distance on $[0,1]$. A tied cutoff or a deficient estimated rank leaves this summary undefined.
+\end{itemize}
+\FN{Means over the primary datasets. The full error and the two component distances do not generally satisfy an orthogonal decomposition.}
+\end{frame}
+
+\begin{frame}{Covariance estimates include cross-coordinate variation}
+\resultfig{.89}{heatmaps}
+\FN{Primary dataset \TraceInit, labeled using the fitted membership alignment. Rows share one covariance scale. The data generator is diagonal in the harmonic basis.}
+\end{frame}
+
+\begin{frame}{Eigenvalues describe attenuation and rank truncation}
+\resultfig{1}{spectrum}
+Vertical markers show the rank-four cutoff. A zero estimated eigenvalue after the cutoff follows from the model. The leading eigenvalues and directions are estimated using discrete observations.
+\end{frame}
+
+\begin{frame}{A tail contrast exposes the cost of discarding variance directions}
+\begin{center}\large
+\begin{tabular}{lr}
+\toprule Classifier & Covariance-group accuracy\\\midrule
+Full covariance oracle & \TailOracleCov\\
+Rank-four oracle & \TailRankCov\\
+Fitted rank-four MCEM & \TailFitCov\\\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item The full data retain class information through within-subject correlations in trailing pairs.
+\item Fitting a rank-four likelihood can favor directions other than the top four population eigenvectors. Its empirical performance also depends on component size, initialization and optimization.
+\end{itemize}
+\FN{Means across \TailN{} independent tail datasets. The covariance groups have identical rank-four oracle trajectory distributions conditional on the fixed-effect group.}
+\end{frame}
+
+\begin{frame}{Retained variance and retained class information can diverge}
+\resultfig{.92}{oracle-rank-curve}
+In the tail contrast, the leading two harmonic pairs explain most of the Gaussian variance. At rank four the covariance groups agree exactly. Rank six can distinguish them because the third retained pair comes from a different location in each group.
+\FN{Known-parameter oracles on the first three primary and tail datasets. The dashed line is chance accuracy. Rank ten represents the full covariance.}
+\end{frame}
+
+\begin{frame}{Outer ascent improves the objective within the compute budget}
+\resultfig{.88}{outer}
+The selected starts certify \FitConverged{} of \MainN{} primary fits. Terminations include \AscentUnresolved{} unresolved ascent checks, \IterLimit{} iteration limits, \StableCandidate{} stability candidates and \Collapse{} collapses. Median stationarity residual is \MainGradient. The median likelihood gap between starts is \RepGap{} nats.
+\FN{Traces show the first primary dataset. Likelihood points use 256 Sobol draws. The covariance threshold line is $0.025$.}
+\end{frame}
+
+\begin{frame}{Fixed-parameter traces probe the high-entropy cases}
+\resultfig{.73}{inner}
+Final conditional acceptance rises from \PriorAcc{} with the prior to \InformedAcc{} with Student-$t$. The label switch rate rises from \InformedSwitch{} to \BlockedSwitch{} when the joint move is added.
+\FN{Acceptance summaries average three entropy quantiles. Traces show 240 sweeps from four chains on the 90th-percentile subject at each stage.}
+\end{frame}
+
+\begin{frame}{Ablations compare the complete fitting procedures}
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule Method & Datasets & ARI & $\mathrm{RE}_D$ & Test log score & Seconds\\
+\midrule\resultrows{generated/ablation.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item Fixed-budget MCEM always uses 12 retained sweeps and accepts the training candidate without an ascent gate.
+\item The raw-label ablation keeps the gate and replaces conditional probabilities with Gibbs indicators. The prior-proposal ablation uses normal independence MH and omits the extra block.
+\item Final ARI and held-out log score help assess the trade-off in sampling effort. The methods may stop at different levels of precision.
+\end{itemize}
+\FN{The runtime includes initialization, two starts, proposal construction and final likelihood scoring for start selection. Hardware contention affects wall time.}
+\end{frame}
+
+\begin{frame}{Variational Bayes fits faster with larger covariance error}
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule Method & Datasets & ARI & $\mathrm{RE}_D$ & Test log score & Seconds\\
+\midrule\resultrows{generated/vb_comparison.tex}\bottomrule
+\end{tabular}
+\end{center}
+\begin{itemize}
+\item With $s_A=0.65$, the local gap is \VBGap{} nats per subject and membership MAE is \VBMAE{} at the fitted global location.
+\item The smaller loading prior scale improves covariance recovery in this comparison. The appendix compares interval coverage against the full truth and its PCA target.
+\end{itemize}
+\FN{VB training ARI uses variational memberships. Held-out log scores integrate latent scores at the fitted population location. Wall-clock timings reflect concurrent jobs and unequal restart counts.}
+\end{frame}
+
+\begin{frame}{Sample size, visit length and original dimension}
+\sensitivitytable{sens_size}
+\FN{Scenario means use matched replicate indices. The shorter $T=10$ schedules are jittered across subjects to retain pooled fixed-design rank. $p=q+2$ when varying $q$.}
+\end{frame}
+
+\begin{frame}{Rank and component-count sensitivity use different scoring rules}
+\sensitivitytable{sens_rank}
+\FN{At $K=3$ or $K=5$, ARI compares partitions directly. A four-way correspondence and its group or covariance scores are undefined. Full rank is a reference fit with $r=q$.}
+\end{frame}
+
+\begin{frame}{Separation, variance, decay and spectral contrasts}
+\sensitivitytable{sens_shape}
+\FN{Only the factor named in each row changes. Weak covariance interpolates the B covariance toward A by setting the contrast multiplier to $0.45$.}
+\end{frame}
+
+\begin{frame}{Count data and irregular observation times}
+\sensitivitytable{sens_family}
+\begin{itemize}
+\item Poisson and negative-binomial runs keep the latent linear predictor and use a log link. Negative-binomial size is fixed at 3.
+\item The irregular design jitters the grid and retains a random subset of visits independently of class, score and response.
+\end{itemize}
+\FN{Binary $T=50$ is the primary regime. Count differences include changes to the information in each visit and to the observed response distribution.}
+\end{frame}
+
+\section{Discussion}
+\begin{frame}{What the experiment establishes}
+\begin{itemize}
+\ifdefined\HybridN
+\item The hybrid certifies \HybridCertified{} of \HybridN{} fits, including \HybridUntuned{} of \HybridUntunedN{} datasets unused for tuning.
+\item Mean paired changes are \HybridRelDiff{} in full covariance error, \HybridARDiff{} in ARI and \HybridLogDiff{} nats per subject in held-out log score. The paired intervals describe heterogeneity across datasets.
+\item The median certified hybrid fit takes \HybridFitMedian{} seconds. Its median time including independent audit is \HybridTotalMedian{} seconds.
+\else
+\item Equal one-visit marginals can coexist with useful class information in longitudinal dependence. The full oracle measures this information, and the fitted covariance group score quantifies how much the estimator recovered.
+\fi
+\item The tail example gives an exact failure of variance-ranked truncation as a classification rule. An increase in retained variance alone gives no guarantee of preserving class information.
+\item The fitted covariances reduce parameter and integration dimensions. Parameter recovery still depends on the observed design, finite class sizes and the degree of numerical convergence.
+\item The convergence and prior-sensitivity analyses qualify both the likelihood and Bayesian point estimates.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Limits of the evidence}
+\begin{itemize}
+\item Equal-variance harmonic pairs isolate dependence differences. Other designs may obscure covariance contrasts or expose them through marginal variances.
+\item Mixtures can split, merge or underpopulate components. Two starts cannot establish a global optimum. The adaptive ascent test has finite-sample Monte Carlo error.
+\item Random effects are Gaussian and visits are conditionally independent in the DGP and fit. Serial residual effects, non-Gaussian scores and informative observation times may confound class-specific covariance.
+\item Diagonal Gaussian VB can miss posterior modes and correlations. Its intervals at the chosen mode can be narrow even when parameter or covariance estimates have substantial bias.
+\end{itemize}
+\end{frame}
+
+\appendix
+\section{Technical appendix}
+\input{appendix.tex}
+\IfFileExists{generated/convergence_followup.tex}{\input{convergence-followup.tex}}{}
+
+\begin{frame}[allowframebreaks]{References}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{frame}
+\end{document}

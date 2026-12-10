@@ -1,0 +1,52 @@
+\section{Formal hybrid results}
+\begin{frame}{Certification by exposure to algorithm development}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule Cohort & Hybrid & 95\% Wilson interval & Archived\\
+\midrule\resultrows{generated/hybrid_certification.tex}\bottomrule
+\end{tabular}
+\end{center}
+Each fit starts from the first archived initialization. The certificate assesses the attained local solution within that basin.
+\FN{All 50 main datasets retain their original seeds and design. The archived column uses the original certification rule.}
+\end{frame}
+
+\begin{frame}{Paired likelihood, recovery and clustering}
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule Training outcome & Archived fit & Hybrid & Change & 95\% paired interval\\
+\midrule\resultrows{generated/hybrid_training.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{Change is hybrid minus archived. Covariance error divides by the full truth norm or compares to the PCA target with the same normalization. Both fits use the same integration when scored.}
+\end{frame}
+
+\begin{frame}{Independent subjects test generalization}
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule Held-out outcome & Archived fit & Hybrid & Change & 95\% paired interval\\
+\midrule\resultrows{generated/hybrid_test.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{Each pair uses the same 120 test subjects. The training label permutation carries over to the held-out scores. Log score uses nats per subject.}
+\end{frame}
+
+\begin{frame}{Wall-clock cost of a verified endpoint}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule Time component & Fits & Median (s) & 90th percentile (s)\\
+\midrule\resultrows{generated/hybrid_timing.tex}\bottomrule
+\end{tabular}
+\end{center}
+The common independently checked likelihood and score target was reached by \HybridNewTarget{} hybrid endpoints. \HybridOldBelow{} archived endpoints were clearly below the likelihood target at the numerical screen.
+\FN{Archived times record the original stops. Hybrid costs include independent integration, local refinement for comparison, and the fixed-parameter chain diagnostics.}
+\end{frame}
+
+\begin{frame}{Sensitivity of the frozen hybrid}
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule Scenario & Certified & Covariance error change & Group accuracy change\\
+\midrule\resultrows{generated/hybrid_sensitivity.tex}\bottomrule
+\end{tabular}
+\end{center}
+\FN{Each scenario uses three archived draws. Counts and paired changes describe these settings and have substantial across-dataset uncertainty.}
+\end{frame}

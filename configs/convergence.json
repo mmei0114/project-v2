@@ -1,0 +1,20 @@
+{
+  "replicates": [0, 1],
+  "starts": [0, 1],
+  "detailed_start": 0,
+  "qem_sweeps": 10,
+  "qem_power": 9,
+  "reference_stages": [[8, 65], [10, 30]],
+  "moving_reference_stages": [[5, 85], [7, 30]],
+  "audit_powers": [10, 11, 12],
+  "draws": {"initial_per_chain": 16, "max_per_chain": 256, "chains": 4, "initial_burn": 20},
+  "iterations": 75,
+  "ecme": {"iterations": 24, "block_steps": 6, "max_blocks": 5, "interval": 3, "grow_after_rescues": 2},
+  "thresholds": {
+    "legacy_score": 0.005, "recent_covariance_change": 0.015,
+    "recent_q_gain_per_subject": 0.005, "stable_updates": 3,
+    "reference_gap_per_subject": 0.005,
+    "m_step_score_per_visit": 0.000002,
+    "rhat": 1.01, "bulk_ess": 400, "q_mcse_per_subject": 0.0005
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "n": 2000,
+  "rep": 0,
+  "settings": {
+    "T": 50,
+    "K": 4,
+    "p": 12,
+    "q": 10,
+    "r": 4,
+    "scenario": "main",
+    "delta": 0.6,
+    "variance": 1.0,
+    "contrast": 1.0,
+    "family": "binary",
+    "irregular": false,
+    "n": 2000
+  },
+  "seeds": {
+    "data": 802939592,
+    "test": 1153695715,
+    "init": 1048048435,
+    "fit": 3108220273,
+    "oracle": 162369950
+  },
+  "pilot_sha256": "5ed2308aec9b2df201ed07c9af2a362d417dfd53d601eade43ede427d11f8060",
+  "frozen_protocol_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5",
+  "oracle_power": 9,
+  "test_n": 120
+}

@@ -1,0 +1,15 @@
+{
+  "protocol": "joint-validation-v1",
+  "replicates": [0, 3, 4, 5, 6, 8],
+  "parent_protocol_sha256": "957999fd7dc6d0e4bb88ab43d425e35a62b59bab7ee36364acfa56b3b9b6d39d",
+  "methods": ["pxmcem", "pxsquare", "joint"],
+  "optimization_seconds": 600,
+  "iterations": 30,
+  "newton": {
+    "order": 5, "check_order": 7, "max_updates": 12,
+    "relative_eigen_floor": 0.005, "absolute_eigen_floor": 0.0001,
+    "radius": 0.85, "max_backtracks": 7, "armijo": 0.0001,
+    "probe_likelihood_gap": 0.5, "verify_px_updates": 8
+  },
+  "cold_demo": {"replicate": 6, "initial_px_updates": 20}
+}

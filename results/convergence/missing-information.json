@@ -1,0 +1,134 @@
+[
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 5,
+    "direction": "fixed harmonic",
+    "I_complete": 1128.2305963808496,
+    "I_missing": 388.59384210236635,
+    "I_observed": 739.6367542784833,
+    "fraction": 0.3444276758216821,
+    "difference_error": 0.0002543490086281963
+  },
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 5,
+    "direction": "loading scale",
+    "I_complete": 549.8128794146664,
+    "I_missing": 399.9072862610975,
+    "I_observed": 149.90559315356893,
+    "fraction": 0.7273516158567271,
+    "difference_error": 5.207675042129267e-05
+  },
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 5,
+    "direction": "loading subspace",
+    "I_complete": 1030.209402817692,
+    "I_missing": 434.2256979743764,
+    "I_observed": 595.9837048433158,
+    "fraction": 0.4214926565286046,
+    "difference_error": 0.00028871022112753053
+  },
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 7,
+    "direction": "fixed harmonic",
+    "I_complete": 1128.2907216381345,
+    "I_missing": 388.59260382225614,
+    "I_observed": 739.6981178158784,
+    "fraction": 0.34440822420135575,
+    "difference_error": 0.00024882190689368144
+  },
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 7,
+    "direction": "loading scale",
+    "I_complete": 549.7247456202132,
+    "I_missing": 401.41360908091167,
+    "I_observed": 148.31113653930151,
+    "fraction": 0.7302083675131393,
+    "difference_error": 4.806348806596361e-05
+  },
+  {
+    "rep": 0,
+    "at": "archived selected fit",
+    "order": 7,
+    "direction": "loading subspace",
+    "I_complete": 1030.1815784519576,
+    "I_missing": 434.51929571757904,
+    "I_observed": 595.6622827343786,
+    "fraction": 0.42178903681283675,
+    "difference_error": 0.00028566686938802377
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 5,
+    "direction": "fixed harmonic",
+    "I_complete": 727.9080724134321,
+    "I_missing": 258.39921547480833,
+    "I_observed": 469.5088569386238,
+    "fraction": 0.35498880321256354,
+    "difference_error": 0.00011964205930325988
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 5,
+    "direction": "loading scale",
+    "I_complete": 348.9901951507702,
+    "I_missing": 257.383583667127,
+    "I_observed": 91.60661148364318,
+    "fraction": 0.7375094980990299,
+    "difference_error": 2.6823341499948583e-05
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 5,
+    "direction": "loading subspace",
+    "I_complete": 679.8869323464767,
+    "I_missing": 234.50820455858198,
+    "I_observed": 445.3787277878947,
+    "fraction": 0.3449223590005322,
+    "difference_error": 0.00022370556698092514
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 7,
+    "direction": "fixed harmonic",
+    "I_complete": 727.9409469750856,
+    "I_missing": 258.43103457211737,
+    "I_observed": 469.5099124029682,
+    "fraction": 0.3550164826501543,
+    "difference_error": 0.00012009254965050786
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 7,
+    "direction": "loading scale",
+    "I_complete": 348.957616447885,
+    "I_missing": 257.9525483963587,
+    "I_observed": 91.00506805152634,
+    "fraction": 0.7392088214669547,
+    "difference_error": 2.682172691947926e-05
+  },
+  {
+    "rep": 1,
+    "at": "reanchored direct fit",
+    "order": 7,
+    "direction": "loading subspace",
+    "I_complete": 679.8426151484243,
+    "I_missing": 234.64687789586534,
+    "I_observed": 445.19573725255896,
+    "fraction": 0.34514882219414394,
+    "difference_error": 0.0002235042279892241
+  }
+]
