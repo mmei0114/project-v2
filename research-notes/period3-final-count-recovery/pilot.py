@@ -94,7 +94,8 @@ def run(family,rep):
                     oracles[name]=read(bookmark)
                     continue
                 with prof.phase(name):
-                    o,au=oracle(ds,par,seeds[split],ORACLE,easy.prior.logger(folder/(name+".jsonl")),key)
+                    log_oracle=easy.prior.logger(folder/(name+".jsonl"))
+                    o,au=oracle(ds,par,seeds[split],ORACLE,log_oracle,key)
                     if family=="poisson" and key=="pca" and not au["passed"]:
                         resources=config["poisson_oracle"]
                         lower,chosen=[evaluate(ds,par,seeds[split],"GH",v) for v in resources["hermite_orders"]]

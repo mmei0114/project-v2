@@ -1,5 +1,5 @@
 poisson formal completed 0 / 10; full preflights completed 0 / 2
 Assigned workers: 1
 Ready: 0
-poisson-0036 Adaptive PX and joint Newton elapsed 505s
+poisson-0036 Adaptive PX and joint Newton elapsed 665s
 Review: preliminary Markdown available; final recovery report pending

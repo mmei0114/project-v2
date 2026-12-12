@@ -831,3 +831,163 @@
 {"elapsed": 833.545065164566, "stage": "PX", "rss_bytes": 268529664, "peak_rss_bytes": 751202304, "cpu_seconds": 834.14727501, "host_cpu_percent": 36.6, "host_available_bytes": 24332578816}
 {"elapsed": 834.5507695004344, "stage": "PX", "rss_bytes": 268529664, "peak_rss_bytes": 751202304, "cpu_seconds": 835.1507949960001, "host_cpu_percent": 35.0, "host_available_bytes": 24539275264}
 {"elapsed": 835.5563873797655, "stage": "PX", "rss_bytes": 268529664, "peak_rss_bytes": 751202304, "cpu_seconds": 836.1596174890001, "host_cpu_percent": 36.1, "host_available_bytes": 24578764800}
+{"elapsed": 836.5608696807176, "stage": "PX", "rss_bytes": 279957504, "peak_rss_bytes": 751202304, "cpu_seconds": 837.164385626, "host_cpu_percent": 34.9, "host_available_bytes": 24265588736}
+{"elapsed": 837.5658698473126, "stage": "PX", "rss_bytes": 280174592, "peak_rss_bytes": 751202304, "cpu_seconds": 838.169158582, "host_cpu_percent": 34.5, "host_available_bytes": 24404811776}
+{"elapsed": 838.5710073634982, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 839.173998803, "host_cpu_percent": 38.0, "host_available_bytes": 24473198592}
+{"elapsed": 839.5773353911936, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 840.1828254420001, "host_cpu_percent": 33.5, "host_available_bytes": 24382537728}
+{"elapsed": 840.5848953835666, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 841.1916110020001, "host_cpu_percent": 35.3, "host_available_bytes": 24331329536}
+{"elapsed": 841.6002633571625, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 842.208918633, "host_cpu_percent": 40.3, "host_available_bytes": 24390082560}
+{"elapsed": 842.6057084035128, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 843.213767671, "host_cpu_percent": 35.1, "host_available_bytes": 24263335936}
+{"elapsed": 843.6110031232238, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 844.218508064, "host_cpu_percent": 39.4, "host_available_bytes": 24306348032}
+{"elapsed": 844.6164362281561, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 845.227291691, "host_cpu_percent": 35.9, "host_available_bytes": 24528027648}
+{"elapsed": 845.6219276599586, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 846.232127286, "host_cpu_percent": 36.3, "host_available_bytes": 24554377216}
+{"elapsed": 846.6273114196956, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 847.2367074590001, "host_cpu_percent": 37.4, "host_available_bytes": 24235171840}
+{"elapsed": 847.6336084417999, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 848.245564702, "host_cpu_percent": 36.9, "host_available_bytes": 24372740096}
+{"elapsed": 848.6387409381568, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 849.252691991, "host_cpu_percent": 35.3, "host_available_bytes": 24389251072}
+{"elapsed": 849.6435698512942, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 850.254852605, "host_cpu_percent": 35.2, "host_available_bytes": 24248918016}
+{"elapsed": 850.6492325887084, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 851.2635536040001, "host_cpu_percent": 37.5, "host_available_bytes": 24332386304}
+{"elapsed": 851.6549647934735, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 852.268234847, "host_cpu_percent": 34.9, "host_available_bytes": 24393678848}
+{"elapsed": 852.6602623127401, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 853.276889472, "host_cpu_percent": 36.4, "host_available_bytes": 24268963840}
+{"elapsed": 853.6655602194369, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 854.281774467, "host_cpu_percent": 39.6, "host_available_bytes": 24315944960}
+{"elapsed": 854.6712694913149, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 855.286567772, "host_cpu_percent": 34.5, "host_available_bytes": 24287698944}
+{"elapsed": 855.6767621189356, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 856.295314821, "host_cpu_percent": 35.8, "host_available_bytes": 24547954688}
+{"elapsed": 856.6821537837386, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 857.3017878640001, "host_cpu_percent": 36.0, "host_available_bytes": 24296468480}
+{"elapsed": 857.6870201360434, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 858.3076020130001, "host_cpu_percent": 38.1, "host_available_bytes": 24390565888}
+{"elapsed": 858.6922365818173, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 859.313497353, "host_cpu_percent": 38.1, "host_available_bytes": 24425967616}
+{"elapsed": 859.6980181112885, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 860.3199308210001, "host_cpu_percent": 42.7, "host_available_bytes": 24271556608}
+{"elapsed": 860.7039563767612, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 861.322867283, "host_cpu_percent": 35.2, "host_available_bytes": 24361803776}
+{"elapsed": 861.7094681784511, "stage": "PX", "rss_bytes": 299016192, "peak_rss_bytes": 751202304, "cpu_seconds": 862.331513393, "host_cpu_percent": 35.6, "host_available_bytes": 24397410304}
+{"elapsed": 862.7150570638478, "stage": "PX", "rss_bytes": 299020288, "peak_rss_bytes": 751202304, "cpu_seconds": 863.339141302, "host_cpu_percent": 38.2, "host_available_bytes": 24302292992}
+{"elapsed": 863.7201963644475, "stage": "PX", "rss_bytes": 299020288, "peak_rss_bytes": 751202304, "cpu_seconds": 864.3450172150001, "host_cpu_percent": 35.0, "host_available_bytes": 24326451200}
+{"elapsed": 864.7259681746364, "stage": "PX", "rss_bytes": 299020288, "peak_rss_bytes": 751202304, "cpu_seconds": 865.349957577, "host_cpu_percent": 33.6, "host_available_bytes": 24294387712}
+{"elapsed": 865.7319315280765, "stage": "PX", "rss_bytes": 299020288, "peak_rss_bytes": 751202304, "cpu_seconds": 866.354889572, "host_cpu_percent": 33.4, "host_available_bytes": 24403886080}
+{"elapsed": 866.7378261089325, "stage": "PX", "rss_bytes": 299061248, "peak_rss_bytes": 751202304, "cpu_seconds": 867.3635970180001, "host_cpu_percent": 34.0, "host_available_bytes": 24298659840}
+{"elapsed": 867.7434421088547, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 868.368356587, "host_cpu_percent": 34.4, "host_available_bytes": 24387084288}
+{"elapsed": 868.7488883957267, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 869.376891065, "host_cpu_percent": 37.7, "host_available_bytes": 24430112768}
+{"elapsed": 869.754970472306, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 870.3843600890001, "host_cpu_percent": 33.9, "host_available_bytes": 24116858880}
+{"elapsed": 870.7610861323774, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 871.3906889220001, "host_cpu_percent": 34.4, "host_available_bytes": 24237510656}
+{"elapsed": 871.7665257565677, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 872.3952910380001, "host_cpu_percent": 34.9, "host_available_bytes": 24277331968}
+{"elapsed": 872.7721428051591, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 873.40412401, "host_cpu_percent": 40.2, "host_available_bytes": 24218918912}
+{"elapsed": 873.7775084003806, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 874.4089878440001, "host_cpu_percent": 36.2, "host_available_bytes": 24209543168}
+{"elapsed": 874.7831380441785, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 875.414004487, "host_cpu_percent": 34.9, "host_available_bytes": 24211419136}
+{"elapsed": 875.7888766843826, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 876.4228259050001, "host_cpu_percent": 34.4, "host_available_bytes": 24264556544}
+{"elapsed": 876.7942787986249, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 877.4276331030001, "host_cpu_percent": 35.1, "host_available_bytes": 24193273856}
+{"elapsed": 877.7995225246996, "stage": "PX", "rss_bytes": 422064128, "peak_rss_bytes": 751202304, "cpu_seconds": 878.432167531, "host_cpu_percent": 34.6, "host_available_bytes": 24401629184}
+{"elapsed": 878.8047615997493, "stage": "PX", "rss_bytes": 268533760, "peak_rss_bytes": 751202304, "cpu_seconds": 879.440859295, "host_cpu_percent": 34.9, "host_available_bytes": 24590680064}
+{"elapsed": 879.8099641483277, "stage": "PX", "rss_bytes": 268533760, "peak_rss_bytes": 751202304, "cpu_seconds": 880.4454593070001, "host_cpu_percent": 39.8, "host_available_bytes": 24291983360}
+{"elapsed": 880.8154513724148, "stage": "PX", "rss_bytes": 268533760, "peak_rss_bytes": 751202304, "cpu_seconds": 881.4502086370001, "host_cpu_percent": 43.2, "host_available_bytes": 24481079296}
+{"elapsed": 881.820939309895, "stage": "PX", "rss_bytes": 268533760, "peak_rss_bytes": 751202304, "cpu_seconds": 882.4593531400001, "host_cpu_percent": 42.4, "host_available_bytes": 24581382144}
+{"elapsed": 882.8267898894846, "stage": "PX", "rss_bytes": 276156416, "peak_rss_bytes": 751202304, "cpu_seconds": 883.463388753, "host_cpu_percent": 37.6, "host_available_bytes": 24296714240}
+{"elapsed": 883.8322105482221, "stage": "PX", "rss_bytes": 276156416, "peak_rss_bytes": 751202304, "cpu_seconds": 884.472071269, "host_cpu_percent": 34.8, "host_available_bytes": 24458543104}
+{"elapsed": 884.8371764328331, "stage": "PX", "rss_bytes": 276156416, "peak_rss_bytes": 751202304, "cpu_seconds": 885.477607605, "host_cpu_percent": 35.2, "host_available_bytes": 24564236288}
+{"elapsed": 885.8414130881429, "stage": "PX", "rss_bytes": 289357824, "peak_rss_bytes": 751202304, "cpu_seconds": 886.4811465170001, "host_cpu_percent": 34.4, "host_available_bytes": 24246669312}
+{"elapsed": 886.8461044318974, "stage": "PX", "rss_bytes": 289357824, "peak_rss_bytes": 751202304, "cpu_seconds": 887.4859717600001, "host_cpu_percent": 35.5, "host_available_bytes": 24390676480}
+{"elapsed": 887.8570567406714, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 888.4997113200001, "host_cpu_percent": 36.7, "host_available_bytes": 24526245888}
+{"elapsed": 888.8625484146178, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 889.503711625, "host_cpu_percent": 40.6, "host_available_bytes": 24248729600}
+{"elapsed": 889.8669910877943, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 890.508369925, "host_cpu_percent": 34.9, "host_available_bytes": 24402206720}
+{"elapsed": 890.8721211720258, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 891.5130631510001, "host_cpu_percent": 36.6, "host_available_bytes": 24545009664}
+{"elapsed": 891.877148527652, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 892.5218118820001, "host_cpu_percent": 38.6, "host_available_bytes": 24294162432}
+{"elapsed": 892.8820684347302, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 893.526590768, "host_cpu_percent": 35.3, "host_available_bytes": 24506507264}
+{"elapsed": 893.8870826885104, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 894.531283762, "host_cpu_percent": 39.6, "host_available_bytes": 24564551680}
+{"elapsed": 894.8921508416533, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 895.539976809, "host_cpu_percent": 34.9, "host_available_bytes": 24278360064}
+{"elapsed": 895.8964495360851, "stage": "PX", "rss_bytes": 289501184, "peak_rss_bytes": 751202304, "cpu_seconds": 896.5445123310001, "host_cpu_percent": 33.8, "host_available_bytes": 24421756928}
+{"elapsed": 896.9083114881068, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 897.557601664, "host_cpu_percent": 35.4, "host_available_bytes": 24469557248}
+{"elapsed": 897.9138385802507, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 898.5623010200001, "host_cpu_percent": 35.3, "host_available_bytes": 24196481024}
+{"elapsed": 898.9198325071484, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 899.5670415630001, "host_cpu_percent": 40.8, "host_available_bytes": 24317734912}
+{"elapsed": 899.9245741572231, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 900.57577153, "host_cpu_percent": 36.2, "host_available_bytes": 24358125568}
+{"elapsed": 900.9302443284541, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 901.580465877, "host_cpu_percent": 41.9, "host_available_bytes": 24206155776}
+{"elapsed": 901.9367304760963, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 902.589053907, "host_cpu_percent": 36.6, "host_available_bytes": 24386510848}
+{"elapsed": 902.9417243208736, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 903.594862795, "host_cpu_percent": 39.4, "host_available_bytes": 24507043840}
+{"elapsed": 903.9474381636828, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 904.598098317, "host_cpu_percent": 35.0, "host_available_bytes": 24269721600}
+{"elapsed": 904.9534272942692, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 905.6068521650001, "host_cpu_percent": 33.9, "host_available_bytes": 24509087744}
+{"elapsed": 905.9585080239922, "stage": "PX", "rss_bytes": 330559488, "peak_rss_bytes": 751202304, "cpu_seconds": 906.611429582, "host_cpu_percent": 35.0, "host_available_bytes": 24362741760}
+{"elapsed": 906.9640818592161, "stage": "PX", "rss_bytes": 366510080, "peak_rss_bytes": 751202304, "cpu_seconds": 907.6162175960001, "host_cpu_percent": 36.2, "host_available_bytes": 24246059008}
+{"elapsed": 907.9692756924778, "stage": "PX", "rss_bytes": 366510080, "peak_rss_bytes": 751202304, "cpu_seconds": 908.624641806, "host_cpu_percent": 35.1, "host_available_bytes": 24248639488}
+{"elapsed": 908.97460164316, "stage": "PX", "rss_bytes": 366510080, "peak_rss_bytes": 751202304, "cpu_seconds": 909.629285599, "host_cpu_percent": 34.7, "host_available_bytes": 24347140096}
+{"elapsed": 909.9798152018338, "stage": "PX", "rss_bytes": 366510080, "peak_rss_bytes": 751202304, "cpu_seconds": 910.6373922270001, "host_cpu_percent": 35.2, "host_available_bytes": 24197697536}
+{"elapsed": 910.9855197351426, "stage": "PX", "rss_bytes": 366510080, "peak_rss_bytes": 751202304, "cpu_seconds": 911.642638411, "host_cpu_percent": 33.7, "host_available_bytes": 24350154752}
+{"elapsed": 911.9904074408114, "stage": "PX", "rss_bytes": 366710784, "peak_rss_bytes": 751202304, "cpu_seconds": 912.6476573790001, "host_cpu_percent": 33.5, "host_available_bytes": 24457281536}
+{"elapsed": 912.996438452974, "stage": "PX", "rss_bytes": 366710784, "peak_rss_bytes": 751202304, "cpu_seconds": 913.6564075020001, "host_cpu_percent": 33.8, "host_available_bytes": 24168947712}
+{"elapsed": 914.0015264246613, "stage": "PX", "rss_bytes": 366710784, "peak_rss_bytes": 751202304, "cpu_seconds": 914.66112364, "host_cpu_percent": 35.4, "host_available_bytes": 24300503040}
+{"elapsed": 915.006798343733, "stage": "PX", "rss_bytes": 366710784, "peak_rss_bytes": 751202304, "cpu_seconds": 915.66552484, "host_cpu_percent": 34.6, "host_available_bytes": 24325427200}
+{"elapsed": 916.0122078191489, "stage": "PX", "rss_bytes": 272125952, "peak_rss_bytes": 751202304, "cpu_seconds": 916.673997353, "host_cpu_percent": 34.2, "host_available_bytes": 24404893696}
+{"elapsed": 917.0178910158575, "stage": "PX", "rss_bytes": 292560896, "peak_rss_bytes": 751202304, "cpu_seconds": 917.6785920140001, "host_cpu_percent": 34.2, "host_available_bytes": 24328273920}
+{"elapsed": 918.0230492409319, "stage": "PX", "rss_bytes": 300691456, "peak_rss_bytes": 751202304, "cpu_seconds": 918.682831789, "host_cpu_percent": 34.4, "host_available_bytes": 24293081088}
+{"elapsed": 919.0287696439773, "stage": "PX", "rss_bytes": 366800896, "peak_rss_bytes": 751202304, "cpu_seconds": 919.691311756, "host_cpu_percent": 34.3, "host_available_bytes": 24438800384}
+{"elapsed": 920.0348322633654, "stage": "PX", "rss_bytes": 366800896, "peak_rss_bytes": 751202304, "cpu_seconds": 920.695831657, "host_cpu_percent": 34.1, "host_available_bytes": 24210079744}
+{"elapsed": 921.0401069074869, "stage": "PX", "rss_bytes": 368582656, "peak_rss_bytes": 751202304, "cpu_seconds": 921.700341309, "host_cpu_percent": 43.1, "host_available_bytes": 24172728320}
+{"elapsed": 922.0457396358252, "stage": "PX", "rss_bytes": 357232640, "peak_rss_bytes": 751202304, "cpu_seconds": 922.708891699, "host_cpu_percent": 37.3, "host_available_bytes": 24367357952}
+{"elapsed": 923.0513500347733, "stage": "joint Newton", "rss_bytes": 330702848, "peak_rss_bytes": 751202304, "cpu_seconds": 923.7167637160001, "host_cpu_percent": 33.5, "host_available_bytes": 24255823872}
+{"elapsed": 924.0571570917964, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 924.722099143, "host_cpu_percent": 37.0, "host_available_bytes": 24327802880}
+{"elapsed": 925.062055375427, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 925.726864576, "host_cpu_percent": 36.0, "host_available_bytes": 24412291072}
+{"elapsed": 926.0666632447392, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 926.7314827490001, "host_cpu_percent": 37.6, "host_available_bytes": 24117927936}
+{"elapsed": 927.0717508047819, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 927.736095234, "host_cpu_percent": 38.1, "host_available_bytes": 24306679808}
+{"elapsed": 928.0775771681219, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 928.74450082, "host_cpu_percent": 42.7, "host_available_bytes": 24391569408}
+{"elapsed": 929.0834004487842, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 929.7490425210001, "host_cpu_percent": 35.0, "host_available_bytes": 24111411200}
+{"elapsed": 930.0888081528246, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 930.757504794, "host_cpu_percent": 35.8, "host_available_bytes": 24326680576}
+{"elapsed": 931.0941515564919, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 931.763874568, "host_cpu_percent": 34.8, "host_available_bytes": 24387493888}
+{"elapsed": 932.0990689080209, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 932.766287208, "host_cpu_percent": 35.1, "host_available_bytes": 24125689856}
+{"elapsed": 933.1048332545906, "stage": "joint Newton", "rss_bytes": 461160448, "peak_rss_bytes": 751202304, "cpu_seconds": 933.7749781790001, "host_cpu_percent": 34.4, "host_available_bytes": 24383246336}
+{"elapsed": 934.1098749674857, "stage": "joint Newton", "rss_bytes": 369074176, "peak_rss_bytes": 751202304, "cpu_seconds": 934.78124197, "host_cpu_percent": 35.9, "host_available_bytes": 24474959872}
+{"elapsed": 935.1153738256544, "stage": "joint Newton", "rss_bytes": 461172736, "peak_rss_bytes": 751202304, "cpu_seconds": 935.784090308, "host_cpu_percent": 34.8, "host_available_bytes": 24104357888}
+{"elapsed": 936.1203772407025, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 936.792494303, "host_cpu_percent": 36.2, "host_available_bytes": 24194400256}
+{"elapsed": 937.1257130987942, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 937.7972094700001, "host_cpu_percent": 35.7, "host_available_bytes": 24262569984}
+{"elapsed": 938.1304037198424, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 938.801825119, "host_cpu_percent": 35.3, "host_available_bytes": 23976198144}
+{"elapsed": 939.1354487519711, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 939.8066924330001, "host_cpu_percent": 35.6, "host_available_bytes": 24143278080}
+{"elapsed": 940.1405875701457, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 940.8153679760001, "host_cpu_percent": 40.4, "host_available_bytes": 24277245952}
+{"elapsed": 941.1466928496957, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 941.8200722400001, "host_cpu_percent": 43.1, "host_available_bytes": 23981998080}
+{"elapsed": 942.1537866443396, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 942.8288443470001, "host_cpu_percent": 37.9, "host_available_bytes": 23954755584}
+{"elapsed": 943.1590013559908, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 943.8335365490001, "host_cpu_percent": 39.3, "host_available_bytes": 24110792704}
+{"elapsed": 944.1642771996558, "stage": "joint Newton", "rss_bytes": 461344768, "peak_rss_bytes": 751202304, "cpu_seconds": 944.842275111, "host_cpu_percent": 42.0, "host_available_bytes": 24028155904}
+{"elapsed": 945.1693990360945, "stage": "joint Newton", "rss_bytes": 285261824, "peak_rss_bytes": 751202304, "cpu_seconds": 945.848545412, "host_cpu_percent": 38.1, "host_available_bytes": 24230395904}
+{"elapsed": 946.1754907406867, "stage": "joint Newton", "rss_bytes": 337244160, "peak_rss_bytes": 751202304, "cpu_seconds": 946.8515834330001, "host_cpu_percent": 35.4, "host_available_bytes": 24236482560}
+{"elapsed": 947.180313963443, "stage": "joint Newton", "rss_bytes": 337244160, "peak_rss_bytes": 751202304, "cpu_seconds": 947.860297048, "host_cpu_percent": 36.0, "host_available_bytes": 24155127808}
+{"elapsed": 948.1848902218044, "stage": "joint Newton", "rss_bytes": 277037056, "peak_rss_bytes": 751202304, "cpu_seconds": 948.864863968, "host_cpu_percent": 36.7, "host_available_bytes": 24269996032}
+{"elapsed": 949.1902207620442, "stage": "joint Newton", "rss_bytes": 333012992, "peak_rss_bytes": 751202304, "cpu_seconds": 949.869494207, "host_cpu_percent": 35.1, "host_available_bytes": 24099233792}
+{"elapsed": 950.1956480648369, "stage": "joint Newton", "rss_bytes": 337227776, "peak_rss_bytes": 751202304, "cpu_seconds": 950.874178334, "host_cpu_percent": 34.9, "host_available_bytes": 24171855872}
+{"elapsed": 951.2021132111549, "stage": "joint Newton", "rss_bytes": 337227776, "peak_rss_bytes": 751202304, "cpu_seconds": 951.882866763, "host_cpu_percent": 35.7, "host_available_bytes": 24174026752}
+{"elapsed": 952.2085090894252, "stage": "joint Newton", "rss_bytes": 269398016, "peak_rss_bytes": 751202304, "cpu_seconds": 952.891735891, "host_cpu_percent": 36.3, "host_available_bytes": 24304623616}
+{"elapsed": 953.2142887860537, "stage": "joint Newton", "rss_bytes": 304492544, "peak_rss_bytes": 751202304, "cpu_seconds": 953.896482998, "host_cpu_percent": 34.8, "host_available_bytes": 24167047168}
+{"elapsed": 954.2198119405657, "stage": "joint Newton", "rss_bytes": 304492544, "peak_rss_bytes": 751202304, "cpu_seconds": 954.9010053940001, "host_cpu_percent": 36.0, "host_available_bytes": 24182018048}
+{"elapsed": 955.2246164567769, "stage": "joint Newton", "rss_bytes": 304492544, "peak_rss_bytes": 751202304, "cpu_seconds": 955.910163183, "host_cpu_percent": 35.0, "host_available_bytes": 24429604864}
+{"elapsed": 956.2296594846994, "stage": "joint Newton", "rss_bytes": 312766464, "peak_rss_bytes": 751202304, "cpu_seconds": 956.914500671, "host_cpu_percent": 39.4, "host_available_bytes": 24141713408}
+{"elapsed": 957.2348203547299, "stage": "joint Newton", "rss_bytes": 312766464, "peak_rss_bytes": 751202304, "cpu_seconds": 957.9192313660001, "host_cpu_percent": 36.6, "host_available_bytes": 24386830336}
+{"elapsed": 958.2403834611177, "stage": "joint Newton", "rss_bytes": 312766464, "peak_rss_bytes": 751202304, "cpu_seconds": 958.9279318040001, "host_cpu_percent": 34.5, "host_available_bytes": 24426131456}
+{"elapsed": 959.245092779398, "stage": "joint Newton", "rss_bytes": 331038720, "peak_rss_bytes": 751202304, "cpu_seconds": 959.9323489320001, "host_cpu_percent": 34.5, "host_available_bytes": 24126177280}
+{"elapsed": 960.2502140440047, "stage": "joint Newton", "rss_bytes": 331038720, "peak_rss_bytes": 751202304, "cpu_seconds": 960.9369626280001, "host_cpu_percent": 35.9, "host_available_bytes": 24342093824}
+{"elapsed": 961.255406813696, "stage": "joint Newton", "rss_bytes": 331038720, "peak_rss_bytes": 751202304, "cpu_seconds": 961.9416731270001, "host_cpu_percent": 40.7, "host_available_bytes": 24395923456}
+{"elapsed": 962.2603005096316, "stage": "joint Newton", "rss_bytes": 331038720, "peak_rss_bytes": 751202304, "cpu_seconds": 962.950283115, "host_cpu_percent": 34.7, "host_available_bytes": 24137252864}
+{"elapsed": 963.2652527466416, "stage": "joint Newton", "rss_bytes": 331038720, "peak_rss_bytes": 751202304, "cpu_seconds": 963.95531141, "host_cpu_percent": 33.7, "host_available_bytes": 24097140736}
+{"elapsed": 964.2700984422117, "stage": "joint Newton", "rss_bytes": 334716928, "peak_rss_bytes": 751202304, "cpu_seconds": 964.9592242800001, "host_cpu_percent": 36.1, "host_available_bytes": 24385769472}
+{"elapsed": 965.2749072387815, "stage": "joint Newton", "rss_bytes": 334811136, "peak_rss_bytes": 751202304, "cpu_seconds": 965.963973052, "host_cpu_percent": 34.9, "host_available_bytes": 24122413056}
+{"elapsed": 966.2803368140012, "stage": "joint Newton", "rss_bytes": 334811136, "peak_rss_bytes": 751202304, "cpu_seconds": 966.9726724010001, "host_cpu_percent": 33.9, "host_available_bytes": 24344461312}
+{"elapsed": 967.2852286957204, "stage": "joint Newton", "rss_bytes": 334811136, "peak_rss_bytes": 751202304, "cpu_seconds": 967.977194884, "host_cpu_percent": 35.0, "host_available_bytes": 24418553856}
+{"elapsed": 968.2897623833269, "stage": "joint Newton", "rss_bytes": 334811136, "peak_rss_bytes": 751202304, "cpu_seconds": 968.9815924840001, "host_cpu_percent": 33.7, "host_available_bytes": 24111017984}
+{"elapsed": 969.2948278039694, "stage": "joint Newton", "rss_bytes": 360890368, "peak_rss_bytes": 751202304, "cpu_seconds": 969.9862171100001, "host_cpu_percent": 33.8, "host_available_bytes": 24218099712}
+{"elapsed": 970.2997256685048, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 970.9907646920001, "host_cpu_percent": 42.2, "host_available_bytes": 24298221568}
+{"elapsed": 971.3045151885599, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 971.9994633, "host_cpu_percent": 34.6, "host_available_bytes": 24041709568}
+{"elapsed": 972.3093108683825, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 973.003991348, "host_cpu_percent": 34.2, "host_available_bytes": 24153821184}
+{"elapsed": 973.3138900920749, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 974.0085385890001, "host_cpu_percent": 34.5, "host_available_bytes": 24184283136}
+{"elapsed": 974.3186295963824, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 975.01308914, "host_cpu_percent": 36.0, "host_available_bytes": 24196448256}
+{"elapsed": 975.3231880404055, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 976.017686345, "host_cpu_percent": 34.1, "host_available_bytes": 24093458432}
+{"elapsed": 976.3283890169114, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 977.026302126, "host_cpu_percent": 33.6, "host_available_bytes": 24308137984}
+{"elapsed": 977.3328809719533, "stage": "joint Newton", "rss_bytes": 374132736, "peak_rss_bytes": 751202304, "cpu_seconds": 978.0308967760001, "host_cpu_percent": 33.7, "host_available_bytes": 24355254272}
+{"elapsed": 978.3379428051412, "stage": "joint Newton", "rss_bytes": 387018752, "peak_rss_bytes": 751202304, "cpu_seconds": 979.0371266310001, "host_cpu_percent": 33.8, "host_available_bytes": 24047284224}
+{"elapsed": 979.3431495521218, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 980.040191184, "host_cpu_percent": 33.7, "host_available_bytes": 24148307968}
+{"elapsed": 980.3473862502724, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 981.04481137, "host_cpu_percent": 33.7, "host_available_bytes": 24245346304}
+{"elapsed": 981.3520939555019, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 982.049397264, "host_cpu_percent": 33.4, "host_available_bytes": 24001961984}
+{"elapsed": 982.3573853392154, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 983.05795156, "host_cpu_percent": 33.4, "host_available_bytes": 24110092288}
+{"elapsed": 983.3617700953037, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 984.06395835, "host_cpu_percent": 33.6, "host_available_bytes": 24145797120}
+{"elapsed": 984.3666416592896, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 985.0670723860001, "host_cpu_percent": 33.4, "host_available_bytes": 24166219776}
+{"elapsed": 985.3713798541576, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 986.071597887, "host_cpu_percent": 33.5, "host_available_bytes": 24065204224}
+{"elapsed": 986.3761589340866, "stage": "joint Newton", "rss_bytes": 413356032, "peak_rss_bytes": 751202304, "cpu_seconds": 987.0761942690001, "host_cpu_percent": 33.8, "host_available_bytes": 24344477696}
+{"elapsed": 987.382023671642, "stage": "joint Newton", "rss_bytes": 330547200, "peak_rss_bytes": 751202304, "cpu_seconds": 988.084780868, "host_cpu_percent": 33.5, "host_available_bytes": 24398200832}
+{"elapsed": 988.3870723284781, "stage": "joint Newton", "rss_bytes": 461271040, "peak_rss_bytes": 751202304, "cpu_seconds": 989.089301481, "host_cpu_percent": 33.4, "host_available_bytes": 23978602496}
+{"elapsed": 989.3917629029602, "stage": "joint Newton", "rss_bytes": 461271040, "peak_rss_bytes": 751202304, "cpu_seconds": 990.093833625, "host_cpu_percent": 33.7, "host_available_bytes": 24108498944}
+{"elapsed": 990.3967661336064, "stage": "joint Newton", "rss_bytes": 461271040, "peak_rss_bytes": 751202304, "cpu_seconds": 991.1025028160001, "host_cpu_percent": 34.3, "host_available_bytes": 24132038656}
+{"elapsed": 991.4020871762186, "stage": "joint Newton", "rss_bytes": 461271040, "peak_rss_bytes": 751202304, "cpu_seconds": 992.1072851490001, "host_cpu_percent": 36.6, "host_available_bytes": 23966179328}
+{"elapsed": 992.40805141069, "stage": "joint Newton", "rss_bytes": 461271040, "peak_rss_bytes": 751202304, "cpu_seconds": 993.111928122, "host_cpu_percent": 33.7, "host_available_bytes": 24060149760}
+{"elapsed": 993.413251651451, "stage": "joint Newton", "rss_bytes": 461352960, "peak_rss_bytes": 751202304, "cpu_seconds": 994.1206478700001, "host_cpu_percent": 33.6, "host_available_bytes": 24096133120}
+{"elapsed": 994.4178384598345, "stage": "joint Newton", "rss_bytes": 461352960, "peak_rss_bytes": 751202304, "cpu_seconds": 995.125275963, "host_cpu_percent": 33.7, "host_available_bytes": 23959146496}
+{"elapsed": 995.4229208920151, "stage": "joint Newton", "rss_bytes": 461352960, "peak_rss_bytes": 751202304, "cpu_seconds": 996.129888677, "host_cpu_percent": 33.6, "host_available_bytes": 24017211392}
+{"elapsed": 996.4281034041196, "stage": "joint Newton", "rss_bytes": 461352960, "peak_rss_bytes": 751202304, "cpu_seconds": 997.13453703, "host_cpu_percent": 34.1, "host_available_bytes": 23971663872}

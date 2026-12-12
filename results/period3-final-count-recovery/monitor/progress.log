@@ -1,22 +1,22 @@
 PERIOD-3 COUNT RESPONSE RECOVERY
-Last updated: 2026-12-12 22:53:42 CST
+Last updated: 2026-12-12 22:56:22 CST
 poisson local validation: checkpoint available
 nb local validation: checkpoint available
 poisson formal completed 0 / 10; full preflights completed 0 / 2
 nb formal completed 0 / 10; full preflights completed 0 / 2
 Assigned workers: 1
 Ready: 0
-nb-0036 Adaptive PX and joint Newton elapsed 830s
+nb-0036 Adaptive PX and joint Newton elapsed 990s
 Review: preliminary Markdown available; final recovery report pending
 poisson formal completed 0 / 10; full preflights completed 0 / 2
 Assigned workers: 1
 Ready: 0
-poisson-0036 Adaptive PX and joint Newton elapsed 500s
+poisson-0036 Adaptive PX and joint Newton elapsed 660s
 Review: preliminary Markdown available; final recovery report pending
    8225       0  0.0 13140 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/queue_run.py
-   8233       0  0.0 626372 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/oracle_probe.py train --extended
+   8233       0  0.0 606196 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/oracle_probe.py train --extended
    8520       0  0.0 13212 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/queue_run.py poisson
-   8663       0  0.0 235780 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/move_audit.py nb --limit 2
+   8663       0  0.0 230672 /root/miniconda3/envs/myconda/bin/python research-notes/period3-final-count-recovery/move_audit.py nb --limit 2
 Active workers: 4 / 12
 CPU utilization: 33.4%
-Last local sync: 2026-12-12 22:52:58 CST
+Last local sync: 2026-12-12 22:55:36 CST
