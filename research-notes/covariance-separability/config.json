@@ -1,0 +1,14 @@
+{
+  "study": "covariance-separability-oracle-v1",
+  "phase": "oracle_only",
+  "seeds": [12080731, 12081731, 12082731, 12083731, 12084731],
+  "integration_seed_base": 8419033,
+  "design": {"n": 400, "T": 50, "K": 4, "p": 12, "q": 10, "r": 4, "family": "binary", "link": "logit"},
+  "strong_a": [1.6, 0.20, 0.05, "original_pair_4", 0.05],
+  "strong_b_permutation": [2, 1, 0, 3, 4],
+  "orthogonal_b_permutation": [2, 3, 0, 1, 4],
+  "full": {"powers": [12, 13, 14], "scrambles_per_power": 2},
+  "pca": {"primary_hermite": 9, "check_hermite": 11, "rqmc_powers": [12, 13]},
+  "precision": {"mean_abs_probability_difference": 0.001, "map_disagreement": 0.01, "absolute_ll_difference_per_subject": 0.002},
+  "frozen_inputs": {"model_sha256": "e63cd2825df31768462479b32ad46a30b5caaa227e956ba5e5bcd830eb6b2984", "study_sha256": "c3682e352f49d60c209cf57baba3eb33dfe69696778f429620ee592ca5f95083"}
+}

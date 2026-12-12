@@ -1,0 +1,45 @@
+{
+  "job": {
+    "id": "sensitivity-n200-0002",
+    "module": "sensitivity",
+    "rep": 2,
+    "tag": "n200",
+    "needs": [],
+    "ordinal": 135,
+    "seeds": {
+      "init": 3709992960,
+      "fit": 1697775616,
+      "synthetic": 1139539968,
+      "subset": 108789760,
+      "train": 464912384,
+      "test": 937558016
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": true,
+  "seconds": 997.0191285610199,
+  "ended": 1797060966.1118996,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "certificate.json": "2686771f3436b66cc3ca63893bb44281618838a34abbc5eab41fdd56ca7a06df",
+    "checkpoint-fit.json": "38e4cb2f32444d5182796d2fd66e6f5a3dadd4c5808e1bf6ba6b90e7934cc872",
+    "checkpoint-last-accepted.json": "af8326b93c045584467a7dbd980b9b3308754599284d693d638580b1e2576358",
+    "data.npz": "4cc3e9cd211e7b4dfc6e672d694eacc55a290a55e966d6111944c8c102afb885",
+    "initial.json": "b44fdf68b3c81c9be4e40bc84c1f8888a4d0f3d9445537ad17434c923436a6d3",
+    "iterations.jsonl": "66f8f9635feb78f488050e95749b8b3bb1f28cd17fd2d64ced2a8c8935e05ab9",
+    "job.json": "1e903871ab1746ed23b7fe1304ad78078c71b651d61eebaba0f035ad28d3a065",
+    "posteriors.npz": "2fd6a46308b0e279d9417bc70444ac95d79ff3fa9303e99df139090d04e3fe74",
+    "resources.jsonl": "7851cab1a0d15b858becef98820edead6afa390ccf76d3a3f6b20ce1caf65349",
+    "result.json": "a5340b709b6add6c614d96e85994cf8692a5e47866f4ec0cc0e2a9b68b8e057b",
+    "startup-error.json": "b69554af745cd4df3c46721536bcf82ccf88284dba2580ed728067e847133871",
+    "train_full.json": "fd816a11ecced332845dc3ee5e416f35df12b5fe1b354d5f93dc601c55d047c7",
+    "train_full.jsonl": "5da5cc8b262c4b35509b9169690385520b913d689edc1d394856a6c22f94abf4",
+    "train_full.npz": "025e1a8bc0811805eae62aba9654730df2b7611a676c668da67d5327f706af06",
+    "train_pca.json": "e71d3ac92b6a57d5730630c14efc1df5d83273b5929323d59f6e77df7957325b",
+    "train_pca.jsonl": "608d7f6e65f70e9698eea7c9de1a23862ea63a3fed7f0371ee4b5392466a5ed4",
+    "train_pca.npz": "94df8106c4e0772be433985eda573cb39563f2f522c9ef674372800f2c6d506c",
+    "worker.log": "b3e7a67e4653cbe8fb205bdcf270ad9aee464f10b532c7f0e96ac53e8334a5c8"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "rep": 5,
+  "spec_sha256": "62951b692e16df69739c01258da74983b8abffd892339fe54200c5e3012aeb5a",
+  "production_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5",
+  "data_seed": 12222711,
+  "test_seed": 12920713,
+  "init_seed": 589356121,
+  "fit_seed": 675257442,
+  "test_integration_seed": 8301978
+}

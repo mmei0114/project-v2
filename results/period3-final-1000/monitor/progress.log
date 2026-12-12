@@ -1,0 +1,41 @@
+==============================================================
+ PERIOD-3 FINAL MONTE CARLO SIMULATION
+==============================================================
+Status                : PAUSED AT 100
+Last updated          : 2026-12-11 16:47:25 UTC
+Server                : AMD EPYC 7K62
+Allocated CPU         : 16 vCPU
+Allocated memory      : 32.0 GiB
+Active workers        : 0
+[====--------------------------------------------] 10.00%
+Completed             : 100/1000
+Running               : 0
+Pending               : 900
+Terminal errors       : 0
+Dispatch limit        : 100
+Deferred beyond limit : 900
+MLE outputs           : 100
+MLE certified         : 92
+MLE not certified     : 8
+Certification rate    : 92.00%
+Full Oracle done      : 100
+PCA Oracle done       : 100
+Marginal-only done    : 100
+Random Effects done   : 100
+Elapsed               : 5:59:32
+Throughput            : 16.69/hour
+Recent throughput     : 21.00/hour
+Estimated remaining   : 0:00:00
+Estimated finish      : 2026-12-11 16:47:25 UTC
+CPU utilization       : 6.3%
+CPU steal (host)      : 0.0%
+Memory usage          : 1.53/32.0 GiB
+Swap usage            : 0.00 GiB
+Disk available        : 79.08 GiB
+Last completed        : replication_0099
+Last completion       : 2026-12-11 16:47:21 UTC
+Last local sync       : 2026-12-11 16:43:50 UTC
+Local verified        : 99
+
+Active replication IDs
+==============================================================

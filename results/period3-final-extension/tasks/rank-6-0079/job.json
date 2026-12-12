@@ -1,0 +1,16 @@
+{
+  "id": "rank-6-0079",
+  "module": "rank",
+  "rep": 79,
+  "tag": "6",
+  "needs": [],
+  "ordinal": 317,
+  "seeds": {
+    "init": 1952579584,
+    "fit": 3588358144,
+    "synthetic": 459014144,
+    "subset": 1182269440,
+    "train": 661520384,
+    "test": 1763573760
+  }
+}

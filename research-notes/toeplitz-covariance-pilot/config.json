@@ -1,0 +1,17 @@
+{
+  "protocol": "toeplitz-covariance-pilot-v1",
+  "replicates": [1, 2, 3],
+  "pairs_from": "results/dense-covariance-pilot",
+  "dimensions": {"n":400,"test_n":120,"T":50,"K":4,"p":12,"q":10,"r":4},
+  "rho": 0.8,
+  "trace": 3.94142136,
+  "gamma": 1.5,
+  "coordinate_order": ["cos1","sin1","cos2","sin2","cos3","sin3","cos4","sin4","cos5","sin5"],
+  "fit_workers": 3,
+  "oracle_workers": 2,
+  "rqmc_powers": {"full": [13,14,15,16]},
+  "pca_orders": [9,11],
+  "precision": {"mean_abs_probability_difference": 0.001, "map_disagreement": 0.01, "absolute_ll_difference_per_subject": 0.002},
+  "easy_settings_sha256": "62951b692e16df69739c01258da74983b8abffd892339fe54200c5e3012aeb5a",
+  "production_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5"
+}

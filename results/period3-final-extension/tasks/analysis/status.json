@@ -1,0 +1,51 @@
+{
+  "job": {
+    "id": "analysis",
+    "module": "analysis",
+    "rep": 0,
+    "tag": "",
+    "needs": [],
+    "ordinal": 0,
+    "seeds": {
+      "init": 1880621056,
+      "fit": 1711013888,
+      "synthetic": 1131413504,
+      "subset": 2432303104,
+      "train": 887881728,
+      "test": 2509504512
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": null,
+  "seconds": 15.392430782318115,
+  "ended": 1797059794.5966508,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "figures/ari-distributions.pdf": "0a2eeb97357fa9c390219c67c07a74fa58ca70debd04ee12724151e6c7c8ad82",
+    "figures/ari-distributions.png": "ec268f73e2ab7d3f4769e550157066c49b72bcf8f602e7fcad313723312c68ca",
+    "figures/certification-and-cost.pdf": "f50f2a26415e507faeedd21c37f1b72cb8a50f333cba8e63eb35c1a4ba226a98",
+    "figures/certification-and-cost.png": "fd6f6611b3a215e57b23fb930b6fdc1e7d75aa12aad452c940e7165e84c2f4ad",
+    "figures/coefficient-covariances.pdf": "daf3a4f92c748e273437d3d0187f3479e739c44748e2523fdc059adf45817cc5",
+    "figures/coefficient-covariances.png": "b25a1e9513875a591826e26ff0ddd738046a99c7c211cf5b9421ba1b2d225cb1",
+    "figures/confusion-and-recall.pdf": "deb194f0014fb59f1a5ac3d13d20eb1f8629b27b4a27e3e8c2e228f36cb348b0",
+    "figures/confusion-and-recall.png": "03ddf509c22e8d07e70eeb4401771209a8a8074ee2fd1e6faac94dbe846e64c7",
+    "figures/cumulative-monte-carlo.pdf": "cb300ee9c483e35146b19e99ae939b532fb8a2630e4acd24849f491c7fe5bae5",
+    "figures/cumulative-monte-carlo.png": "e8a70da05bc3678c320c60b8d6a86c644abd4df78566be8660ded9addf23f5d1",
+    "figures/oracle-paired-ari.pdf": "637eebe8bb7ebe1628fd4561dd0762aa6cb53e8332d188a2b0501505badb7a6d",
+    "figures/oracle-paired-ari.png": "7b2cf7c42615d9c9c7c0f2d4949a2a4a73332ee2452e7386dfe77b52936f493f",
+    "figures/pattern-and-spectrum.pdf": "6b145a990befe45d749bddd791066ceaee36b3b8784b54240b62c6f1395d5b2b",
+    "figures/pattern-and-spectrum.png": "7f63e0ef3cad47987a8ca10e8311dda41c76717250a594186b7bc62a228afaea",
+    "figures/recovery-distributions.pdf": "0940886043eaec7f4b3468676459527713d9304e7717727621607c6d90b3a10b",
+    "figures/recovery-distributions.png": "8f4aa12068fe241ced4e9613d7a9513131df9b187dadaf4e0e95a98225620a20",
+    "figures/representative-fits.pdf": "277d5c311205e2578e982e0fba054c131796c9a3a4b70170993f615b241140a9",
+    "figures/representative-fits.png": "e78bd55240aa9bc814383799d13e879b928175392d173bee2770b29917a3a26e",
+    "figures/visit-covariances.pdf": "c6ea52d124a1c01be9a1d5e9118faac15cec98c859b81fa0711aa591e2f6ea1b",
+    "figures/visit-covariances.png": "134649968d0a1b410dc9002a6cf588b54c144dd9119065becb10bf3a486e3f13",
+    "job.json": "a8855dd4bebe6968b714cedb55e1bd99c1a10d91adba7ceefdec741fdb0b7456",
+    "result.json": "515486791ca455495798d40877961a1821c183125af5cfee7f682f3e7ba4e62d",
+    "truth/design.json": "2cdf1f709ce0df49ebf38db185a8e69787005a4925ac137c6cfa85e2389620be",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

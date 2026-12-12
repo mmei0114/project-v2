@@ -1,0 +1,14 @@
+{
+  "protocol": "toeplitz-pattern-comparison-v1",
+  "scenarios": {"enhanced": "enhanced-toeplitz-pilot", "period3": "period3-toeplitz-pilot"},
+  "rho": 0.9,
+  "trace": 3.94142136,
+  "replicates": [1, 2, 3],
+  "original": "results/toeplitz-covariance-pilot",
+  "dimensions": {"n": 400, "test_n": 120, "T": 50, "K": 4, "p": 12, "q": 10, "r": 4},
+  "oracle_hermite_fallback_pairs": [[11, 13], [13, 15], [15, 17]],
+  "oracle_rqmc_fallback_powers": [17, 18],
+  "marginal_orders": [256, 512],
+  "oracle_workers": 3,
+  "fit_workers": 3
+}

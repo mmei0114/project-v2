@@ -1,0 +1,16 @@
+{
+  "id": "sensitivity-gamma05-0019",
+  "module": "sensitivity",
+  "rep": 19,
+  "tag": "gamma05",
+  "needs": [],
+  "ordinal": 160,
+  "seeds": {
+    "init": 4100063232,
+    "fit": 2480406528,
+    "synthetic": 1686634496,
+    "subset": 58982400,
+    "train": 1356464128,
+    "test": 3736731648
+  }
+}

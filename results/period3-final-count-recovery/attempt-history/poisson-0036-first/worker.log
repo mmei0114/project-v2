@@ -1,0 +1,35 @@
+/root/period3-extension-project/src/model.py:116: RuntimeWarning: overflow encountered in exp
+  return y*e-np.exp(e)
+/root/period3-extension-project/src/adaptive_mcem.py:62: RuntimeWarning: invalid value encountered in multiply
+  diff[ix] += (((lk*d.mask[:,None,:]).sum(-1)+prior+logpi)*w[k,:,ix]).sum(0)
+/root/miniconda3/envs/myconda/lib/python3.13/site-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)
+Traceback (most recent call last):
+  File "/root/period3-extension-project/research-notes/period3-final-count-recovery/pilot.py", line 120, in <module>
+    run(sys.argv[1],int(sys.argv[2]))
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/period3-extension-project/research-notes/period3-final-count-recovery/pilot.py", line 61, in run
+    p,tr=fit(d,initial,policy,settings,seeds["fit"],log)
+         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/period3-extension-project/src/validate_fixed_endpoint.py", line 75, in fit
+    p,initial = adaptive_fit(d,p,px,seed,"pxmcem",lambda x:write(dict(phase="PX",**x)),
+                ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             policy=policy,max_seconds=cfg["px_seconds"],stop_after=switch)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/period3-extension-project/src/adaptive_mcem.py", line 271, in adaptive_fit
+    write(dict(kind="attempt",**row))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/period3-extension-project/src/validate_fixed_endpoint.py", line 75, in <lambda>
+    p,initial = adaptive_fit(d,p,px,seed,"pxmcem",lambda x:write(dict(phase="PX",**x)),
+                                                           ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/period3-extension-project/research-notes/easy-mle-pilot/run.py", line 157, in log
+    f.write(json.dumps(enriched,allow_nan=False)+"\n")
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/myconda/lib/python3.13/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/root/miniconda3/envs/myconda/lib/python3.13/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/root/miniconda3/envs/myconda/lib/python3.13/json/encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+ValueError: Out of range float values are not JSON compliant: nan

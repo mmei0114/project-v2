@@ -1,0 +1,850 @@
+{
+  "meta": {
+    "data_seed": 1115422720,
+    "test_seed": 911212544,
+    "init_seed": 2543583232,
+    "fit_seed": 4225236992,
+    "train_integration_seed": 2261385216,
+    "test_integration_seed": 3144810496,
+    "rep": 41,
+    "config_sha256": "29ff558949fce8b6f42fb68e62d3679f5529d980355a6fede5ae3e19219b60f5",
+    "study_scenario": "period3-final-1000",
+    "streams": {
+      "train": 1115422720,
+      "test": 911212544,
+      "mcmc": 4225236992,
+      "newton": 4225256863,
+      "deterministic_px": 4225237121,
+      "endpoint": 4225237813,
+      "fixed_chains": 4225244319,
+      "local_reference": 4225246171
+    }
+  },
+  "assessment": {
+    "train": {
+      "marginal": {
+        "ari": 0.3905664995411257,
+        "nmi": 0.49584540255862014,
+        "accuracy": 0.655,
+        "misclassification": 0.345,
+        "fixed": 0.9875,
+        "covariance": 0.665,
+        "brier": 0.43865605357546433,
+        "confusion": [
+          [
+            80,
+            32,
+            1,
+            0
+          ],
+          [
+            33,
+            77,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            53,
+            36
+          ],
+          [
+            0,
+            1,
+            32,
+            52
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            222,
+            3
+          ],
+          [
+            2,
+            173
+          ]
+        ],
+        "covariance_ari": 0.10666161136830599,
+        "covariance_accuracy": 0.665,
+        "covariance_confusion": [
+          [
+            135,
+            68
+          ],
+          [
+            66,
+            131
+          ]
+        ],
+        "covariance_brier": 0.4220688613564936,
+        "max_posterior": 0.6944578254783247,
+        "entropy": 0.6095017781777009,
+        "log_likelihood": -12902.273143798167,
+        "log_per_subject": -32.255682859495415,
+        "recall": [
+          0.7079646017699115,
+          0.6875,
+          0.5888888888888889,
+          0.611764705882353
+        ]
+      },
+      "full": {
+        "ari": 0.8048048083211395,
+        "nmi": 0.7755887526399926,
+        "accuracy": 0.9225,
+        "misclassification": 0.0775,
+        "fixed": 0.985,
+        "covariance": 0.935,
+        "brier": 0.1110000730458879,
+        "confusion": [
+          [
+            103,
+            8,
+            2,
+            0
+          ],
+          [
+            6,
+            104,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            83,
+            5
+          ],
+          [
+            0,
+            0,
+            6,
+            79
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            221,
+            4
+          ],
+          [
+            2,
+            173
+          ]
+        ],
+        "covariance_ari": 0.7562894591321732,
+        "covariance_accuracy": 0.935,
+        "covariance_confusion": [
+          [
+            190,
+            13
+          ],
+          [
+            13,
+            184
+          ]
+        ],
+        "covariance_brier": 0.09618531917311167,
+        "max_posterior": 0.9187591886172123,
+        "entropy": 0.19802336278453542,
+        "log_likelihood": -11366.904186712769,
+        "log_per_subject": -28.417260466781922,
+        "recall": [
+          0.911504424778761,
+          0.9285714285714286,
+          0.9222222222222223,
+          0.9294117647058824
+        ]
+      },
+      "pca": {
+        "ari": 0.7914393559005704,
+        "nmi": 0.7648249973874507,
+        "accuracy": 0.915,
+        "misclassification": 0.085,
+        "fixed": 0.9875,
+        "covariance": 0.925,
+        "brier": 0.11684011722440868,
+        "confusion": [
+          [
+            104,
+            8,
+            1,
+            0
+          ],
+          [
+            6,
+            104,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            81,
+            7
+          ],
+          [
+            0,
+            0,
+            8,
+            77
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            222,
+            3
+          ],
+          [
+            2,
+            173
+          ]
+        ],
+        "covariance_ari": 0.7218030642088773,
+        "covariance_accuracy": 0.925,
+        "covariance_confusion": [
+          [
+            188,
+            15
+          ],
+          [
+            15,
+            182
+          ]
+        ],
+        "covariance_brier": 0.10465577588843908,
+        "max_posterior": 0.9340134239838386,
+        "entropy": 0.16058617465327132,
+        "log_likelihood": -11439.503302820878,
+        "log_per_subject": -28.598758257052197,
+        "recall": [
+          0.9203539823008849,
+          0.9285714285714286,
+          0.9,
+          0.9058823529411765
+        ]
+      }
+    },
+    "test": {
+      "marginal": {
+        "ari": 0.3756204570361292,
+        "nmi": 0.5325838910941657,
+        "accuracy": 0.6,
+        "misclassification": 0.4,
+        "fixed": 1.0,
+        "covariance": 0.6,
+        "brier": 0.48179891911393075,
+        "confusion": [
+          [
+            19,
+            9,
+            0,
+            0
+          ],
+          [
+            8,
+            22,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            12,
+            13
+          ],
+          [
+            0,
+            0,
+            18,
+            19
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            58,
+            0
+          ],
+          [
+            0,
+            62
+          ]
+        ],
+        "covariance_ari": 0.031963079092926734,
+        "covariance_accuracy": 0.6,
+        "covariance_confusion": [
+          [
+            31,
+            22
+          ],
+          [
+            26,
+            41
+          ]
+        ],
+        "covariance_brier": 0.4722653468071554,
+        "max_posterior": 0.7030057347726723,
+        "entropy": 0.5987320997250833,
+        "log_likelihood": -3846.7087518012677,
+        "log_per_subject": -32.05590626501056,
+        "recall": [
+          0.6785714285714286,
+          0.7333333333333333,
+          0.48,
+          0.5135135135135135
+        ]
+      },
+      "full": {
+        "ari": 0.7055482322176854,
+        "nmi": 0.7294121464188076,
+        "accuracy": 0.875,
+        "misclassification": 0.125,
+        "fixed": 1.0,
+        "covariance": 0.875,
+        "brier": 0.1507766198876818,
+        "confusion": [
+          [
+            25,
+            3,
+            0,
+            0
+          ],
+          [
+            5,
+            25,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            22,
+            3
+          ],
+          [
+            0,
+            0,
+            4,
+            33
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            58,
+            0
+          ],
+          [
+            0,
+            62
+          ]
+        ],
+        "covariance_ari": 0.5588327370549744,
+        "covariance_accuracy": 0.875,
+        "covariance_confusion": [
+          [
+            47,
+            6
+          ],
+          [
+            9,
+            58
+          ]
+        ],
+        "covariance_brier": 0.14889822355648577,
+        "max_posterior": 0.8958775881719778,
+        "entropy": 0.2299087500158221,
+        "log_likelihood": -3453.8853831276297,
+        "log_per_subject": -28.782378192730246,
+        "recall": [
+          0.8928571428571429,
+          0.8333333333333334,
+          0.88,
+          0.8918918918918919
+        ]
+      },
+      "pca": {
+        "ari": 0.6543245894630886,
+        "nmi": 0.6957307138998228,
+        "accuracy": 0.85,
+        "misclassification": 0.15,
+        "fixed": 1.0,
+        "covariance": 0.85,
+        "brier": 0.17981717194990843,
+        "confusion": [
+          [
+            24,
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            26,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            21,
+            4
+          ],
+          [
+            0,
+            0,
+            6,
+            31
+          ]
+        ],
+        "fixed_confusion": [
+          [
+            58,
+            0
+          ],
+          [
+            0,
+            62
+          ]
+        ],
+        "covariance_ari": 0.48571811915187096,
+        "covariance_accuracy": 0.85,
+        "covariance_confusion": [
+          [
+            45,
+            8
+          ],
+          [
+            10,
+            57
+          ]
+        ],
+        "covariance_brier": 0.1788756969156461,
+        "max_posterior": 0.9131948605231162,
+        "entropy": 0.18810174398823243,
+        "log_likelihood": -3486.872090019388,
+        "log_per_subject": -29.057267416828232,
+        "recall": [
+          0.8571428571428571,
+          0.8666666666666667,
+          0.84,
+          0.8378378378378378
+        ]
+      }
+    }
+  },
+  "gaussian": {
+    "train": {
+      "covariance": 0.9975,
+      "covariance_ari": 0.9899999451256717,
+      "confusion": [
+        [
+          202,
+          1
+        ],
+        [
+          0,
+          197
+        ]
+      ],
+      "brier": 0.005646814152731456,
+      "entropy": 0.016837107334977338,
+      "recall": [
+        0.9950738916256158,
+        1.0
+      ]
+    },
+    "test": {
+      "covariance": 0.9833333333333333,
+      "covariance_ari": 0.9338916849012742,
+      "confusion": [
+        [
+          52,
+          1
+        ],
+        [
+          1,
+          66
+        ]
+      ],
+      "brier": 0.0256328667699191,
+      "entropy": 0.02030187116624887,
+      "recall": [
+        0.9811320754716981,
+        0.9850746268656716
+      ]
+    }
+  },
+  "precision": {
+    "train": {
+      "full": {
+        "history": [
+          {
+            "power": 13,
+            "runs": [
+              {
+                "power": 13,
+                "seed": 2261386529,
+                "ll": -11366.203754022408,
+                "min_ess": 4807.8180253330565,
+                "p01_ess": 5052.358867937148,
+                "seconds": 22.476248539984226
+              },
+              {
+                "power": 13,
+                "seed": 2261386530,
+                "ll": -11365.548953236987,
+                "min_ess": 4631.149549926478,
+                "p01_ess": 5041.908318664033,
+                "seconds": 22.603633534163237
+              }
+            ],
+            "checks": {
+              "independent": {
+                "mean_abs_probability_difference": 5.231500424225968e-05,
+                "max_abs_probability_difference": 0.0015089331475937051,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.001637001963554212,
+                "passed": true
+              }
+            }
+          },
+          {
+            "power": 14,
+            "runs": [
+              {
+                "power": 14,
+                "seed": 2261386630,
+                "ll": -11367.802156129459,
+                "min_ess": 9615.165875358169,
+                "p01_ess": 10204.910781951834,
+                "seconds": 44.872012849897146
+              },
+              {
+                "power": 14,
+                "seed": 2261386631,
+                "ll": -11366.749207001,
+                "min_ess": 9583.174496778694,
+                "p01_ess": 10164.595907457659,
+                "seconds": 43.183964032679796
+              }
+            ],
+            "checks": {
+              "independent": {
+                "mean_abs_probability_difference": 5.9481642828178636e-05,
+                "max_abs_probability_difference": 0.0009401979790406578,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.002632372821149147,
+                "passed": false
+              },
+              "previous_budget": {
+                "mean_abs_probability_difference": 3.781286490114706e-05,
+                "max_abs_probability_difference": 0.0009784648504537197,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0034983198388272283,
+                "passed": false
+              }
+            }
+          },
+          {
+            "power": 15,
+            "runs": [
+              {
+                "power": 15,
+                "seed": 2261386731,
+                "ll": -11366.975356891664,
+                "min_ess": 19237.604864751138,
+                "p01_ess": 20239.634651915392,
+                "seconds": 90.88014274835587
+              },
+              {
+                "power": 15,
+                "seed": 2261386732,
+                "ll": -11366.833016533874,
+                "min_ess": 19220.139817287065,
+                "p01_ess": 20318.71637324026,
+                "seconds": 86.4855144880712
+              }
+            ],
+            "checks": {
+              "independent": {
+                "mean_abs_probability_difference": 2.062771798211756e-05,
+                "max_abs_probability_difference": 0.0004361120585002487,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0003558508944752248,
+                "passed": true
+              },
+              "previous_budget": {
+                "mean_abs_probability_difference": 2.5388084955801818e-05,
+                "max_abs_probability_difference": 0.0005859504893598322,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0009287371311484094,
+                "passed": true
+              }
+            }
+          }
+        ],
+        "passed": true,
+        "chosen_power": 15
+      },
+      "pca": {
+        "history": [
+          {
+            "hermite": [
+              {
+                "power": null,
+                "hermite": 9,
+                "seed": null,
+                "ll": -11439.481116263249,
+                "min_ess": 108.32829260536774,
+                "p01_ess": 110.75682903247228,
+                "seconds": 14.833372473716736
+              },
+              {
+                "power": null,
+                "hermite": 11,
+                "seed": null,
+                "ll": -11439.503302820878,
+                "min_ess": 159.2917396414261,
+                "p01_ess": 162.90744565286732,
+                "seconds": 32.32606514543295
+              }
+            ],
+            "rqmc": {
+              "power": 12,
+              "seed": 2261386039,
+              "ll": -11439.409660457599,
+              "min_ess": 3204.6386558338313,
+              "p01_ess": 3258.4167661542106,
+              "seconds": 9.2024508677423
+            },
+            "checks": {
+              "hermite": {
+                "mean_abs_probability_difference": 4.402792485097631e-07,
+                "max_abs_probability_difference": 4.628660005051577e-05,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 5.546639407384646e-05,
+                "passed": true
+              },
+              "independent": {
+                "mean_abs_probability_difference": 6.758343583220417e-06,
+                "max_abs_probability_difference": 0.00019120596651783783,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.00023410590819821663,
+                "passed": true
+              }
+            }
+          }
+        ],
+        "passed": true,
+        "chosen_hermite": 11
+      }
+    },
+    "test": {
+      "full": {
+        "history": [
+          {
+            "power": 13,
+            "runs": [
+              {
+                "power": 13,
+                "seed": 3144811809,
+                "ll": -3454.268060441189,
+                "min_ess": 4975.742898949693,
+                "p01_ess": 5069.05856356587,
+                "seconds": 5.733358263969421
+              },
+              {
+                "power": 13,
+                "seed": 3144811810,
+                "ll": -3453.8536206523145,
+                "min_ess": 4692.759091419849,
+                "p01_ess": 4846.333950810566,
+                "seconds": 5.799659740179777
+              }
+            ],
+            "checks": {
+              "independent": {
+                "mean_abs_probability_difference": 6.451002355022591e-05,
+                "max_abs_probability_difference": 0.0010895461170971066,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.003453664907287172,
+                "passed": false
+              }
+            }
+          },
+          {
+            "power": 14,
+            "runs": [
+              {
+                "power": 14,
+                "seed": 3144811910,
+                "ll": -3453.9601862984364,
+                "min_ess": 9971.54501803169,
+                "p01_ess": 10062.36752389331,
+                "seconds": 11.824548099189997
+              },
+              {
+                "power": 14,
+                "seed": 3144811911,
+                "ll": -3453.810579956823,
+                "min_ess": 9999.263359700759,
+                "p01_ess": 10097.470186814524,
+                "seconds": 11.6128213070333
+              }
+            ],
+            "checks": {
+              "independent": {
+                "mean_abs_probability_difference": 3.372185020693637e-05,
+                "max_abs_probability_difference": 0.0005328638122696905,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0012467195134452898,
+                "passed": true
+              },
+              "previous_budget": {
+                "mean_abs_probability_difference": 3.091855767218115e-05,
+                "max_abs_probability_difference": 0.000473285726289685,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0014621451593522276,
+                "passed": true
+              }
+            }
+          }
+        ],
+        "passed": true,
+        "chosen_power": 14
+      },
+      "pca": {
+        "history": [
+          {
+            "hermite": [
+              {
+                "power": null,
+                "hermite": 9,
+                "seed": null,
+                "ll": -3486.866501821769,
+                "min_ess": 109.5410088714631,
+                "p01_ess": 111.16753894370238,
+                "seconds": 4.272460449486971
+              },
+              {
+                "power": null,
+                "hermite": 11,
+                "seed": null,
+                "ll": -3486.872090019388,
+                "min_ess": 161.19970518710863,
+                "p01_ess": 163.50789261708914,
+                "seconds": 9.576519377529621
+              }
+            ],
+            "rqmc": {
+              "power": 12,
+              "seed": 3144811319,
+              "ll": -3486.825746611632,
+              "min_ess": 3216.3788995069285,
+              "p01_ess": 3262.7083840069845,
+              "seconds": 2.783953670412302
+            },
+            "checks": {
+              "hermite": {
+                "mean_abs_probability_difference": 2.5418097655558496e-07,
+                "max_abs_probability_difference": 1.707514402468635e-05,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 4.65683134924196e-05,
+                "passed": true
+              },
+              "independent": {
+                "mean_abs_probability_difference": 1.159666659352558e-05,
+                "max_abs_probability_difference": 0.00022274990943838002,
+                "map_disagreement": 0.0,
+                "map_disagreement_by_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "absolute_ll_difference_per_subject": 0.0003861950646334359,
+                "passed": true
+              }
+            }
+          }
+        ],
+        "passed": true,
+        "chosen_hermite": 11
+      }
+    }
+  },
+  "seconds": {
+    "train": {
+      "full": 310.5153842046857,
+      "pca": 56.36674027889967
+    },
+    "test": {
+      "full": 34.975466925650835,
+      "pca": 16.63723697140813
+    }
+  },
+  "data_hashes": {
+    "train_y": "9682bd2a9d42de1c669148686f45717bb081063da39973b43293a3581a0dab7f",
+    "test_y": "686246920a52e46cf180d7cfc842c331fcae270b1bb30d784961847c4aa677bd",
+    "train_response": "64f89173cbb9f1657fa4696345d6b5d13613b094572d9a281aee69c63467815e",
+    "test_response": "13856502ab023edbd4601531d2bb21d12affa94fb159b50a245e1c0dd945bc34"
+  },
+  "wall_seconds": 418.51802057400346,
+  "peak_rss_bytes": 1385869312
+}

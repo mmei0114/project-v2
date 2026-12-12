@@ -1,0 +1,9 @@
+{
+  "protocol": "periodic-toeplitz-extension-v1",
+  "scenarios": {"period4": "period4-toeplitz-pilot", "period5": "period5-toeplitz-pilot"},
+  "periods": {"period4": 4, "period5": 5},
+  "replicates": [1, 2, 3],
+  "seed_archive": "results/period3-toeplitz-pilot",
+  "workers": 3,
+  "truth_zero_rule": "Exact analytic zeros at odd lags in Period-4 covariance A. No threshold on estimates."
+}

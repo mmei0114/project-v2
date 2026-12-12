@@ -1,0 +1,8 @@
+{
+  "config_sha256": "805979185f5b45a450af6e752a097d910cd8e4bc8c9faae2d526e12e0f9ea591",
+  "eligible": [
+    "period4",
+    "period5"
+  ],
+  "failed": []
+}

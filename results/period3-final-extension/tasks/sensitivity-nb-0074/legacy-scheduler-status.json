@@ -1,0 +1,26 @@
+{
+  "job": {
+    "id": "sensitivity-nb-0074",
+    "module": "sensitivity",
+    "rep": 74,
+    "tag": "nb",
+    "needs": [
+      "sensitivity-nb-0036"
+    ],
+    "ordinal": 212,
+    "seeds": {
+      "init": 1356857344,
+      "fit": 3129344000,
+      "synthetic": 1625686016,
+      "subset": 1221853184,
+      "train": 2797731840,
+      "test": 3598843904
+    }
+  },
+  "state": "error",
+  "exit_code": 76,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0086052417755127,
+  "ended": 1797073663.92185
+}

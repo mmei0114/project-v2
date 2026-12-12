@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "sensitivity-irregular-0074",
+    "module": "sensitivity",
+    "rep": 74,
+    "tag": "irregular",
+    "needs": [],
+    "ordinal": 172,
+    "seeds": {
+      "init": 2190082048,
+      "fit": 2689073152,
+      "synthetic": 1142161408,
+      "subset": 3899916288,
+      "train": 3816161280,
+      "test": 4148822016
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0363829135894775,
+  "ended": 1797059936.724878
+}

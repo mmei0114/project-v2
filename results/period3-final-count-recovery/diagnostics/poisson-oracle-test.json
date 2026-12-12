@@ -1,0 +1,681 @@
+{
+  "settings": {
+    "mean_abs_probability_difference": 0.001,
+    "map_disagreement": 0.01,
+    "absolute_ll_difference_per_subject": 0.002
+  },
+  "runs": [
+    {
+      "ll": -287.4707358197408,
+      "seconds": 35.23624830134213,
+      "method": "GH",
+      "level": 17,
+      "points": 83521,
+      "seed": 72089600
+    },
+    {
+      "ll": -287.56080933370384,
+      "seconds": 66.79268581606448,
+      "method": "GH",
+      "level": 19,
+      "points": 130321,
+      "seed": 72089600
+    },
+    {
+      "ll": -287.5172900430899,
+      "seconds": 97.35470882803202,
+      "method": "GH",
+      "level": 21,
+      "points": 194481,
+      "seed": 72089600
+    },
+    {
+      "ll": -287.2869479531882,
+      "seconds": 26.467289419844747,
+      "method": "RQMC",
+      "level": 16,
+      "points": 65536,
+      "seed": 72089793
+    },
+    {
+      "ll": -287.267063598023,
+      "seconds": 26.830625927075744,
+      "method": "RQMC",
+      "level": 16,
+      "points": 65536,
+      "seed": 72090787
+    }
+  ],
+  "comparisons": {
+    "GH19_1-GH17_0": {
+      "mean_abs_probability_difference": 0.0003416620415251848,
+      "max_abs_probability_difference": 0.0010181219103198025,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0007506126163586183,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 19,
+          "log_mass_error": 0.0024022917302559677,
+          "max_count": 1,
+          "posterior_max_error": 0.0010181219103198025
+        },
+        {
+          "i": 49,
+          "log_mass_error": 0.0016268228032343401,
+          "max_count": 1,
+          "posterior_max_error": 0.00034032914555148785
+        },
+        {
+          "i": 119,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0009776357034929628,
+          "max_count": 0,
+          "posterior_max_error": 0.0008458397773609405
+        }
+      ],
+      "ess_min": 284.88458636700614
+    },
+    "GH21_2-GH17_0": {
+      "mean_abs_probability_difference": 0.00044421641544246346,
+      "max_abs_probability_difference": 0.0017372921626984672,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.00038795186124218617,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 19,
+          "log_mass_error": 0.003665213570832826,
+          "max_count": 1,
+          "posterior_max_error": 0.0017372921626984672
+        },
+        {
+          "i": 49,
+          "log_mass_error": 0.0031739693080687914,
+          "max_count": 1,
+          "posterior_max_error": 0.0006661424429871277
+        },
+        {
+          "i": 62,
+          "log_mass_error": 0.00087834834147138,
+          "max_count": 1,
+          "posterior_max_error": 0.0007620335126133082
+        },
+        {
+          "i": 86,
+          "log_mass_error": 0.0005853082618099137,
+          "max_count": 1,
+          "posterior_max_error": 0.0004775921158092014
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0005015900077280921,
+          "max_count": 0,
+          "posterior_max_error": 0.001061139075758749
+        },
+        {
+          "i": 119,
+          "log_mass_error": 0.0005015900077280921,
+          "max_count": 0,
+          "posterior_max_error": 0.001061139075758749
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0005015900077280921,
+          "max_count": 0,
+          "posterior_max_error": 0.001061139075758749
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0005015900077280921,
+          "max_count": 0,
+          "posterior_max_error": 0.001061139075758749
+        }
+      ],
+      "ess_min": 284.88458636700614
+    },
+    "GH21_2-GH19_1": {
+      "mean_abs_probability_difference": 0.0002521402718238357,
+      "max_abs_probability_difference": 0.0007191702523786647,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.00036266075511643217,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 49,
+          "log_mass_error": 0.0015471465048344513,
+          "max_count": 1,
+          "posterior_max_error": 0.00033045965553868406
+        },
+        {
+          "i": 19,
+          "log_mass_error": 0.0012629218405768583,
+          "max_count": 1,
+          "posterior_max_error": 0.0007191702523786647
+        },
+        {
+          "i": 119,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.00047604569576487066,
+          "max_count": 0,
+          "posterior_max_error": 0.0006264805493537695
+        }
+      ],
+      "ess_min": 352.5225462667869
+    },
+    "RQMC16_3-GH17_0": {
+      "mean_abs_probability_difference": 0.0005495644877684132,
+      "max_abs_probability_difference": 0.0012912380670385415,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0015315655546051705,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 49,
+          "log_mass_error": 0.0038169848166651477,
+          "max_count": 1,
+          "posterior_max_error": 0.0008521672432970084
+        },
+        {
+          "i": 119,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0020149766729040675,
+          "max_count": 0,
+          "posterior_max_error": 0.0012912380670385415
+        }
+      ],
+      "ess_min": 284.88458636700614
+    },
+    "RQMC16_3-GH19_1": {
+      "mean_abs_probability_difference": 0.000701254517519168,
+      "max_abs_probability_difference": 0.0009258769654111598,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.002282178170963789,
+      "passed": false,
+      "worst_subjects": [
+        {
+          "i": 119,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        },
+        {
+          "i": 108,
+          "log_mass_error": 0.0029926123763970303,
+          "max_count": 0,
+          "posterior_max_error": 0.0009258769654111598
+        }
+      ],
+      "ess_min": 352.5225462667869
+    },
+    "RQMC16_3-GH21_2": {
+      "mean_abs_probability_difference": 0.0005333336272068834,
+      "max_abs_probability_difference": 0.0011167288308284729,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0019195174158473567,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 119,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        },
+        {
+          "i": 108,
+          "log_mass_error": 0.0025165666806321596,
+          "max_count": 0,
+          "posterior_max_error": 0.0011167288308284729
+        }
+      ],
+      "ess_min": 430.16586703302386
+    },
+    "RQMC16_4-GH17_0": {
+      "mean_abs_probability_difference": 0.000550318901680841,
+      "max_abs_probability_difference": 0.00129790173541805,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0016972685143149609,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 49,
+          "log_mass_error": 0.0036553626384554505,
+          "max_count": 1,
+          "posterior_max_error": 0.0008686941299476669
+        },
+        {
+          "i": 119,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0022072126896564015,
+          "max_count": 0,
+          "posterior_max_error": 0.00129790173541805
+        }
+      ],
+      "ess_min": 284.88458636700614
+    },
+    "RQMC16_4-GH19_1": {
+      "mean_abs_probability_difference": 0.000701622595729477,
+      "max_abs_probability_difference": 0.0009204559018526626,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0024478811306735794,
+      "passed": false,
+      "worst_subjects": [
+        {
+          "i": 119,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        },
+        {
+          "i": 108,
+          "log_mass_error": 0.0031848483931493643,
+          "max_count": 0,
+          "posterior_max_error": 0.0009204559018526626
+        }
+      ],
+      "ess_min": 352.5225462667869
+    },
+    "RQMC16_4-GH21_2": {
+      "mean_abs_probability_difference": 0.0005333817976174199,
+      "max_abs_probability_difference": 0.0011113077672699756,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.002085220375557147,
+      "passed": false,
+      "worst_subjects": [
+        {
+          "i": 119,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 118,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 116,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 115,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 113,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 114,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 109,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        },
+        {
+          "i": 108,
+          "log_mass_error": 0.0027088026973844936,
+          "max_count": 0,
+          "posterior_max_error": 0.0011113077672699756
+        }
+      ],
+      "ess_min": 430.16586703302386
+    },
+    "RQMC16_4-RQMC16_3": {
+      "mean_abs_probability_difference": 1.1972409783411303e-05,
+      "max_abs_probability_difference": 5.296875208704588e-05,
+      "map_disagreement": 0.0,
+      "map_disagreement_by_target": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "absolute_ll_difference_per_subject": 0.0001657029597097903,
+      "passed": true,
+      "worst_subjects": [
+        {
+          "i": 99,
+          "log_mass_error": 0.0006450986593495855,
+          "max_count": 1,
+          "posterior_max_error": 1.1469552144816042e-05
+        },
+        {
+          "i": 88,
+          "log_mass_error": 0.0003592593696097879,
+          "max_count": 1,
+          "posterior_max_error": 1.4306400478197867e-05
+        },
+        {
+          "i": 44,
+          "log_mass_error": 0.00028506506234826645,
+          "max_count": 1,
+          "posterior_max_error": 2.622889098014003e-05
+        },
+        {
+          "i": 82,
+          "log_mass_error": 0.00026213886122139485,
+          "max_count": 1,
+          "posterior_max_error": 2.6509796491325233e-05
+        },
+        {
+          "i": 97,
+          "log_mass_error": 0.00026213886122139485,
+          "max_count": 1,
+          "posterior_max_error": 2.6509796491325233e-05
+        },
+        {
+          "i": 19,
+          "log_mass_error": 0.00024413318649862958,
+          "max_count": 1,
+          "posterior_max_error": 2.041586923307026e-05
+        },
+        {
+          "i": 86,
+          "log_mass_error": 0.0002393868117209763,
+          "max_count": 1,
+          "posterior_max_error": 2.1831193415700056e-05
+        },
+        {
+          "i": 117,
+          "log_mass_error": 0.00019316151317116947,
+          "max_count": 1,
+          "posterior_max_error": 4.630961016988122e-05
+        }
+      ],
+      "ess_min": 34976.36034310955
+    }
+  }
+}

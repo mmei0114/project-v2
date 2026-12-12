@@ -1,0 +1,4 @@
+2026-12-12T14:39:51+00:00 poisson-0036 started PID 8245
+2026-12-12T14:39:51+00:00 nb-0036 started PID 8246
+2026-12-12T14:41:06+00:00 poisson-0036 exit=1 state=error gate=False
+2026-12-12T14:45:21+00:00 poisson-0036 started PID 8542

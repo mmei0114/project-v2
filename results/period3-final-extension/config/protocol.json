@@ -1,0 +1,13 @@
+{
+  "selection_seed": 461201026,
+  "stream_entropy": 1841772054,
+  "scenarios": {"gamma05": {}, "n200": {}, "n800": {}, "T25": {}, "irregular": {}, "K2": {}, "K3": {}, "K5": {}, "variance05": {}, "variance2": {}, "poisson": {}, "nb": {}},
+  "workers": 12,
+  "reserve_gib": 4,
+  "kmeans_n_init": 20,
+  "vb_steps": 650,
+  "vb_scales": [0.65, 0.35],
+  "count_mean": 2.0,
+  "rank_powers": [13,14,15,16,17],
+  "rank8_wall_budget_seconds": 1200
+}

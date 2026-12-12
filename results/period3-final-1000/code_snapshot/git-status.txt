@@ -1,0 +1,60 @@
+ M README.md
+ M logs/sample-size-pilot.log
+ M results/sample-size-pilot/batches.jsonl
+ M results/sample-size-pilot/n5000/rep-01/iterations.jsonl
+ M results/sample-size-pilot/n5000/rep-01/process.log
+ M results/sample-size-pilot/n5000/rep-01/resources.jsonl
+ M results/sample-size-pilot/report.md
+ M results/sample-size-pilot/summary.json
+ M slides/main.pdf
+ M slides/main.tex
+ M src/report_sample_size_pilot.py
+?? configs/oracle_attribution.json
+?? configs/shared_subspace.json
+?? logs/oracle-attribution-beamer.log
+?? logs/oracle-attribution.log
+?? logs/sample-size-kernel-benchmark.log
+?? logs/shared-subspace-beamer.log
+?? logs/shared-subspace-degeneracy.log
+?? logs/shared-subspace-pilot.log
+?? research-notes/
+?? results/covariance-separability/
+?? results/dense-covariance-pilot/
+?? results/difficulty-calibration/
+?? results/discriminative-covariance/
+?? results/easy-mle-pilot/
+?? results/enhanced-toeplitz-pilot/
+?? results/oracle-attribution/
+?? results/period3-final-1000/
+?? results/period3-toeplitz-pilot/
+?? results/period4-toeplitz-pilot/
+?? results/period5-toeplitz-pilot/
+?? results/periodic-toeplitz-extension/
+?? results/sample-size-pilot/kernel-benchmark.json
+?? results/sample-size-pilot/kernel-reference.npz
+?? results/sample-size-pilot/n5000/rep-01/checkpoint-audit.json
+?? results/sample-size-pilot/n5000/rep-01/result.json
+?? results/shared-subspace/
+?? results/toeplitz-covariance-pilot/
+?? results/toeplitz-pattern-comparison/
+?? slides/generated/oracle-attribution.tex
+?? slides/generated/shared-subspace-results.tex
+?? slides/generated/shared-subspace-selection.tex
+?? slides/oracle-attribution.tex
+?? slides/shared-subspace.tex
+?? src/oracle_attribution.py
+?? src/report_oracle_attribution.py
+?? src/report_shared_subspace.py
+?? src/run_oracle_attribution.py
+?? src/run_shared_subspace.py
+?? src/shared_subspace.py
+?? theory/covariance-separability-oracle.md
+?? theory/dense-covariance-pilot.md
+?? theory/difficulty-calibration.md
+?? theory/discriminative-covariance-mle.md
+?? theory/easy-mle-pilot.md
+?? theory/oracle-parameter-attribution.md
+?? theory/periodic-toeplitz-extension.md
+?? theory/shared-subspace-mle.md
+?? theory/toeplitz-covariance-pilot.md
+?? theory/toeplitz-pattern-comparison.md

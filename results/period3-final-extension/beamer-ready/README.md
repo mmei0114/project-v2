@@ -1,0 +1,1 @@
+Primary figures reside in tasks/analysis/figures. Extension figure and tables use summaries/extension-analysis.json. Suggested order is DGP, primary, baseline, VB, multi-start, sensitivity, rank, limitations.

@@ -1,0 +1,13 @@
+{
+  "rep": 2,
+  "config_sha256": "6e5e626bcaa3f8c346ae519584ba664e3309c71cc07f80b3194934439fbec9ff",
+  "data_seed": 12219711,
+  "test_seed": 12917713,
+  "init_seed": 589326121,
+  "fit_seed": 675227442,
+  "test_integration_seed": 8001969,
+  "train_integration_seed": 3196437,
+  "paired_dense_sha256": "844f1e0f32529a61b19e7b913ff2d267e67eb50d835372d5b2d9606d1b0f71a0",
+  "study_scenario": "period3",
+  "paired_toeplitz_sha256": "1ec01750c82196fd392238b140bd374107a95b18b7f8f3b6eccb46431c5df502"
+}

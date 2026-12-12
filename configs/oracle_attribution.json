@@ -1,0 +1,14 @@
+{
+  "protocol": "oracle-parameter-attribution-v1",
+  "replicates_one_based": [1, 2, 3, 4, 5],
+  "frozen_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5",
+  "dimensions": {"n": 400, "T": 50, "K": 4, "p": 12, "q": 10, "r": 4},
+  "joint_orders": [5, 7],
+  "audit_orders": [7, 9],
+  "reference_stages": [[5, 12], [7, 8]],
+  "max_updates": 24,
+  "soft_seconds": 900,
+  "certificate": {"scaled_score": 0.15, "local_gain_nats": 0.15, "local_covariance_change": 0.015, "reference_gap_per_subject": 0.005},
+  "align": "Training Hungarian permutation of the archived fit. Maintain these class identities for every intervention and for the test set.",
+  "basin_probe": "Refit all parameters by the same unrestricted conditional Newton procedure from the label-informed D endpoint. Use neither test outcomes nor new simulation replicates."
+}

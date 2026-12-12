@@ -1,0 +1,18 @@
+{
+  "settings": {
+    "mean_abs_probability_difference": 0.001,
+    "map_disagreement": 0.01,
+    "absolute_ll_difference_per_subject": 0.002
+  },
+  "runs": [
+    {
+      "ll": -877.267871827093,
+      "seconds": 482.29035218432546,
+      "method": "GH",
+      "level": 23,
+      "points": 279841,
+      "seed": 1015676928
+    }
+  ],
+  "comparisons": {}
+}

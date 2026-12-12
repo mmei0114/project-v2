@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "sensitivity-n200-0043",
+    "module": "sensitivity",
+    "rep": 43,
+    "tag": "n200",
+    "needs": [],
+    "ordinal": 139,
+    "seeds": {
+      "init": 2841772032,
+      "fit": 1270349824,
+      "synthetic": 3936616448,
+      "subset": 2082340864,
+      "train": 3979345920,
+      "test": 2697461760
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0301101207733154,
+  "ended": 1797059924.4965537
+}

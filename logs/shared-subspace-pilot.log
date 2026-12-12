@@ -1,0 +1,21 @@
+Correctness checks passed on dataset 1.
+Dataset 1, s=4: stationarity screen, certified=True
+Dataset 1, s=6: stationarity screen, certified=False
+Dataset 1, s=8: stationarity screen, certified=False
+Dataset 1, s=10: stationarity screen, certified=True
+Dataset 3, s=4: stationarity screen, certified=True
+Dataset 4, s=4: stationarity screen, certified=False
+Dataset 2, s=4: observed ascent unresolved, certified=False
+Dataset 3, s=6: stationarity screen, certified=True
+Dataset 2, s=6: stationarity screen, certified=True
+Dataset 4, s=6: stationarity screen, certified=True
+Dataset 3, s=8: stationarity screen, certified=True
+Dataset 2, s=8: stationarity screen, certified=True
+Dataset 3, s=10: stationarity screen, certified=True
+Dataset 2, s=10: stationarity screen, certified=True
+Dataset 4, s=8: stationarity screen, certified=True
+Dataset 5, s=4: stationarity screen, certified=True
+Dataset 4, s=10: stationarity screen, certified=True
+Dataset 5, s=6: stationarity screen, certified=True
+Dataset 5, s=8: stationarity screen, certified=True
+Dataset 5, s=10: stationarity screen, certified=False

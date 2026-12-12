@@ -1,0 +1,56 @@
+Projected score, information and fixed-block checks passed.
+dataset 1 arm A: True, 11.7s
+dataset 2 arm A: True, 11.9s
+dataset 3 arm A: True, 11.9s
+dataset 1 arm E: scored, 12.0s
+dataset 2 arm E: scored, 12.0s
+dataset 3 arm E: scored, 12.0s
+dataset 1 arm plug_beta: scored, 11.9s
+dataset 2 arm plug_beta: scored, 11.9s
+dataset 3 arm plug_beta: scored, 11.9s
+dataset 1 arm plug_covariance: scored, 11.1s
+dataset 2 arm plug_covariance: scored, 11.3s
+dataset 3 arm plug_covariance: scored, 11.3s
+dataset 1 arm plug_pi: scored, 11.2s
+dataset 2 arm plug_pi: scored, 11.3s
+dataset 3 arm plug_pi: scored, 11.4s
+dataset 2 arm B: True, 304.5s
+dataset 3 arm B: False, 413.3s
+dataset 1 arm B: True, 458.7s
+dataset 2 arm C: True, 261.5s
+dataset 3 arm C: True, 281.0s
+dataset 1 arm C: True, 309.4s
+dataset 2 arm F: True, 279.6s
+dataset 2 arm D: True, 104.2s
+dataset 3 arm F: True, 293.1s
+dataset 3 arm D: True, 102.1s
+dataset 2 arm basin: False, 438.7s
+Dataset 2 completed.
+dataset 4 arm A: True, 13.6s
+dataset 4 arm E: scored, 13.8s
+dataset 4 arm plug_beta: scored, 13.7s
+dataset 4 arm plug_covariance: scored, 13.5s
+dataset 4 arm plug_pi: scored, 13.6s
+dataset 1 arm F: True, 712.4s
+dataset 3 arm basin: True, 422.6s
+Dataset 3 completed.
+dataset 5 arm A: True, 14.0s
+dataset 5 arm E: scored, 13.9s
+dataset 5 arm plug_beta: scored, 14.0s
+dataset 5 arm plug_covariance: scored, 13.9s
+dataset 5 arm plug_pi: scored, 13.7s
+dataset 1 arm D: True, 116.4s
+dataset 4 arm B: True, 438.8s
+dataset 5 arm B: True, 345.1s
+dataset 1 arm basin: False, 482.4s
+Dataset 1 completed.
+dataset 4 arm C: True, 253.7s
+dataset 5 arm C: True, 252.3s
+dataset 4 arm F: True, 290.7s
+dataset 5 arm F: True, 275.4s
+dataset 4 arm D: True, 101.9s
+dataset 5 arm D: True, 92.0s
+dataset 4 arm basin: True, 321.1s
+Dataset 4 completed.
+dataset 5 arm basin: True, 387.9s
+Dataset 5 completed.

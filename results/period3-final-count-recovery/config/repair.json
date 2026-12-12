@@ -1,0 +1,10 @@
+{
+  "statistical_target_changed": false,
+  "sampling_kernel_changed": false,
+  "certification_thresholds_changed": false,
+  "m_step_max_updates": 120,
+  "endpoint_hermite": [7, 9, 11, 13, 15],
+  "endpoint_rqmc": [11, 12, 13, 14, 15],
+  "optimization": {"optimization_seconds": 2400, "px_seconds": 850},
+  "poisson_oracle": {"hermite_orders": [23, 25], "power": 17, "offsets": [193, 1187]}
+}

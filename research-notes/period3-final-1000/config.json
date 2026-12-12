@@ -1,0 +1,12 @@
+{
+  "protocol": "period3-final-1000-v1",
+  "replications": 1000,
+  "seed_entropy": 15943895831072618111,
+  "seed_block_size": 131072,
+  "workers": [8, 4, 10, 12, 14, 16],
+  "system_reserve_gib": 5,
+  "profile_seconds": 15,
+  "milestones": [20, 100, 250, 500, 750, 1000],
+  "historical_replication": 2,
+  "compatibility": {"likelihood_per_subject": 0.005, "ari": 0.02, "covariance_error": 0.02}
+}

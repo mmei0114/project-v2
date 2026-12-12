@@ -1,0 +1,40 @@
+{
+  "job": {
+    "id": "sensitivity-K5-0089",
+    "module": "sensitivity",
+    "rep": 89,
+    "tag": "K5",
+    "needs": [
+      "sensitivity-K5-0036"
+    ],
+    "ordinal": 128,
+    "seeds": {
+      "init": 1896873984,
+      "fit": 3308519424,
+      "synthetic": 2125463552,
+      "subset": 1853882368,
+      "train": 985661440,
+      "test": 2603483136
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": false,
+  "seconds": 2435.074424266815,
+  "ended": 1797071744.381249,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "certificate.json": "78239d5834de9fc4400b49dfcba0e8e16536d518f3267170899980444767a660",
+    "checkpoint-fit.json": "97c211e7425ebd3cdd72566490a251bad93778e5c0ed69462393e528c75c791a",
+    "checkpoint-last-accepted.json": "26e8202918623bd7ea13bc813cb2694c7cc9ecf8799ab2eb398e78ad35266ca9",
+    "data.npz": "36f112c77451a947a5d21b37714f4dc441f9b828fd7940d30f4b2c56d211ff0b",
+    "initial.json": "e0669e5f75ffe81ad1a1712ee8a90ec3a2f94c4f5c75ccbd8636ec9f48fb338e",
+    "iterations.jsonl": "777b2af671bd0bab90f86fb0e112af88839267ba36838bd47df91a695b2f0e44",
+    "job.json": "a70e5f5c400ef7e62fb29f4983ce11ca6e9379dd3a9a2d426fde9ef6e3208959",
+    "posteriors.npz": "6eed439d98ec9fb7eeb3eeec4de4dc5cd2cd269422832ab201c0eb746f8fdd05",
+    "resources.jsonl": "9bc8750973efa4cd4934f4ac733c787afa36d25734b7185f082264cd64d7d6f9",
+    "result.json": "51ca52722b0f7f7063d6f22de96512e323e0638863f1681ca03b87f5189dafc5",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

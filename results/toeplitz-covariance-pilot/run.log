@@ -1,0 +1,14 @@
+Preflight complete, including all three seed pairings.
+Trace [3.9414213600000005, 3.9414213600000005] rank-4 fractions [0.8940931661636824, 0.8940931661636824] variance difference 16.58262926180032 marginal difference [0.08097909236025758, 0.08351248415944279]
+fit 3 0
+fit 1 0
+fit 2 0
+oracle 1 0
+oracle 2 0
+oracle 3 0
+fit 1 complete
+fit 2 complete
+fit 3 complete
+oracle 2 complete
+oracle 1 complete
+oracle 3 complete

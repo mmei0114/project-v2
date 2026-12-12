@@ -1,0 +1,22 @@
+{
+  "protocol": "discriminative-covariance-pilot-v1",
+  "replicates": [1, 2, 3, 4, 5],
+  "verification_rep": 1,
+  "dimensions": {"n": 400, "T": 50, "K": 4, "p": 12, "q": 10, "r": 4, "r0": 2},
+  "frozen_protocol_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5",
+  "initial_hermite_order": 5,
+  "whitening_floor_fraction": 0.15,
+  "proxy_floor_fraction": 0.05,
+  "common_loading_variance_fraction": 0.50,
+  "structured_relative_weight": 0.65,
+  "structured_contrast_pool": 4,
+  "proposal_orders": [5, 7],
+  "certificate_orders": [7, 9],
+  "reference_stages": [[5, 20], [7, 12]],
+  "scaled_score_max": 0.15,
+  "local_gain_max": 0.15,
+  "covariance_change_max": 0.015,
+  "max_reference_gap_per_subject": 0.005,
+  "geometry_min_gap": 0.00001,
+  "label_probability_min": 0.002
+}

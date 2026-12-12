@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/easy-mle-pilot/run.py", line 284, in <module>
+    worker(args.worker,pilot,cal,core)
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/easy-mle-pilot/run.py", line 258, in worker
+    raise RuntimeError(payload["error"])
+RuntimeError: Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/easy-mle-pilot/run.py", line 193, in worker
+    archive=read(source.with_suffix(".json"))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/src/joint_validation.py", line 24, in read
+    return json.loads(path.read_text())
+                      ^^^^^^^^^^^^^^^^
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/difficulty-calibration/confirmation/rep-02/F-g1.json'
+
+rep 2: certified=True, test ARI=0.8641

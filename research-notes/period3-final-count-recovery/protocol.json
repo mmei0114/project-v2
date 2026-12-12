@@ -1,0 +1,11 @@
+{
+  "frozen_source": "period3-final-extension/manifest/final.sha256",
+  "response_families": ["poisson", "nb"],
+  "pilot_ids": [36, 74],
+  "max_additional_complete_preflight_fits_per_family": 2,
+  "rollout_requires": ["confirmed_numerical_root_cause", "unchanged_target_and_certification", "original_data_preflight_certified", "independent_second_preflight_certified", "four_oracle_checks_per_preflight"],
+  "extreme_count_threshold": 100,
+  "count_response_scale_frozen": true,
+  "workers": 12,
+  "numerical_library_threads": 1
+}

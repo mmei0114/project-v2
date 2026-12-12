@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "sensitivity-gamma05-0046",
+    "module": "sensitivity",
+    "rep": 46,
+    "tag": "gamma05",
+    "needs": [],
+    "ordinal": 154,
+    "seeds": {
+      "init": 1977221120,
+      "fit": 907411456,
+      "synthetic": 805437440,
+      "subset": 505413632,
+      "train": 2448687104,
+      "test": 2224947200
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0412700176239014,
+  "ended": 1797059930.6134524
+}

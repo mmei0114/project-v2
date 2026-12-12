@@ -1,0 +1,74 @@
+{
+  "protocol": "periodic-toeplitz-extension-v1",
+  "scenarios": {
+    "period4": "period4-toeplitz-pilot",
+    "period5": "period5-toeplitz-pilot"
+  },
+  "rho": 0.9,
+  "trace": 3.94142136,
+  "replicates": [
+    1,
+    2,
+    3
+  ],
+  "original": "results/toeplitz-covariance-pilot",
+  "dimensions": {
+    "n": 400,
+    "test_n": 120,
+    "T": 50,
+    "K": 4,
+    "p": 12,
+    "q": 10,
+    "r": 4
+  },
+  "oracle_hermite_fallback_pairs": [
+    [
+      11,
+      13
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      15,
+      17
+    ]
+  ],
+  "oracle_rqmc_fallback_powers": [
+    17,
+    18
+  ],
+  "marginal_orders": [
+    256,
+    512
+  ],
+  "oracle_workers": 3,
+  "fit_workers": 3,
+  "precision": {
+    "mean_abs_probability_difference": 0.001,
+    "map_disagreement": 0.01,
+    "absolute_ll_difference_per_subject": 0.002
+  },
+  "rqmc_powers": {
+    "full": [
+      13,
+      14,
+      15,
+      16
+    ]
+  },
+  "pca_orders": [
+    9,
+    11
+  ],
+  "periods": {
+    "period4": 4,
+    "period5": 5
+  },
+  "seed_archive": "results/period3-toeplitz-pilot",
+  "workers": 3,
+  "truth_zero_rule": "Exact analytic zeros at odd lags in Period-4 covariance A. No threshold on estimates.",
+  "config_sha256": "805979185f5b45a450af6e752a097d910cd8e4bc8c9faae2d526e12e0f9ea591",
+  "parent_config_sha256": "6e5e626bcaa3f8c346ae519584ba664e3309c71cc07f80b3194934439fbec9ff"
+}

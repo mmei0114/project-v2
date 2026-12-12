@@ -1,0 +1,16 @@
+{
+  "id": "kmeans-0036",
+  "module": "kmeans",
+  "rep": 36,
+  "tag": "",
+  "needs": [],
+  "ordinal": 36,
+  "seeds": {
+    "init": 3117154304,
+    "fit": 1055784960,
+    "synthetic": 2522873856,
+    "subset": 3976986624,
+    "train": 1768030208,
+    "test": 3213361152
+  }
+}

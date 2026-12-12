@@ -1,0 +1,13 @@
+{
+  "config_sha256": "6e5e626bcaa3f8c346ae519584ba664e3309c71cc07f80b3194934439fbec9ff",
+  "passed": true,
+  "scenarios": [
+    "enhanced",
+    "period3"
+  ],
+  "replicates": [
+    1,
+    2,
+    3
+  ]
+}

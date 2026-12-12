@@ -1,0 +1,22 @@
+All covariance and single-visit design checks passed.
+rep 1 A: full=False, pca=True, 114.2s
+rep 2 A: full=True, pca=True, 114.2s
+rep 1 B: full=False, pca=True, 115.2s
+rep 2 B: full=True, pca=True, 115.4s
+rep 1 C: full=False, pca=True, 118.4s
+rep 2 C: full=True, pca=True, 118.4s
+rep 1 D: full=False, pca=True, 116.3s
+rep 2 D: full=True, pca=True, 116.4s
+rep 3 A: full=True, pca=True, 110.1s
+rep 4 A: full=True, pca=True, 110.0s
+rep 4 B: full=False, pca=True, 128.5s
+rep 3 B: full=False, pca=True, 128.7s
+rep 4 C: full=False, pca=True, 142.2s
+rep 3 C: full=True, pca=True, 143.4s
+rep 4 D: full=False, pca=True, 135.8s
+rep 3 D: full=False, pca=True, 135.8s
+rep 5 A: full=True, pca=True, 112.8s
+rep 5 B: full=True, pca=True, 107.7s
+rep 5 C: full=False, pca=True, 108.0s
+rep 5 D: full=True, pca=True, 107.8s
+Phase 1 complete. The pilot does not invoke any estimator.

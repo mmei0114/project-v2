@@ -1,0 +1,22 @@
+{
+  "id": "vb-default-0079",
+  "module": "vb",
+  "rep": 79,
+  "tag": "default",
+  "needs": [
+    "vb-default-0036",
+    "vb-default-0074",
+    "vb-default-0008",
+    "vb-default-0046",
+    "vb-default-0002"
+  ],
+  "ordinal": 227,
+  "seeds": {
+    "init": 3331719168,
+    "fit": 1416626176,
+    "synthetic": 2101346304,
+    "subset": 3155165184,
+    "train": 1414529024,
+    "test": 3211657216
+  }
+}

@@ -1,0 +1,50 @@
+Linux x86_64
+PRETTY_NAME="Ubuntu Jammy Jellyfish (development branch)"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04 (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+12
+Cpus_allowed_list:	112-119,188-191
+               total        used        free      shared  buff/cache   available
+Mem:            24Gi        99Mi        23Gi          0B       243Mi        23Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          60G  244M   60G   1% /
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           43 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  192
+On-line CPU(s) list:                     0-191
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 7K62 48-Core Processor
+CPU family:                              23
+Model:                                   49
+Thread(s) per core:                      2
+Core(s) per socket:                      48
+Socket(s):                               2
+Stepping:                                0
+Frequency boost:                         enabled
+CPU max MHz:                             2600.0000
+CPU min MHz:                             1500.0000
+BogoMIPS:                                5190.06
+13:perf_event:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+12:net_cls,net_prio:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+11:freezer:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+10:memory:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+9:hugetlb:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+8:misc:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+7:blkio:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+6:rdma:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+5:pids:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+4:devices:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+3:cpuset:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+2:cpu,cpuacct:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+1:name=systemd:/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+0::/docker/c6c667f4a8a57a09259af08a426c5f149f48c7dcf8aaf6222f4556643234c672
+-1
+100000
+25769803776
+/usr/bin/tmux
+/usr/bin/rsync

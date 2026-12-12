@@ -1,0 +1,318 @@
+{
+  "kernels": [
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Frozen batch",
+      "wall_median": 30.370108791976236,
+      "times": [
+        30.370108791976236,
+        30.357866499980446,
+        30.554838665993884
+      ],
+      "cpu_times": [
+        30.357044000000002,
+        30.348887,
+        30.432950000000005
+      ],
+      "peak_rss_bytes": 1745043456,
+      "errors": {
+        "ll": 0.0,
+        "tau": 0.0,
+        "ess": 0.0,
+        "beta": 0.0,
+        "A": 0.0,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 0.0
+    },
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Half-size subject batches",
+      "wall_median": 29.170551375020295,
+      "times": [
+        29.153465750045143,
+        29.193047958018724,
+        29.170551375020295
+      ],
+      "cpu_times": [
+        29.145942,
+        29.186441,
+        29.164164000000007
+      ],
+      "peak_rss_bytes": 1624571904,
+      "errors": {
+        "ll": 0.0,
+        "tau": 0.0,
+        "ess": 0.0,
+        "beta": 0.0,
+        "A": 0.0,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 0.0
+    },
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Double-size subject batches",
+      "wall_median": 27.711890499980655,
+      "times": [
+        27.711890499980655,
+        27.709160583966877,
+        27.99633533298038
+      ],
+      "cpu_times": [
+        27.704638,
+        27.702054000000004,
+        27.846331999999997
+      ],
+      "peak_rss_bytes": 1652539392,
+      "errors": {
+        "ll": 0.0,
+        "tau": 0.0,
+        "ess": 0.0,
+        "beta": 0.0,
+        "A": 0.0,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 0.0
+    },
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Vectorized NumPy Bernoulli",
+      "wall_median": 34.66836329095531,
+      "times": [
+        34.439459040993825,
+        34.66836329095531,
+        36.24011625000276
+      ],
+      "cpu_times": [
+        34.431524,
+        34.572534999999995,
+        35.721659
+      ],
+      "peak_rss_bytes": 1757757440,
+      "errors": {
+        "ll": 0.0,
+        "tau": 6.772360450213455e-15,
+        "ess": 1.9610979506978765e-12,
+        "beta": 1.1868284133242923e-13,
+        "A": 1.0472178679776789e-13,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 1.1868284133242923e-13
+    },
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Stream latent nodes by subject batch",
+      "wall_median": 30.2817820829805,
+      "times": [
+        30.67793712497223,
+        30.181576083006803,
+        30.2817820829805
+      ],
+      "cpu_times": [
+        30.498511,
+        30.174817000000004,
+        30.273888
+      ],
+      "peak_rss_bytes": 473464832,
+      "errors": {
+        "ll": 0.0,
+        "tau": 0.0,
+        "ess": 0.0,
+        "beta": 0.0,
+        "A": 0.0,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 0.0
+    },
+    {
+      "family": "GH9 \u5f97\u5206\u53ca\u4f3c\u7136",
+      "variant": "Exact-key cached likelihood",
+      "wall_median": 1.7500133253633976e-06,
+      "times": [
+        1.2625008821487427e-05,
+        1.7500133253633976e-06,
+        1.500011421740055e-06
+      ],
+      "cpu_times": [
+        1.3000000002705292e-05,
+        2.9999999995311555e-06,
+        1.999999998503199e-06
+      ],
+      "peak_rss_bytes": 1561673728,
+      "errors": {
+        "ll": 0.0,
+        "tau": 0.0,
+        "ess": 0.0,
+        "beta": 0.0,
+        "A": 0.0,
+        "logits": 0.0
+      },
+      "ll_error": 0.0,
+      "score_error": 0.0
+    }
+  ],
+  "parallel": [
+    {
+      "workers": 1,
+      "elapsed": 70.13475924998056,
+      "task_cpu_seconds": 68.415989,
+      "peak_total_rss_bytes": 935821312,
+      "tasks": [
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 12.045203,
+          "wall_seconds": 12.368000917020254,
+          "peak_rss_bytes": 927088640
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 11.298726000000002,
+          "wall_seconds": 11.365884750033729,
+          "peak_rss_bytes": 935641088
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 11.267185999999999,
+          "wall_seconds": 11.271936832985375,
+          "peak_rss_bytes": 935739392
+        },
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 11.345078,
+          "wall_seconds": 11.507253582996782,
+          "peak_rss_bytes": 935772160
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 11.211238000000002,
+          "wall_seconds": 11.215760416002013,
+          "peak_rss_bytes": 935788544
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 11.248557999999996,
+          "wall_seconds": 11.252171874977648,
+          "peak_rss_bytes": 935788544
+        }
+      ],
+      "speedup": 1.0,
+      "efficiency": 1.0
+    },
+    {
+      "workers": 2,
+      "elapsed": 37.06962179200491,
+      "task_cpu_seconds": 71.449367,
+      "peak_total_rss_bytes": 1856208896,
+      "tasks": [
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 11.973234,
+          "wall_seconds": 11.985331540985499,
+          "peak_rss_bytes": 887472128
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 11.926216,
+          "wall_seconds": 11.937863416038454,
+          "peak_rss_bytes": 873578496
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 11.902500000000002,
+          "wall_seconds": 11.914971833000891,
+          "peak_rss_bytes": 896040960
+        },
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 11.874957,
+          "wall_seconds": 11.888332375034224,
+          "peak_rss_bytes": 897744896
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 11.911328999999995,
+          "wall_seconds": 12.018264042038936,
+          "peak_rss_bytes": 934920192
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 11.861130999999997,
+          "wall_seconds": 11.966497374989558,
+          "peak_rss_bytes": 921354240
+        }
+      ],
+      "speedup": 1.891973963033717,
+      "efficiency": 0.9459869815168584
+    },
+    {
+      "workers": 3,
+      "elapsed": 27.81408416701015,
+      "task_cpu_seconds": 78.122792,
+      "peak_total_rss_bytes": 2876325888,
+      "tasks": [
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 12.88391,
+          "wall_seconds": 12.941091042011976,
+          "peak_rss_bytes": 915144704
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 12.863634,
+          "wall_seconds": 12.918035292008426,
+          "peak_rss_bytes": 913932288
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 12.859456,
+          "wall_seconds": 12.915679957950488,
+          "peak_rss_bytes": 926892032
+        },
+        {
+          "rep": 1,
+          "ll": -28277.089834766404,
+          "cpu_seconds": 13.206058,
+          "wall_seconds": 13.50288379198173,
+          "peak_rss_bytes": 969687040
+        },
+        {
+          "rep": 2,
+          "ll": -28083.034879844923,
+          "cpu_seconds": 13.100269,
+          "wall_seconds": 13.388402082957327,
+          "peak_rss_bytes": 954482688
+        },
+        {
+          "rep": 3,
+          "ll": -28323.98774118966,
+          "cpu_seconds": 13.209465000000002,
+          "wall_seconds": 13.493764541985001,
+          "peak_rss_bytes": 952139776
+        }
+      ],
+      "speedup": 2.5215555841729387,
+      "efficiency": 0.8405185280576463
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "phase": "PX",
+    "iteration": 2,
+    "original": {
+      "checks": [
+        {
+          "order": 5,
+          "gain": 34.139614704815926
+        },
+        {
+          "order": 7,
+          "gain": 33.77175180309166
+        },
+        {
+          "order": 9,
+          "gain": 33.60578112207554
+        }
+      ],
+      "margin": 0.34694136203223935,
+      "precision": false,
+      "consistent": false,
+      "confirmed_decrease": false
+    },
+    "hermite": [
+      {
+        "order": 9,
+        "gain": 33.60578112207554,
+        "seconds": 62.26451037079096
+      },
+      {
+        "order": 11,
+        "gain": 33.67745691834341,
+        "seconds": 128.59405124373734
+      }
+    ],
+    "rqmc": [
+      {
+        "gain": 33.729112891525574,
+        "ess": 1.0415243568013577
+      },
+      {
+        "gain": 33.722466320707326,
+        "ess": 1.0028809423140634
+      }
+    ],
+    "passed": false
+  }
+]

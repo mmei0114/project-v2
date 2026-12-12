@@ -1,0 +1,108 @@
+{
+  "primary": "F-g1.5",
+  "moderate": "E-g1.0",
+  "alternative": "E-g1.5",
+  "summaries": {
+    "B-g1.0": {
+      "ari": 0.6178786929820697,
+      "fixed": 0.9225,
+      "covariance_accuracy": 0.9083333333333333,
+      "conditional_extreme": 0.03213333333333333,
+      "shortfall": 0.271287973684597,
+      "qualified": true
+    },
+    "B-g1.5": {
+      "ari": 0.7350719423905978,
+      "fixed": 0.9841666666666667,
+      "covariance_accuracy": 0.9075,
+      "conditional_extreme": 0.039966666666666664,
+      "shortfall": 0.10742805760940222,
+      "qualified": true
+    },
+    "B-g2.0": {
+      "ari": 0.7621608563807252,
+      "fixed": 0.9958333333333333,
+      "covariance_accuracy": 0.905,
+      "conditional_extreme": 0.051366666666666665,
+      "shortfall": 0.0828391436192748,
+      "qualified": true
+    },
+    "B-g2.5": {
+      "ari": 0.7555645601152731,
+      "fixed": 0.9991666666666666,
+      "covariance_accuracy": 0.8975,
+      "conditional_extreme": 0.0679,
+      "shortfall": 0.09693543988472697,
+      "qualified": true
+    },
+    "E-g1.0": {
+      "ari": 0.6899858991986614,
+      "fixed": 0.9275,
+      "covariance_accuracy": 0.9408333333333333,
+      "conditional_extreme": 0.03233333333333333,
+      "shortfall": 0.1616807674680053,
+      "qualified": true
+    },
+    "E-g1.5": {
+      "ari": 0.8023509859439744,
+      "fixed": 0.9841666666666667,
+      "covariance_accuracy": 0.9366666666666666,
+      "conditional_extreme": 0.04036666666666667,
+      "shortfall": 0.013333333333333308,
+      "qualified": true
+    },
+    "E-g2.0": {
+      "ari": 0.8187286905310868,
+      "fixed": 0.9958333333333333,
+      "covariance_accuracy": 0.93,
+      "conditional_extreme": 0.05146666666666667,
+      "shortfall": 0.019999999999999907,
+      "qualified": true
+    },
+    "E-g2.5": {
+      "ari": 0.8150851859230281,
+      "fixed": 1.0,
+      "covariance_accuracy": 0.9233333333333333,
+      "conditional_extreme": 0.06861666666666667,
+      "shortfall": 0.026666666666666616,
+      "qualified": true
+    },
+    "F-g1.0": {
+      "ari": 0.7596581756762432,
+      "fixed": 0.9325,
+      "covariance_accuracy": 0.9683333333333333,
+      "conditional_extreme": 0.03245,
+      "shortfall": 0.07784182432375686,
+      "qualified": true
+    },
+    "F-g1.5": {
+      "ari": 0.8693723733836072,
+      "fixed": 0.9866666666666667,
+      "covariance_accuracy": 0.9625,
+      "conditional_extreme": 0.040633333333333334,
+      "shortfall": 0.0,
+      "qualified": true
+    },
+    "F-g2.0": {
+      "ari": 0.8901777469045801,
+      "fixed": 0.9983333333333334,
+      "covariance_accuracy": 0.9583333333333334,
+      "conditional_extreme": 0.0521,
+      "shortfall": 0.0,
+      "qualified": true
+    },
+    "F-g2.5": {
+      "ari": 0.8786677882687395,
+      "fixed": 1.0,
+      "covariance_accuracy": 0.9516666666666667,
+      "conditional_extreme": 0.06906666666666667,
+      "shortfall": 0.0,
+      "qualified": true
+    }
+  },
+  "signature": {
+    "config": "4d3dee2986c715ead6e6dbdff4b21fec77f66fdfada6ddd19418f66fef32cde1",
+    "primary": "e63cd2825df31768462479b32ad46a30b5caaa227e956ba5e5bcd830eb6b2984",
+    "previous_config": "f7a5aa73bf58c856c228bd9863a394612ed33a8d7779788d7864a84aadbe7eac"
+  }
+}

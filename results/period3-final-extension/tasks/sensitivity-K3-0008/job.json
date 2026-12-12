@@ -1,0 +1,18 @@
+{
+  "id": "sensitivity-K3-0008",
+  "module": "sensitivity",
+  "rep": 8,
+  "tag": "K3",
+  "needs": [
+    "sensitivity-K3-0036"
+  ],
+  "ordinal": 113,
+  "seeds": {
+    "init": 3125149696,
+    "fit": 2108030976,
+    "synthetic": 1379794944,
+    "subset": 875823104,
+    "train": 2410151936,
+    "test": 1603928064
+  }
+}

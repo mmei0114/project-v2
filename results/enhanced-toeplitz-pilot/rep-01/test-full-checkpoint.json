@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "rep": 1,
+    "config_sha256": "6e5e626bcaa3f8c346ae519584ba664e3309c71cc07f80b3194934439fbec9ff",
+    "data_seed": 12218711,
+    "test_seed": 12916713,
+    "init_seed": 589316121,
+    "fit_seed": 675217442,
+    "test_integration_seed": 7901966,
+    "train_integration_seed": 3096434,
+    "paired_dense_sha256": "844f1e0f32529a61b19e7b913ff2d267e67eb50d835372d5b2d9606d1b0f71a0",
+    "study_scenario": "enhanced",
+    "paired_toeplitz_sha256": "1ec01750c82196fd392238b140bd374107a95b18b7f8f3b6eccb46431c5df502"
+  },
+  "audit": {
+    "history": [
+      {
+        "power": 13,
+        "runs": [
+          {
+            "power": 13,
+            "seed": 7903279,
+            "ll": -3332.701281118062,
+            "min_ess": 4728.416702054624,
+            "p01_ess": 5121.805899482831,
+            "seconds": 3.8312666249694303
+          },
+          {
+            "power": 13,
+            "seed": 7903280,
+            "ll": -3333.867182986764,
+            "min_ess": 4769.403523527007,
+            "p01_ess": 5040.675815331266,
+            "seconds": 3.826883791014552
+          }
+        ],
+        "checks": {
+          "independent": {
+            "mean_abs_probability_difference": 5.6859488702603496e-05,
+            "max_abs_probability_difference": 0.001420853034225622,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.009715848905849119,
+            "passed": false
+          }
+        }
+      },
+      {
+        "power": 14,
+        "runs": [
+          {
+            "power": 14,
+            "seed": 7903380,
+            "ll": -3333.4718530970586,
+            "min_ess": 9566.809921461832,
+            "p01_ess": 10122.416295594769,
+            "seconds": 7.65620199998375
+          },
+          {
+            "power": 14,
+            "seed": 7903381,
+            "ll": -3333.697012938572,
+            "min_ess": 9460.67137670667,
+            "p01_ess": 10149.433891541472,
+            "seconds": 7.7109742920147255
+          }
+        ],
+        "checks": {
+          "independent": {
+            "mean_abs_probability_difference": 3.275437475905377e-05,
+            "max_abs_probability_difference": 0.0008081645806424231,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.0018763320126102675,
+            "passed": true
+          },
+          "previous_budget": {
+            "mean_abs_probability_difference": 1.5063266940373051e-05,
+            "max_abs_probability_difference": 0.00021492839430492516,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.0025016747116827294,
+            "passed": false
+          }
+        }
+      },
+      {
+        "power": 15,
+        "runs": [
+          {
+            "power": 15,
+            "seed": 7903481,
+            "ll": -3333.4190018077234,
+            "min_ess": 19249.680987825803,
+            "p01_ess": 20282.693508684417,
+            "seconds": 15.213161208026577
+          },
+          {
+            "power": 15,
+            "seed": 7903482,
+            "ll": -3333.493579575994,
+            "min_ess": 19228.453139497276,
+            "p01_ess": 19779.964545838633,
+            "seconds": 15.218656834040303
+          }
+        ],
+        "checks": {
+          "independent": {
+            "mean_abs_probability_difference": 1.699407246114137e-05,
+            "max_abs_probability_difference": 0.0004042791678994795,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.0006214814022541759,
+            "passed": true
+          },
+          "previous_budget": {
+            "mean_abs_probability_difference": 1.0594769899460115e-05,
+            "max_abs_probability_difference": 0.00021879216655573686,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.0010678527163046662,
+            "passed": true
+          }
+        }
+      }
+    ],
+    "passed": true,
+    "chosen_power": 15
+  }
+}

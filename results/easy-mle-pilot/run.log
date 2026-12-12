@@ -1,0 +1,11 @@
+rep 3 worker exit 1
+rep 2 worker exit 1
+rep 1 worker exit 1
+rep 4 worker exit 1
+rep 5 worker exit 1
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/easy-mle-pilot/run.py` failed. (See above for error)
+rep 3 worker exit 0
+rep 2 worker exit 0
+rep 1 worker exit 0
+rep 4 worker exit 0
+rep 5 worker exit 0

@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/root/period3-extension-project/research-notes/period3-final-extension/mle.py", line 6, in <module>
+    from sklearn.metrics import adjusted_rand_score
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/__init__.py", line 70, in <module>
+    from sklearn.base import clone  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/base.py", line 19, in <module>
+    from sklearn.utils._metadata_requests import _MetadataRequester, _routing_enabled
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/utils/__init__.py", line 9, in <module>
+    from sklearn.utils._chunking import gen_batches, gen_even_slices
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/utils/_chunking.py", line 11, in <module>
+    from sklearn.utils._param_validation import Interval, validate_params
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/utils/_param_validation.py", line 17, in <module>
+    from sklearn.utils.validation import _is_arraylike_not_scalar
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/sklearn/utils/validation.py", line 14, in <module>
+    import joblib
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/joblib/__init__.py", line 114, in <module>
+    from ._cloudpickle_wrapper import wrap_non_picklable_objects
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/joblib/_cloudpickle_wrapper.py", line 14, in <module>
+    from .externals.loky import wrap_non_picklable_objects
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/joblib/externals/loky/__init__.py", line 19, in <module>
+    from .backend.context import cpu_count
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/joblib/externals/loky/backend/__init__.py", line 4, in <module>
+    from .context import get_context
+  File "/root/miniconda3/envs/myconda/lib/python3.13/site-packages/joblib/externals/loky/backend/context.py", line 21, in <module>
+    from concurrent.futures.process import _MAX_WINDOWS_WORKERS
+  File "/root/miniconda3/envs/myconda/lib/python3.13/concurrent/futures/process.py", line 55, in <module>
+    from multiprocessing.queues import Queue
+  File "/root/miniconda3/envs/myconda/lib/python3.13/multiprocessing/queues.py", line 21, in <module>
+    from queue import Empty, Full
+ImportError: cannot import name 'Empty' from 'queue' (consider renaming '/root/period3-extension-project/research-notes/period3-final-extension/queue.py' since it has the same name as the standard library module named 'queue' and prevents importing that standard library module)

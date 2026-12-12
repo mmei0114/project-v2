@@ -1,0 +1,47 @@
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/dense-covariance-pilot/run.py", line 347, in <module>
+    main()
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/dense-covariance-pilot/run.py", line 309, in main
+    truth,target,audit=inputs()
+                       ^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/dense-covariance-pilot/run.py", line 53, in inputs
+    np.testing.assert_array_equal(Z,probe)
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1121, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 59 / 500 (11.8%)
+First 5 mismatches are at indices:
+ [0, 9]: 0.3258198518333962 (ACTUAL), 0.3258198518333961 (DESIRED)
+ [2, 8]: 0.11538654944200369 (ACTUAL), 0.11538654944200337 (DESIRED)
+ [4, 4]: -0.10830020951600819 (ACTUAL), -0.10830020951600787 (DESIRED)
+ [4, 9]: 0.5452981113126563 (ACTUAL), 0.5452981113126569 (DESIRED)
+ [5, 4]: -0.6197729379114668 (ACTUAL), -0.6197729379114674 (DESIRED)
+Max absolute difference among violations: 5.0098814e-15
+Max relative difference among violations: 1.28675108e-13
+ ACTUAL: array([[ 1.412685,  0.065731,  1.408103,  0.13132 ,  1.400478,  0.196625,
+         1.389826,  0.261505,  1.376169,  0.32582 ],
+       [ 1.393307,  0.242269,  1.331207,  0.477375,  1.229749,  0.698368,...
+ DESIRED: array([[ 1.412685,  0.065731,  1.408103,  0.13132 ,  1.400478,  0.196625,
+         1.389826,  0.261505,  1.376169,  0.32582 ],
+       [ 1.393307,  0.242269,  1.331207,  0.477375,  1.229749,  0.698368,...
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/dense-covariance-pilot/run.py verify` failed. (See above for error)
+Matrix, Fourier alignment, paired labels and streaming integral checks passed.
+fit 3 0
+fit 2 0
+fit 1 0
+fit 4 0
+fit 5 0
+oracle 2 0
+oracle 1 0
+oracle 4 0
+oracle 5 0
+oracle 3 0
+rank-probe 2 0
+rank-probe 1 0
+rank-probe 3 0
+rank-probe 4 0
+rank-probe 5 0

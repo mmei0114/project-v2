@@ -1,0 +1,17 @@
+{
+  "name": "easy-mle-pilot-v1",
+  "scenario": "F-g1.5",
+  "replicates": [1, 2, 3, 4, 5],
+  "representative_rep": 1,
+  "train_n": 400,
+  "test_n": 120,
+  "test_seeds": [12916713,12917713,12918713,12919713,12920713],
+  "init_seeds": [589316121,589326121,589336121,589346121,589356121],
+  "sample_seeds": [674313723,674323723,674333723,674343723,674353723],
+  "test_oracle_seed_base": 7801963,
+  "worker_count": 3,
+  "audit_profile_interval_seconds": 1.0,
+  "calibration_sha256": "4d3dee2986c715ead6e6dbdff4b21fec77f66fdfada6ddd19418f66fef32cde1",
+  "calibration_design_sha256": "819748c8e77ab9deb5ddccd9c0eff709b7162394bc76f53dc4a1532eb0afba28",
+  "production_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5"
+}

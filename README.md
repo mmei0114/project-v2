@@ -342,3 +342,100 @@ conda run -n yellow python src/report_sample_size_pilot.py
 ```
 
 The configured run uses at most three simultaneous n=1,000 fits, two n=2,000 fits and one n=5,000 fit, with one native computation thread per fit to limit memory pressure and nested parallelism. A separate fixed-workload benchmark measures speedup divided by the number of workers, with independent checks for batching, vectorized likelihood arithmetic and cache reuse. The benchmark does not enter inference or certification.
+
+All nine runs finished on December 10, 2026. From n=1,000 to n=2,000, mean ARI increased from 0.4300 to 0.4568, full-truth covariance error decreased from 0.3130 to 0.2603, fixed-effect RMSE decreased from 0.0605 to 0.0413, and projection distance decreased from 0.1898 to 0.1393. Mixing-proportion RMSE rounded to 0.0118 at both sizes. Full-rank Oracle ARI was 0.5022 and 0.5099. These are small independent pilot groups. All fits enter the averages, with 4/5 and 2/3 passing the frozen certificate. The two failures at these sizes were isolated to independent likelihood precision.
+
+The n=5,000 run completed on a 16 GiB host in 107.0 minutes with 7.20 GiB peak process RSS and 99.25% of one core on average. The fixed-parameter audit consumed 78.6 minutes, including 23.1 minutes for two deterministic PX map fits. Both optimizer phases reached the frozen clock bounds. The endpoint failed independent likelihood precision, identifiable score, observed information, deterministic PX stability and the local reference criterion. The conservative likelihood gap was 651.68 nats versus the original 25-nat bound at this n. The resulting ARI of 0.3624 describes this unverified fit and does not establish an n=5,000 recovery trend.
+
+The [fixed-workload benchmark](results/sample-size-pilot/kernel-benchmark.json) used an archived n=1,000 pilot fit. Streaming GH9 nodes by subject batch reduced isolated process peak RSS from 1.625 to 0.441 GiB at 30.28 versus 30.37 seconds with identical recorded outcomes. Doubling the batch size took 27.71 seconds. The NumPy vectorized Bernoulli reducer took 34.67 seconds and agreed in score to 1.2 × 10⁻¹³. An existing exact-key cache hit took about 1.75 microseconds after its first evaluation. Across six fixed GH7 tasks, two workers delivered 1.89× speedup at 94.6% efficiency, and three delivered 2.52× at 84.1%. These measurements apply to the benchmark kernels. The candidate implementation was kept out of the pilot.
+
+```sh
+conda run --no-capture-output -n yellow python src/benchmark_sample_size_pilot.py
+conda run -n yellow python src/report_sample_size_pilot.py
+```
+
+## Shared covariance subspace maximum likelihood
+
+The prespecified pilot uses main-study datasets 1–5, the original full-rank DGP, and the same archived training and test seeds for (s=4,6,8,10). It uses no prior or penalty. Pooled PCA from the formal independent fit initializes the common plane, and a training-likelihood check can choose a nested start in a larger parameter space. Joint observed-likelihood Newton uses Grassmann graph coordinates, class loading gauges, the original paired integration safeguard and an independent constrained reference. The official MCEM estimator remains the main-study pipeline. See the [model, derivations and literature](theory/shared-subspace-mle.md) and the [complete paired report](results/shared-subspace/report.md).
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+conda run --no-capture-output -n yellow python src/run_shared_subspace.py verify
+conda run --no-capture-output -n yellow python src/run_shared_subspace.py first
+conda run --no-capture-output -n yellow python src/run_shared_subspace.py rest --jobs 3
+conda run -n yellow python src/report_shared_subspace.py
+(cd slides && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex)
+```
+
+Study-specific cutoffs and budgets are in [the pilot configuration](configs/shared_subspace.json). Results contain a basis and class factors, accepted parameter checkpoints, optimizer and independent integral logs, per-class covariance and eigenvalue recovery, training BIC decisions and wall time. A local positive-information certificate does not establish the global maximum across mixture basins. The five data sets can reveal paired improvements and failure modes, with substantial uncertainty in the estimated dispersion and test ARI effects.
+
+The five paired cases produced all 20 fits and respected the nested likelihood ordering. Certification counts for s=4, 6, 8 and 10 were 3, 4, 4 and 4. For s=6, full-truth covariance error was 0.4437 versus 0.5104 in the paired independent continuation, and projection error was 0.2387 versus 0.2805. Both errors fell in all five pairs. Mean held-out ARI increased from 0.3435 to 0.3728, with a paired interval spanning zero. The stronger s=4 restriction substantially reduced covariance-group separation. Training BIC preferred s=6 in all five cases, with four selections among certified fits and one selecting s=10. The pilot preserves the failed high-reference-gap s=8 endpoint and all other numerical failures. End-to-end wall-clock medians were 8.15, 7.82, 6.00 and 4.96 minutes per model, including independent audit and evaluation. These times reflect continuation from the archived independent fit and exclude its original computation.
+
+## Oracle parameter attribution under independent PCA-MLE
+
+This diagnostic uses historical main datasets 1–5 and their unchanged independent holdouts. Arms A and E use the archived full-fit estimate and the original rank-four truth rule. B, C and F fix one aligned block at its oracle value and refit the remaining blocks. D estimates each class from its observed training members and estimates the weights by empirical frequencies. All arms classify test trajectories without labels. The direct plug-ins and an unrestricted continuation initialized at D distinguish block substitution, nuisance reoptimization and a competing-basin probe. See the [objectives and score derivation](theory/oracle-parameter-attribution.md) and the [diagnostic results](results/oracle-attribution/report.md).
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+conda run --no-capture-output -n yellow python src/run_oracle_attribution.py verify
+conda run --no-capture-output -n yellow python src/run_oracle_attribution.py run --jobs 3
+conda run -n yellow python src/report_oracle_attribution.py
+(cd slides && latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex)
+```
+
+[Diagnostic settings](configs/oracle_attribution.json) record the allowed objectives, seed cohort and numerical thresholds. Accepted parameter checkpoints and independent integral, reference and objective logs are stored by dataset and arm. The original simulation, production algorithm and archived certificate are read-only inputs. Oracle truth and training labels enter only these diagnostic comparisons.
+
+The five datasets produced all 50 diagnostic records. The original fit and rank-four Oracle averaged 0.3030 and 0.5481 test ARI. Fixing rank-four truth covariance and refitting reached 0.4767, closing about 71% of that mean gap. Its plug-in alone reached 0.4408. The fixed-effect, known-training-label and fixed-weight refits reached 0.3769, 0.4564 and 0.3235. The gains cannot be added because each refit changes another estimand or more than one fitted block. The D-initialized unlabeled fit found three certified endpoints above A's training likelihood, with mixed effects on held-out ARI. B certified 4/5. C, D and F certified 5/5, and the basin probe certified 3/5. The report retains the three uncertified diagnostic fit records and distinguishes the archived runtime from evaluation and continuation costs.
+
+## Exploratory covariance dimension reduction
+
+This pilot uses the archived primary data and test seeds for datasets 1–5. Review the [research literature](research-notes/discriminative-covariance/literature.md), [model derivation](theory/discriminative-covariance-mle.md), [frozen pilot settings](research-notes/discriminative-covariance/config.json), and [paired report](results/discriminative-covariance/report.md). Shared Subspace PCA and SQUAREM experiments are paused. The formal fit, historical archives, and Beamer remain unchanged. Any independent validation or incorporation into the presentation follows review of this pilot.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+export PYTHONPATH="$PWD/src"
+conda run --no-capture-output -n yellow python research-notes/discriminative-covariance/run.py verify
+conda run --no-capture-output -n yellow python research-notes/discriminative-covariance/run.py pilot --jobs 3
+conda run -n yellow python research-notes/discriminative-covariance/score_dependence.py
+conda run -n yellow python research-notes/discriminative-covariance/report.py
+```
+
+## Covariance separability and Oracle performance
+
+Stage 1 is an Oracle-only, five-seed paired comparison. It archives four trace-matched spectra independently of the original experiments and changes only the generating covariance. The formal estimator and Beamer remain frozen. The [study entry point and reproduction commands](research-notes/covariance-separability/README.md), [derivation](theory/covariance-separability-oracle.md), and [standalone report](results/covariance-separability/report.md) document the pilot. Fitting any new scenario belongs to stage 2 after review.
+
+## Oracle calibration of simulation difficulty
+
+This standalone exploratory study crosses three matched-trace covariance structures with four fixed-effect separation multipliers. The 36 initial PCA Oracle evaluations use three paired seeds. A locked screening rule selects three combinations for full, rank-four and latent-effect Oracle checks on five new paired seeds. The original Hard DGP and production MLE remain frozen, as does the Beamer presentation. See the [study entry point and configuration](research-notes/difficulty-calibration/README.md), [mathematical derivation](theory/difficulty-calibration.md), and [independent report](results/difficulty-calibration/report.md). The study stops at review after Oracle confirmation.
+
+## Easy-scenario Independent PCA-MLE pilot
+
+Five archived F × 1.5 calibration datasets are replayed exactly. The matching analysis uses fixed independent test seeds and the unchanged production Independent PCA-MLE and endpoint certificate. Covariance recovery and classification are assessed alongside the Full and PCA Oracles. See the [pilot entry point](research-notes/easy-mle-pilot/README.md), [methods](theory/easy-mle-pilot.md), and [independent report](results/easy-mle-pilot/report.md). This pilot stops at review. The Hard DGP, formal primary run and Beamer stay frozen.
+
+## Dense-covariance Independent PCA-MLE pilot
+
+This five-case paired pilot uses the supplied full-precision matrices and the frozen Easy design and seeds. It uses the unchanged production estimator with rank four and compares the paired Full and spectral PCA Oracles. See the [entry point and exact input](research-notes/dense-covariance-pilot/README.md), [methods](theory/dense-covariance-pilot.md), and [standalone report](results/dense-covariance-pilot/report.md). All results and checkpoints are archived separately. The run stops at review.
+
+## Toeplitz coefficient covariance pilot
+
+Three paired repetitions reuse the Dense pilot's first three training and independent holdout seeds. The Easy design and fixed effects are retained with two full-rank Toeplitz generating covariances. The unconstrained rank-four production fit uses its frozen endpoint certificate and is compared with both covariance Oracles. See the [configuration and reproduction commands](research-notes/toeplitz-covariance-pilot/README.md), [derivation](theory/toeplitz-covariance-pilot.md) and [results and figures](results/toeplitz-covariance-pilot/report.md). The pilot stops at review.
+
+## Enhanced Toeplitz and Period-3 Toeplitz pilots
+
+The two new full-rank covariance designs use the three archived Toeplitz seed pairs and a common positive Toeplitz covariance at ρ=0.9. Each scenario compares the production rank-four estimator with both observed-data Oracles, a marginal independence reference and a covariance-group rule observing the random effects. See the [protocol and reproduction commands](research-notes/toeplitz-pattern-comparison/README.md), [derivation](theory/toeplitz-pattern-comparison.md) and [paired research report](results/toeplitz-pattern-comparison/report.md).
+
+## Period-4 and Period-5 Toeplitz pilots
+
+The extension uses the three archived Period-3 seed pairs and the common positive Toeplitz generating covariance at ρ=0.9. Period-4's analytic zeros are evaluated separately from sign accuracy. See the [protocol and reproduction](research-notes/periodic-toeplitz-extension/README.md), [derivation](theory/periodic-toeplitz-extension.md) and [paired report](results/periodic-toeplitz-extension/report.md).
+
+## Period-3 formal Monte Carlo study
+
+The 1,000 new seeds, archived compatibility run, benchmark, monitoring and verified synchronization are tracked in the [formal simulation archive](results/period3-final-1000/README.md). The archived estimator and endpoint configuration are carried forward into the remote deployment.
+
+## Period-3 remaining experiments
+
+The final primary cohort is frozen at 100 replications. The [extension archive](results/period3-final-extension/README.md) tracks the paired MLE sensitivity, multi-start, Bayesian VB, rank Oracle, and baseline work on the 12-vCPU server. The estimator and the official Beamer source retain their archived versions.
+
+### Period-3 count-response recovery and review
+
+The [count recovery archive](results/period3-final-count-recovery/README.md) contains the original count preflight diagnostics, targeted numerical tests, and follow-up validation. The [self-contained review](results/period3-final-extension/reports/COMPREHENSIVE_REVIEW.md) compiles the frozen primary study, sensitivity analyses, baselines, multi-start runs, and VB comparisons.

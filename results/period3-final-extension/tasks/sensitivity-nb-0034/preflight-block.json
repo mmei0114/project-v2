@@ -1,0 +1,12 @@
+{
+  "reason": "The count-response preflight failed independent likelihood agreement at its MLE endpoint.",
+  "parent": "sensitivity-nb-0036",
+  "failed": [
+    "independent_likelihood",
+    "identifiable_score",
+    "observed_information",
+    "deterministic_px",
+    "independent_chains",
+    "local_reference"
+  ]
+}

@@ -1,0 +1,48 @@
+\section{Shared subspace pilot}
+
+\begin{frame}{A common covariance plane with class-specific factors}
+\[
+  D_k=VB_kB_k^\top V^\top,\qquad V^\top V=I_s,\qquad B_k\in\mathbb R^{s\times4}.
+\]
+\begin{itemize}
+\item Five prespecified historical datasets at $n=400$, with the original full-rank generating covariances and the same test subjects for every dimension.
+\item The shared plane, class coefficients, fixed effects and mixing probabilities maximize the Bernoulli mixture likelihood. Latent integration remains four-dimensional.
+\item The covariance dimension is $s(10-s)+4(4s-6)$ when the joint span is $s$ and every class has rank four. Setting $s=10$ recovers independent PCA-MLE.
+\end{itemize}
+\vspace{0.5em}
+{\footnotesize Generalization of covariance pooling in \href{https://jmlr.org/papers/v20/18-484.html}{Franks and Hoff (2019)} and shared loading structures in \href{https://pubmed.ncbi.nlm.nih.gov/20489231/}{Baek, McLachlan and Flack (2010)}. The likelihood here integrates Bernoulli random effects.}
+\end{frame}
+
+\begin{frame}{Constrained likelihood ascent and local certification}
+\begin{itemize}
+\item Pooled PCA initializes the plane. A graph chart $a_k=(V_0+W_0H)C_k$ permits it to move, while triangular gauges remove loading rotations.
+\item Fisher and Louis give the ambient score and information. The chart uses $J^\top g$ and $J^\top I J-\sum_j g_j\nabla^2 f_j$.
+\item Every accepted step passes paired Hermite and scrambled Sobol likelihood checks. Two Hermite orders check identifiable score, positive curvature and the local Newton correction.
+\item The endpoint audit checks absolute likelihood independently and compares a constrained local reference. The certificate applies to the attained local solution.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Recovery and prediction across shared dimensions}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+$s$ & d.f. & Certified & Train ARI & Test ARI & Cov. error & Space error & Test Brier & Min \\
+\midrule\resultrows{generated/shared-subspace-results.tex}\bottomrule
+\end{tabular}
+\par\vspace{0.8em}
+\raggedright
+Each row averages the same five datasets, retaining estimates from any uncertified fits. Covariance error is relative to the full-rank truth. Space error compares each class's leading four-dimensional projector. The last column gives median wall-clock minutes, including certification.
+\end{frame}
+
+\begin{frame}{Nested likelihood and training BIC}
+\centering\small
+\begin{tabular}{rrrrrr}
+\toprule
+Dataset & $\ell_6-\ell_4$ & $\ell_8-\ell_6$ & $\ell_{10}-\ell_8$ & BIC $s$ & Certified BIC $s$ \\
+\midrule\resultrows{generated/shared-subspace-selection.tex}\bottomrule
+\end{tabular}
+\par\vspace{0.8em}
+\raggedright
+The ordinary BIC uses 400 independent training subjects. A second column reports the smallest BIC among certified fits. Mixture overlap and lower-rank strata limit the regular approximation. Test outcomes do not enter dimension selection.
+\end{frame}

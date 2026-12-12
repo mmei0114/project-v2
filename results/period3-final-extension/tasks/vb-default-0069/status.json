@@ -1,0 +1,40 @@
+{
+  "job": {
+    "id": "vb-default-0069",
+    "module": "vb",
+    "rep": 69,
+    "tag": "default",
+    "needs": [
+      "vb-default-0036",
+      "vb-default-0074",
+      "vb-default-0008",
+      "vb-default-0046",
+      "vb-default-0002"
+    ],
+    "ordinal": 243,
+    "seeds": {
+      "init": 360972288,
+      "fit": 526909440,
+      "synthetic": 1015414784,
+      "subset": 1879572480,
+      "train": 3841982464,
+      "test": 4026925056
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": null,
+  "seconds": 30.12947392463684,
+  "ended": 1797077149.7802413,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "initial.json": "55bda2dcf6fc463f2a88efc0c4452a360bd0bca70d9f7bce7da7ef362cf80e91",
+    "job.json": "cf7bee22287a597fd4bbcf4665dcf4000f2b9cee3f612f37bf51aa6c596d7a23",
+    "predictions-and-draws.npz": "72c827d2fd0bfc6edd1130040ff2c383c8820b9c4f0fa6ea1dd0a0ae1ae0f80a",
+    "result.json": "74e3645b8aca59c1756d913cfad0a1d87703b7f4aa385abc60cdb076a2879ee9",
+    "vb-checkpoint.json": "5e74b53d174375b941af77b76b619e9e982970c0f50742237f2ceee2f2115c2d",
+    "vb-checkpoint.npz": "8e993a128188d18de65b63c7100bc2820e8ce22d22246adaee334c71bbc7e188",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

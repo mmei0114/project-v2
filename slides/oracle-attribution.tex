@@ -1,0 +1,51 @@
+\section{Oracle parameter attribution}
+
+\begin{frame}{Which estimated parameters limit classification?}
+\small
+\begin{center}
+\begin{tabular}{cll}
+\toprule
+Arm & Information supplied in training & Parameters re-estimated \\
+\midrule
+A & Original independent PCA mixture & All archived estimates \\
+B & True fixed effects & Covariances and weights \\
+C & True rank-four PCA covariances & Fixed effects and weights \\
+D & Training class labels & Class GLMMs and empirical weights \\
+E & All rank-four oracle parameters & None \\
+F & True weights & Fixed effects and covariances \\
+\bottomrule
+\end{tabular}
+\end{center}
+Five prespecified historical datasets use the original full-rank DGP and the same 120 test subjects per dataset. Train-only matching establishes component identities before truth substitution. Test predictions integrate over the unknown class in every arm.
+\end{frame}
+
+\begin{frame}{Restricted likelihood and endpoint checks}
+\begin{itemize}
+\item An affine selector $J$ retains free coordinates of the identifiable loading chart. Its score and observed information are $J^\top g$ and $J^\top I J$.
+\item A direct substitution changes one block. The corresponding constrained refit starts there and updates the other blocks.
+\item Given training labels, class $k$ maximizes $\sum_{i:U_i=k}\log L_{ik}$ separately, and $\widehat\pi_k=n_k/n$. A second diagnostic removes the labels and starts the unrestricted mixture at this fit.
+\item Each accepted step uses independent likelihood protection. Certification checks restricted score, information, a local correction and a separately optimized numerical reference.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Classifying independent test subjects}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Intervention & Train ARI & Test ARI & Cov. group & Test Brier & $\Delta$ ARI & Certified \\
+\midrule\resultrows{generated/oracle-attribution.tex}\bottomrule
+\end{tabular}
+\par\vspace{0.5em}
+\raggedright
+Covariance group is test accuracy. Test ARI changes are paired against A. Every row uses all five datasets. Fixed-parameter evaluations require no optimization certificate.
+\end{frame}
+
+\begin{frame}{Covariance estimation explains the largest observed gap}
+\begin{itemize}
+\item The covariance plug-in closes 56\% of the mean test ARI gap to the PCA Oracle. Refitting fixed effects and weights increases closure to 71\%.
+\item Known training labels raise test ARI from 0.303 to 0.456. Retaining unknown test labels isolates the effect of supervised parameter estimation.
+\item Three certified fits from the alternate start reach higher training likelihood. Test ARI changes are $-0.046$, $+0.208$, and $-0.095$ on those datasets.
+\item Covariance targets are diagnostic. Mean differences describe five paired datasets, and the interventions combine different conditional fits.
+\end{itemize}
+\end{frame}

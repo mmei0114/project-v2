@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/root/period3-final-project/research-notes/period3-final-1000/schedule.py", line 432, in <module>
+    main()
+    ~~~~^^
+  File "/root/period3-final-project/research-notes/period3-final-1000/schedule.py", line 420, in main
+    scheduler.main()
+    ~~~~~~~~~~~~~~^^
+  File "/root/period3-final-project/research-notes/period3-final-1000/schedule.py", line 383, in main
+    self.validate()
+    ~~~~~~~~~~~~~^^
+  File "/root/period3-final-project/research-notes/period3-final-1000/schedule.py", line 314, in validate
+    raise RuntimeError("Historical validation failed. See benchmark/linux-validation.log.")
+RuntimeError: Historical validation failed. See benchmark/linux-validation.log.
+ERROR conda.cli.main_run:execute(47): `conda run python research-notes/period3-final-1000/schedule.py` failed. (See above for error)

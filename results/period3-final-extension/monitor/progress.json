@@ -1,0 +1,70 @@
+{
+  "status": "FINISHED",
+  "updated": "2026-12-12T14:02:55+00:00",
+  "completed": {
+    "analysis": 1,
+    "kmeans": 100,
+    "sensitivity": 102,
+    "vb": 60,
+    "rank": 30,
+    "multistart": 20
+  },
+  "scenarios": {
+    "K2": 10,
+    "n200": 10,
+    "K3": 10,
+    "K5": 10,
+    "poisson": 1,
+    "gamma05": 10,
+    "T25": 10,
+    "irregular": 10,
+    "nb": 1,
+    "variance05": 10,
+    "variance2": 10,
+    "n800": 10
+  },
+  "active_workers": 0,
+  "ready": 0,
+  "blocked": [
+    "sensitivity-poisson-0074",
+    "sensitivity-poisson-0008",
+    "sensitivity-poisson-0046",
+    "sensitivity-poisson-0002",
+    "sensitivity-poisson-0034",
+    "sensitivity-poisson-0079",
+    "sensitivity-poisson-0089",
+    "sensitivity-poisson-0043",
+    "sensitivity-poisson-0019",
+    "sensitivity-nb-0074",
+    "sensitivity-nb-0008",
+    "sensitivity-nb-0046",
+    "sensitivity-nb-0002",
+    "sensitivity-nb-0034",
+    "sensitivity-nb-0079",
+    "sensitivity-nb-0089",
+    "sensitivity-nb-0043",
+    "sensitivity-nb-0019"
+  ],
+  "pending": 0,
+  "errors": 0,
+  "certified": 107,
+  "uncertified": 15,
+  "cpu_percent": 0.17797649339971605,
+  "allocated_cpus": 12,
+  "memory_used": 1679339520,
+  "memory_limit": 25769803776,
+  "elapsed_seconds": 24227.932418823242,
+  "recent_completions": {
+    "sensitivity": 9
+  },
+  "estimated_remaining_known_hours": 0,
+  "unmeasured_modules": [],
+  "last_local_sync": {
+    "utc": "2026-12-12T13:59:42Z",
+    "verified": 321
+  },
+  "inventory": {
+    "complete": 313,
+    "blocked": 18
+  }
+}

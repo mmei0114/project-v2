@@ -1,0 +1,1718 @@
+{
+  "initial": {
+    "posterior_mode": [
+      {
+        "max": 1.1581846592889633e-11,
+        "quantiles": [
+          5.551115123125783e-17,
+          2.6055546609171295e-16,
+          7.374101329560247e-15,
+          1.1581846592889633e-11
+        ],
+        "max_root_condition": 125.11444918988238
+      },
+      {
+        "max": 3.107221147047312e-09,
+        "quantiles": [
+          0.0,
+          1.1379786002407602e-16,
+          2.441602475753569e-13,
+          3.107221147047312e-09
+        ],
+        "max_root_condition": 57.08917616458502
+      },
+      {
+        "max": 2.5775381828907484e-11,
+        "quantiles": [
+          4.440892098500626e-15,
+          4.440892098500626e-15,
+          5.094813460004814e-14,
+          2.5775381828907484e-11
+        ],
+        "max_root_condition": 127.88944735636089
+      },
+      {
+        "max": 6.522533624320204e-10,
+        "quantiles": [
+          1.3322676295501878e-15,
+          1.3322676295501878e-15,
+          5.4578043473529225e-15,
+          6.522533624320204e-10
+        ],
+        "max_root_condition": 61.837452980659556
+      }
+    ],
+    "acceptance": [
+      0.7929296875,
+      0.7962109374999999
+    ],
+    "weighted_finite_differences": [
+      {
+        "gradient_error": 3.4727238445997344e-12,
+        "hessian_error": 9.098269360130473e-11,
+        "hessian_condition": 58.72194582049375
+      },
+      {
+        "gradient_error": 1.7341136027138049e-09,
+        "hessian_error": 2.744322857850534e-08,
+        "hessian_condition": 264.68712447187613
+      },
+      {
+        "gradient_error": 4.724324986771222e-09,
+        "hessian_error": 4.4941685928279185e-09,
+        "hessian_condition": 224067.45774871524
+      },
+      {
+        "gradient_error": 3.2445944195269583e-10,
+        "hessian_error": 6.939584462628545e-10,
+        "hessian_condition": 7056.879530833815
+      }
+    ],
+    "observed_finite_differences": {
+      "directions": [
+        {
+          "score": 3.474738186071136e-08,
+          "hessian_max": 4.232081585620051e-06
+        },
+        {
+          "score": 4.916350349049026e-08,
+          "hessian_max": 7.971449963406485e-05
+        },
+        {
+          "score": 6.097459070986133e-08,
+          "hessian_max": 1.0881726186795504e-08
+        },
+        {
+          "score": 1.924250341289735e-07,
+          "hessian_max": 2.4191622173930227e-05
+        }
+      ],
+      "beta_loading_bilinear": -56.83371776511656
+    },
+    "comparisons": {
+      "curvature": {
+        "residual": 1.2673442602119598e-06,
+        "class_residuals": [
+          1.4804822921253768e-07,
+          2.1601616722738446e-08,
+          1.2673442602119598e-06,
+          6.380220838826045e-07
+        ],
+        "glm_gain": 104585.0375767916,
+        "fit_iterations": [
+          10,
+          9,
+          120,
+          57
+        ],
+        "psi_eig": [
+          [
+            0.8657376316217644,
+            0.9312778174033398,
+            1.272505057216931,
+            1.6361997865975664
+          ],
+          [
+            0.9012911740115176,
+            0.9209578686594129,
+            0.944463382264455,
+            1.2741282736455226
+          ],
+          [
+            0.4366381379596156,
+            0.6746330798961966,
+            1.3384720455031651,
+            2.7345038925898884
+          ],
+          [
+            0.17453652815036638,
+            0.8000443482655263,
+            0.8579797288333497,
+            2.7231007344619615
+          ]
+        ],
+        "count_m_step_traces": [
+          [
+            {
+              "objective": 0.049491569494557,
+              "residual": 0.08652191525591651,
+              "initial_objective": 0.10714789338112332,
+              "condition": 53.525452801779274,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.030298708773891646,
+              "residual": 0.034868203490291697,
+              "initial_objective": 0.049491569494557,
+              "condition": 174.6624590820078,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.024277109215824284,
+              "residual": 0.011548790627170968,
+              "initial_objective": 0.030298708773891646,
+              "condition": 527.3861245570187,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.02251938637747662,
+              "residual": 0.003716152862923174,
+              "initial_objective": 0.024277109215824284,
+              "condition": 1601.096937691109,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.022004018271293488,
+              "residual": 0.0010912667392437205,
+              "initial_objective": 0.02251938637747662,
+              "condition": 4822.367159379054,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.021833971910994537,
+              "residual": 0.00031497431119528296,
+              "initial_objective": 0.022004018271293488,
+              "condition": 13920.578461121871,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.021772794398623674,
+              "residual": 0.00010069225507848945,
+              "initial_objective": 0.021833971910994537,
+              "condition": 31981.870966228613,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.021756779673640793,
+              "residual": 3.757485297780191e-05,
+              "initial_objective": 0.021772794398623674,
+              "condition": 50739.243308132674,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.0217544438259628,
+              "residual": 1.101834625295637e-05,
+              "initial_objective": 0.021756779673640793,
+              "condition": 69043.25964457437,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": 0.021754303493002725,
+              "residual": 1.897097918707161e-06,
+              "initial_objective": 0.0217544438259628,
+              "condition": 88547.48119827775,
+              "damping": 0.0,
+              "backtracks": 0
+            }
+          ],
+          [
+            {
+              "objective": 0.0022820722124269324,
+              "residual": 0.09107586535541003,
+              "initial_objective": 0.05759402962268213,
+              "condition": 526.9557650389178,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.01569556255695599,
+              "residual": 0.03297989055590117,
+              "initial_objective": 0.0022820722124269324,
+              "condition": 2036.0957405524894,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.02093502985279823,
+              "residual": 0.010959083074350673,
+              "initial_objective": -0.01569556255695599,
+              "condition": 5495.087583924368,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.022255120436900432,
+              "residual": 0.003299600239574887,
+              "initial_objective": -0.02093502985279823,
+              "condition": 12463.521621552438,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.022561651762822668,
+              "residual": 0.0008583990591806823,
+              "initial_objective": -0.022255120436900432,
+              "condition": 24534.598283563348,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.022631894047030435,
+              "residual": 0.00019913668964565627,
+              "initial_objective": -0.022561651762822668,
+              "condition": 42424.95815220042,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.022645748397314876,
+              "residual": 4.6301502407773854e-05,
+              "initial_objective": -0.022631894047030435,
+              "condition": 61415.66602763078,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.022647042669385574,
+              "residual": 9.948380724367133e-06,
+              "initial_objective": -0.022645748397314876,
+              "condition": 73140.77553451707,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -0.02264706362913018,
+              "residual": 1.1256394467168095e-06,
+              "initial_objective": -0.022647042669385574,
+              "condition": 78380.56453199717,
+              "damping": 0.0,
+              "backtracks": 0
+            }
+          ],
+          [
+            {
+              "objective": -571.6044020488051,
+              "residual": 0.43500495845712817,
+              "initial_objective": -571.5099024908832,
+              "condition": 209325.43412673508,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6338381722989,
+              "residual": 0.058040371684279585,
+              "initial_objective": -571.6044020488051,
+              "condition": 600430.8399354455,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6457083668554,
+              "residual": 0.0176343194489553,
+              "initial_objective": -571.6338381722989,
+              "condition": 1950459.6275201405,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6520767338283,
+              "residual": 0.006434337619370765,
+              "initial_objective": -571.6457083668554,
+              "condition": 4726796.444692857,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6554744884228,
+              "residual": 0.0034364474190677887,
+              "initial_objective": -571.6520767338283,
+              "condition": 7651785.663594387,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6574172765534,
+              "residual": 0.001826490351614988,
+              "initial_objective": -571.6554744884228,
+              "condition": 20251479.528282586,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.658785187807,
+              "residual": 0.0010084508803123334,
+              "initial_objective": -571.6574172765534,
+              "condition": 69284234.16110943,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6599287099543,
+              "residual": 0.0008487373057673848,
+              "initial_objective": -571.658785187807,
+              "condition": 277300917.0149892,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6604453671722,
+              "residual": 0.0007692014839605569,
+              "initial_objective": -571.6599287099543,
+              "condition": 3342187589.0661855,
+              "damping": 1.4304135055103543e-10,
+              "backtracks": 1
+            },
+            {
+              "objective": -571.6612965499407,
+              "residual": 0.0005737235942406234,
+              "initial_objective": -571.6604453671722,
+              "condition": 11196162745.507603,
+              "damping": 7.057545284630147e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6620538619878,
+              "residual": 0.0005370188768981298,
+              "initial_objective": -571.6612965499407,
+              "condition": 20527134607.163895,
+              "damping": 8.395079271367807e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6622885784349,
+              "residual": 0.0004887491280414046,
+              "initial_objective": -571.6620538619878,
+              "condition": 6588895230.238165,
+              "damping": 4.999967506013505e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -571.6626723640513,
+              "residual": 0.000427653422060822,
+              "initial_objective": -571.6622885784349,
+              "condition": 2389083482.936029,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6628931082031,
+              "residual": 0.00027506828202448406,
+              "initial_objective": -571.6626723640513,
+              "condition": 11716287693.133818,
+              "damping": 7.188079344568258e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6630262134173,
+              "residual": 0.00010170781082439536,
+              "initial_objective": -571.6628931082031,
+              "condition": 49533947701.32007,
+              "damping": 9.334889417016353e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6631444415023,
+              "residual": 5.837984069658304e-05,
+              "initial_objective": -571.6630262134173,
+              "condition": 86949215093.80579,
+              "damping": 9.621093608947089e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6632391981672,
+              "residual": 3.535383066466563e-05,
+              "initial_objective": -571.6631444415023,
+              "condition": 141279414707.26282,
+              "damping": 9.766804997858595e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6633057101066,
+              "residual": 2.5097535009327138e-05,
+              "initial_objective": -571.6632391981672,
+              "condition": 181454813374.16696,
+              "damping": 9.818435919791485e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6633617154555,
+              "residual": 1.4616273808770228e-05,
+              "initial_objective": -571.6633057101066,
+              "condition": 329539920504.64886,
+              "damping": 9.900025191958685e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6634114142062,
+              "residual": 1.0036976886582378e-05,
+              "initial_objective": -571.6633617154555,
+              "condition": 5450926380851.472,
+              "damping": 9.993955945269791e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6634565869527,
+              "residual": 7.481790422225061e-06,
+              "initial_objective": -571.6634114142062,
+              "condition": 6845844756524.875,
+              "damping": 9.995187489194379e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6634972196746,
+              "residual": 5.811084703213406e-06,
+              "initial_objective": -571.6634565869527,
+              "condition": 7012319081640.409,
+              "damping": 9.995301739122612e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6635348911653,
+              "residual": 4.766983594136568e-06,
+              "initial_objective": -571.6634972196746,
+              "condition": 7882216259670.291,
+              "damping": 9.995820248412065e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6635702701125,
+              "residual": 4.2054531037118774e-06,
+              "initial_objective": -571.6635348911653,
+              "condition": 8679654052267.117,
+              "damping": 9.996204260311561e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6636037160667,
+              "residual": 3.933603481383506e-06,
+              "initial_objective": -571.6635702701125,
+              "condition": 8887664885990.361,
+              "damping": 9.996293097345162e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6636354801009,
+              "residual": 3.7482366184477425e-06,
+              "initial_objective": -571.6636037160667,
+              "condition": 9993849700483.598,
+              "damping": 9.996703401531644e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6636657525944,
+              "residual": 3.6033485209324305e-06,
+              "initial_objective": -571.6636354801009,
+              "condition": 13266756064322.62,
+              "damping": 9.997516671715386e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6636946942908,
+              "residual": 3.479675160858508e-06,
+              "initial_objective": -571.6636657525944,
+              "condition": 16713784176595.004,
+              "damping": 9.99802882990832e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6637224330037,
+              "residual": 3.3718465578414233e-06,
+              "initial_objective": -571.6636946942908,
+              "condition": 19899070314971.875,
+              "damping": 9.998344359217556e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6637490716859,
+              "residual": 3.2778864817894025e-06,
+              "initial_objective": -571.6637224330037,
+              "condition": 23078051381339.258,
+              "damping": 9.99857242222867e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6637746969159,
+              "residual": 3.193703654469657e-06,
+              "initial_objective": -571.6637490716859,
+              "condition": 24940875833641.855,
+              "damping": 9.998679047434031e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6637993830203,
+              "residual": 3.116884321553969e-06,
+              "initial_objective": -571.6637746969159,
+              "condition": 25766626219208.266,
+              "damping": 9.99872138034728e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6638231949058,
+              "residual": 3.0459826935490026e-06,
+              "initial_objective": -571.6637993830203,
+              "condition": 25896667410074.883,
+              "damping": 9.998727800961652e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6638461899594,
+              "residual": 2.9800377460018526e-06,
+              "initial_objective": -571.6638231949058,
+              "condition": 25489855992789.562,
+              "damping": 9.998707496971981e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6638684194138,
+              "residual": 2.918354138358092e-06,
+              "initial_objective": -571.6638461899594,
+              "condition": 24115012187543.973,
+              "damping": 9.998633808830343e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6638899292567,
+              "residual": 2.860414717585059e-06,
+              "initial_objective": -571.6638684194138,
+              "condition": 21406856637555.152,
+              "damping": 9.998460973608054e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6639107607994,
+              "residual": 2.805818998723821e-06,
+              "initial_objective": -571.6638899292567,
+              "condition": 17684461288677.41,
+              "damping": 9.998137024509944e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6639309509467,
+              "residual": 2.754263079946041e-06,
+              "initial_objective": -571.6639107607994,
+              "condition": 14104845404212.193,
+              "damping": 9.997664226897424e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6639505325187,
+              "residual": 2.7054697172963352e-06,
+              "initial_objective": -571.6639309509467,
+              "condition": 11750601658123.121,
+              "damping": 9.997196252582121e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.663969535266,
+              "residual": 2.659079042421417e-06,
+              "initial_objective": -571.6639505325187,
+              "condition": 11344549099148.146,
+              "damping": 9.997095898718908e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6639879884767,
+              "residual": 2.614594053567553e-06,
+              "initial_objective": -571.663969535266,
+              "condition": 11876173527398.959,
+              "damping": 9.997225897720104e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6640059213435,
+              "residual": 2.571623206502957e-06,
+              "initial_objective": -571.6639879884767,
+              "condition": 12612441109530.887,
+              "damping": 9.997387839495705e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6640233614824,
+              "residual": 2.530183884366836e-06,
+              "initial_objective": -571.6640059213435,
+              "condition": 13597327915363.838,
+              "damping": 9.997577044460434e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6640403339369,
+              "residual": 2.4905516565520447e-06,
+              "initial_objective": -571.6640233614824,
+              "condition": 15186694626592.467,
+              "damping": 9.997830619349785e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664056861215,
+              "residual": 2.452873793271187e-06,
+              "initial_objective": -571.6640403339369,
+              "condition": 18066498520669.773,
+              "damping": 9.99817641908353e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6640729639556,
+              "residual": 2.4170401286555105e-06,
+              "initial_objective": -571.664056861215,
+              "condition": 22214458391861.87,
+              "damping": 9.998516924346813e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6640886613243,
+              "residual": 2.382826025000746e-06,
+              "initial_objective": -571.6640729639556,
+              "condition": 26468664349681.145,
+              "damping": 9.998755293338356e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641039711096,
+              "residual": 2.350022837530399e-06,
+              "initial_objective": -571.6640886613243,
+              "condition": 29846081511667.18,
+              "damping": 9.998896145771461e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641189098477,
+              "residual": 2.318487160132269e-06,
+              "initial_objective": -571.6641039711096,
+              "condition": 32212665565058.61,
+              "damping": 9.998977243170199e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641334929653,
+              "residual": 2.28811404398077e-06,
+              "initial_objective": -571.6641189098477,
+              "condition": 33931470357372.926,
+              "damping": 9.99902905109073e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641477348971,
+              "residual": 2.258811320559009e-06,
+              "initial_objective": -571.6641334929653,
+              "condition": 35276357548619.92,
+              "damping": 9.999066067847315e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641616491801,
+              "residual": 2.2305158790782643e-06,
+              "initial_objective": -571.6641477348971,
+              "condition": 36501992711551.06,
+              "damping": 9.999097426674593e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641752485237,
+              "residual": 2.203164847737677e-06,
+              "initial_objective": -571.6641616491801,
+              "condition": 37627244454509.516,
+              "damping": 9.99912441833529e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6641885448645,
+              "residual": 2.1767036483739108e-06,
+              "initial_objective": -571.6641752485237,
+              "condition": 38599025974360.65,
+              "damping": 9.999146462251571e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642015494057,
+              "residual": 2.151085607983513e-06,
+              "initial_objective": -571.6641885448645,
+              "condition": 39561395305297.27,
+              "damping": 9.999167225376073e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642142726671,
+              "residual": 2.1262737296751083e-06,
+              "initial_objective": -571.6642015494057,
+              "condition": 40446212053408.03,
+              "damping": 9.999185443461999e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642267245389,
+              "residual": 2.102227183508209e-06,
+              "initial_objective": -571.6642142726671,
+              "condition": 41469039669561.13,
+              "damping": 9.999205534367588e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642389143896,
+              "residual": 2.078907818195258e-06,
+              "initial_objective": -571.6642267245389,
+              "condition": 42282222211351.516,
+              "damping": 9.999220813726002e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642508511493,
+              "residual": 2.0562816162626356e-06,
+              "initial_objective": -571.6642389143896,
+              "condition": 43243100458591.164,
+              "damping": 9.999238127535252e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642625433991,
+              "residual": 2.034300296443685e-06,
+              "initial_objective": -571.6642508511493,
+              "condition": 44082708110079.055,
+              "damping": 9.9992526382955e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664273999372,
+              "residual": 2.012937583097822e-06,
+              "initial_objective": -571.6642625433991,
+              "condition": 44883931818931.6,
+              "damping": 9.999265979452489e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642852269318,
+              "residual": 1.9921763966731177e-06,
+              "initial_objective": -571.664273999372,
+              "condition": 45583624375806.67,
+              "damping": 9.999277246401785e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6642962335534,
+              "residual": 1.972004161175613e-06,
+              "initial_objective": -571.6642852269318,
+              "condition": 46195376204034.22,
+              "damping": 9.99928681760889e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643070263336,
+              "residual": 1.9524055825041606e-06,
+              "initial_objective": -571.6642962335534,
+              "condition": 46671832661019.07,
+              "damping": 9.99929409823236e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643176120044,
+              "residual": 1.9333500551204504e-06,
+              "initial_objective": -571.6643070263336,
+              "condition": 47005506714853.336,
+              "damping": 9.999299109151562e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643279969519,
+              "residual": 1.9148192601880725e-06,
+              "initial_objective": -571.6643176120044,
+              "condition": 47244919143895.89,
+              "damping": 9.999302660891767e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643381872249,
+              "residual": 1.8967902166704233e-06,
+              "initial_objective": -571.6643279969519,
+              "condition": 47379951123762.766,
+              "damping": 9.999304648289023e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643481885442,
+              "residual": 1.8792534272175558e-06,
+              "initial_objective": -571.6643381872249,
+              "condition": 47336919129046.14,
+              "damping": 9.999304016168014e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643580063072,
+              "residual": 1.8621922010490075e-06,
+              "initial_objective": -571.6643481885442,
+              "condition": 47384025625031.42,
+              "damping": 9.999304708069442e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643676456238,
+              "residual": 1.8456263732722692e-06,
+              "initial_objective": -571.6643580063072,
+              "condition": 47317197867252.9,
+              "damping": 9.999303726078067e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643771113661,
+              "residual": 1.8295435035314793e-06,
+              "initial_objective": -571.6643676456238,
+              "condition": 47246216346525.47,
+              "damping": 9.99930268000792e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643864082498,
+              "residual": 1.8139461202189349e-06,
+              "initial_objective": -571.6643771113661,
+              "condition": 47356957142693.89,
+              "damping": 9.999304310634246e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6643955409202,
+              "residual": 1.7988025182476314e-06,
+              "initial_objective": -571.6643864082498,
+              "condition": 47374795887755.234,
+              "damping": 9.999304572587033e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664404513978,
+              "residual": 1.7840417337105783e-06,
+              "initial_objective": -571.6643955409202,
+              "condition": 47368595403460.81,
+              "damping": 9.999304481551027e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644133319521,
+              "residual": 1.7695940740177829e-06,
+              "initial_objective": -571.664404513978,
+              "condition": 47466997156632.26,
+              "damping": 9.99930592339446e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644219992562,
+              "residual": 1.7553987891234831e-06,
+              "initial_objective": -571.6644133319521,
+              "condition": 47457106040009.27,
+              "damping": 9.999305778728143e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664430520138,
+              "residual": 1.7413857954946264e-06,
+              "initial_objective": -571.6644219992562,
+              "condition": 47501226345749.95,
+              "damping": 9.999306423532692e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644388986589,
+              "residual": 1.7275212656286553e-06,
+              "initial_objective": -571.664430520138,
+              "condition": 47699612037345.81,
+              "damping": 9.999309308155804e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644471387008,
+              "residual": 1.7137909467937294e-06,
+              "initial_objective": -571.6644388986589,
+              "condition": 47807507388418.4,
+              "damping": 9.999310866952807e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644552439686,
+              "residual": 1.700174841228447e-06,
+              "initial_objective": -571.6644471387008,
+              "condition": 48036214418951.8,
+              "damping": 9.999314148005212e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644632180075,
+              "residual": 1.6866795692597085e-06,
+              "initial_objective": -571.6644552439686,
+              "condition": 48190080668598.68,
+              "damping": 9.999316337859233e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644710642117,
+              "residual": 1.6733084750212648e-06,
+              "initial_objective": -571.6644632180075,
+              "condition": 48512408751535.68,
+              "damping": 9.99932088026981e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664478785841,
+              "residual": 1.660068047123624e-06,
+              "initial_objective": -571.6644710642117,
+              "condition": 48781566804251.32,
+              "damping": 9.999324627388466e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644863860256,
+              "residual": 1.6469715528611674e-06,
+              "initial_objective": -571.664478785841,
+              "condition": 49068758393132.22,
+              "damping": 9.999328580231748e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6644938677756,
+              "residual": 1.6340212559325412e-06,
+              "initial_objective": -571.6644863860256,
+              "condition": 49503737463960.47,
+              "damping": 9.999334479853551e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645012339898,
+              "residual": 1.621218333383573e-06,
+              "initial_objective": -571.6644938677756,
+              "condition": 49651303017845.99,
+              "damping": 9.999336457800323e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645084874583,
+              "residual": 1.6085795914344349e-06,
+              "initial_objective": -571.6645012339898,
+              "condition": 49935236964812.984,
+              "damping": 9.999340230726138e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645156308676,
+              "residual": 1.5960977643518333e-06,
+              "initial_objective": -571.6645084874583,
+              "condition": 50256930064297.73,
+              "damping": 9.999344453885306e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645226668093,
+              "residual": 1.5837854672114951e-06,
+              "initial_objective": -571.6645156308676,
+              "condition": 50567419847230.05,
+              "damping": 9.999348479009924e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645295977831,
+              "residual": 1.5716395971142373e-06,
+              "initial_objective": -571.6645226668093,
+              "condition": 50856534010042.92,
+              "damping": 9.999352182835758e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645364262009,
+              "residual": 1.559663700353959e-06,
+              "initial_objective": -571.6645295977831,
+              "condition": 51222072482323.35,
+              "damping": 9.999356805879833e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645431543927,
+              "residual": 1.5478515663593147e-06,
+              "initial_objective": -571.6645364262009,
+              "condition": 51395726945248.44,
+              "damping": 9.999358979082577e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645497846068,
+              "residual": 1.5362099852916482e-06,
+              "initial_objective": -571.6645431543927,
+              "condition": 51771493202882.82,
+              "damping": 9.99936363171716e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645563190209,
+              "residual": 1.524731160364657e-06,
+              "initial_objective": -571.6645497846068,
+              "condition": 51829293417247.45,
+              "damping": 9.999364341393719e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645627597371,
+              "residual": 1.5134204568803987e-06,
+              "initial_objective": -571.6645563190209,
+              "condition": 52126403081005.41,
+              "damping": 9.999367964512101e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645691087919,
+              "residual": 1.5022747012339126e-06,
+              "initial_objective": -571.6645627597371,
+              "condition": 52330224876712.695,
+              "damping": 9.999370426233328e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645753681581,
+              "residual": 1.4912849036970691e-06,
+              "initial_objective": -571.6645691087919,
+              "condition": 52441158941930.49,
+              "damping": 9.999371758030697e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664581539745,
+              "residual": 1.480456041409607e-06,
+              "initial_objective": -571.6645753681581,
+              "condition": 52620433036625.76,
+              "damping": 9.9993738984033e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645876254041,
+              "residual": 1.4697728424370195e-06,
+              "initial_objective": -571.664581539745,
+              "condition": 52736279529953.69,
+              "damping": 9.99937527376578e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645936269315,
+              "residual": 1.4592499248911782e-06,
+              "initial_objective": -571.6645876254041,
+              "condition": 52866889671284.1,
+              "damping": 9.999376817178123e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6645995460697,
+              "residual": 1.4488751133382984e-06,
+              "initial_objective": -571.6645936269315,
+              "condition": 52914961159012.09,
+              "damping": 9.99937738331586e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664605384509,
+              "residual": 1.4386483909833443e-06,
+              "initial_objective": -571.6645995460697,
+              "condition": 52966668175486.625,
+              "damping": 9.999377991122347e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646111438918,
+              "residual": 1.4285633427808038e-06,
+              "initial_objective": -571.664605384509,
+              "condition": 53034026878241.48,
+              "damping": 9.999378781134903e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646168258131,
+              "residual": 1.418621404562422e-06,
+              "initial_objective": -571.6646111438918,
+              "condition": 53028996992911.61,
+              "damping": 9.99937872220825e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646224318231,
+              "residual": 1.4088153981509795e-06,
+              "initial_objective": -571.6646168258131,
+              "condition": 52999240422823.26,
+              "damping": 9.99937837338711e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.664627963428,
+              "residual": 1.3991401981752113e-06,
+              "initial_objective": -571.6646224318231,
+              "condition": 53032191182241.51,
+              "damping": 9.999378759622557e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646334220932,
+              "residual": 1.3896043942344099e-06,
+              "initial_objective": -571.664627963428,
+              "condition": 52865234279347.56,
+              "damping": 9.999376797642714e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646388092428,
+              "residual": 1.3801912397757859e-06,
+              "initial_objective": -571.6646334220932,
+              "condition": 52796786671822.14,
+              "damping": 9.999375989698413e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646441262612,
+              "residual": 1.3709043855749672e-06,
+              "initial_objective": -571.6646388092428,
+              "condition": 52769093909121.47,
+              "damping": 9.999375662220373e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646493744976,
+              "residual": 1.3617394266034213e-06,
+              "initial_objective": -571.6646441262612,
+              "condition": 52503703773260.26,
+              "damping": 9.999372506381366e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646545552586,
+              "residual": 1.3526960102512754e-06,
+              "initial_objective": -571.6646493744976,
+              "condition": 52370289139396.09,
+              "damping": 9.99937090782274e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646596698163,
+              "residual": 1.3437654847765574e-06,
+              "initial_objective": -571.6646545552586,
+              "condition": 52049169395103.164,
+              "damping": 9.999367026606852e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646647194005,
+              "residual": 1.3349491577079436e-06,
+              "initial_objective": -571.6646596698163,
+              "condition": 51971109076726.77,
+              "damping": 9.99936607588158e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646697052029,
+              "residual": 1.3262385732682443e-06,
+              "initial_objective": -571.6646647194005,
+              "condition": 51620019911444.68,
+              "damping": 9.99936176429801e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646746283675,
+              "residual": 1.3176237238567544e-06,
+              "initial_objective": -571.6646697052029,
+              "condition": 51356058723634.086,
+              "damping": 9.999358483875084e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.66467948999,
+              "residual": 1.3091045335248516e-06,
+              "initial_objective": -571.6646746283675,
+              "condition": 51130294700518.61,
+              "damping": 9.99935565128046e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646842911149,
+              "residual": 1.3006604425965096e-06,
+              "initial_objective": -571.66467948999,
+              "condition": 50673808851056.99,
+              "damping": 9.999349846778802e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646890327346,
+              "residual": 1.2922735577192631e-06,
+              "initial_objective": -571.6646842911149,
+              "condition": 50299788288928.5,
+              "damping": 9.999345012348777e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646937158046,
+              "residual": 1.2839317109757152e-06,
+              "initial_objective": -571.6646890327346,
+              "condition": 49718845402432.164,
+              "damping": 9.999337359102896e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -571.6646983412635,
+              "residual": 1.2756226436689328e-06,
+              "initial_objective": -571.6646937158046,
+              "condition": 49242099898396.91,
+              "damping": 9.999330943633204e-09,
+              "backtracks": 0
+            }
+          ],
+          [
+            {
+              "objective": -4.432067496250669,
+              "residual": 0.1493310812831318,
+              "initial_objective": -4.292867450924802,
+              "condition": 6864.501477334502,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.472664474668753,
+              "residual": 0.08700001563709645,
+              "initial_objective": -4.432067496250669,
+              "condition": 26666.78830900098,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.484605838884479,
+              "residual": 0.025474375374621137,
+              "initial_objective": -4.472664474668753,
+              "condition": 91717.34443285808,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.488975188846061,
+              "residual": 0.009082276382512775,
+              "initial_objective": -4.484605838884479,
+              "condition": 235837.04184267053,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.490777786162974,
+              "residual": 0.0031133275618179163,
+              "initial_objective": -4.488975188846061,
+              "condition": 479975.2168935681,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.491525715405426,
+              "residual": 0.0012424707129146963,
+              "initial_objective": -4.490777786162974,
+              "condition": 873955.5442376325,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.491845454443104,
+              "residual": 0.00048694312173305575,
+              "initial_objective": -4.491525715405426,
+              "condition": 1611634.1596033564,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.492002543885368,
+              "residual": 0.0001778963590208476,
+              "initial_objective": -4.491845454443104,
+              "condition": 3458239.9299310218,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.492097260929806,
+              "residual": 8.281612510758223e-05,
+              "initial_objective": -4.492002543885368,
+              "condition": 7909628.859284548,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.49216587044348,
+              "residual": 4.970871299194152e-05,
+              "initial_objective": -4.492097260929806,
+              "condition": 26857725.468821175,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.49219766107554,
+              "residual": 3.690074834650915e-05,
+              "initial_objective": -4.49216587044348,
+              "condition": 76261988.81983899,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.492241948813882,
+              "residual": 0.00022618504842953404,
+              "initial_objective": -4.49219766107554,
+              "condition": 91101959.2600246,
+              "damping": 0.0,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.4923440016683145,
+              "residual": 0.00017753572264602683,
+              "initial_objective": -4.492241948813882,
+              "condition": 141558747.4488986,
+              "damping": 0.0,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.4923885026659445,
+              "residual": 7.284942637701786e-05,
+              "initial_objective": -4.4923440016683145,
+              "condition": 809587762.910627,
+              "damping": 0.0,
+              "backtracks": 3
+            },
+            {
+              "objective": -4.492504444363587,
+              "residual": 6.462008656372829e-05,
+              "initial_objective": -4.4923885026659445,
+              "condition": 481599124.16451603,
+              "damping": 0.0,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.492708699622121,
+              "residual": 0.0001531423797966739,
+              "initial_objective": -4.492504444363587,
+              "condition": 628348493.7431903,
+              "damping": 0.0,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.492765193090504,
+              "residual": 0.00016941930194411855,
+              "initial_objective": -4.492708699622121,
+              "condition": 1629484588.2068663,
+              "damping": 0.0,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.492937860523779,
+              "residual": 0.0008675312261159889,
+              "initial_objective": -4.492765193090504,
+              "condition": 2276290532.3109336,
+              "damping": 8.543969395912444e-10,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.4930857309285255,
+              "residual": 0.00088750724038689,
+              "initial_objective": -4.492937860523779,
+              "condition": 2941872732.8519697,
+              "damping": 2.9239376158051478e-09,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.493172575837238,
+              "residual": 0.0007054644651408718,
+              "initial_objective": -4.4930857309285255,
+              "condition": 4719437488.481261,
+              "damping": 5.588422435643119e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.493636926038228,
+              "residual": 0.0010398540970596338,
+              "initial_objective": -4.493172575837238,
+              "condition": 7394961028.066548,
+              "damping": 7.18558629410754e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.493960924708205,
+              "residual": 0.00042414123871837374,
+              "initial_objective": -4.493636926038228,
+              "condition": 16909886862.96274,
+              "damping": 8.768550163715816e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.494100652291983,
+              "residual": 0.00016248856414436801,
+              "initial_objective": -4.493960924708205,
+              "condition": 24687309274.973614,
+              "damping": 9.15627062057037e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.494224667935661,
+              "residual": 0.00012133532998612419,
+              "initial_objective": -4.494100652291983,
+              "condition": 24458322540.278744,
+              "damping": 9.148317682652938e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.4942822802692,
+              "residual": 7.548350828407312e-05,
+              "initial_objective": -4.494224667935661,
+              "condition": 31923183272.44125,
+              "damping": 9.347437030758347e-09,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.494336020809494,
+              "residual": 5.9865529123761757e-05,
+              "initial_objective": -4.4942822802692,
+              "condition": 24171820303.148907,
+              "damping": 9.138157448561983e-09,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.494399033004925,
+              "residual": 5.323950078792012e-05,
+              "initial_objective": -4.494336020809494,
+              "condition": 24011305561.43778,
+              "damping": 9.132395302905858e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.494555765369086,
+              "residual": 0.0002266082069295184,
+              "initial_objective": -4.494399033004925,
+              "condition": 14645140718.303225,
+              "damping": 8.577842848051068e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.49460632144615,
+              "residual": 0.00013895098512682643,
+              "initial_objective": -4.494555765369086,
+              "condition": 20925209587.32159,
+              "damping": 9.0045699257365e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.494648403985,
+              "residual": 0.00040560014299731,
+              "initial_objective": -4.49460632144615,
+              "condition": 22517197585.668625,
+              "damping": 9.075232787936972e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.494777611800429,
+              "residual": 0.0005774722602576633,
+              "initial_objective": -4.494648403985,
+              "condition": 21327111884.12315,
+              "damping": 9.023800856375915e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.494982977294822,
+              "residual": 0.0004021077303264054,
+              "initial_objective": -4.494777611800429,
+              "condition": 26583690597.773235,
+              "damping": 9.216679465925136e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495173234860993,
+              "residual": 0.00018693595890577078,
+              "initial_objective": -4.494982977294822,
+              "condition": 50128585522.31277,
+              "damping": 9.584510275749887e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495319689797043,
+              "residual": 8.122166700146258e-05,
+              "initial_objective": -4.495173234860993,
+              "condition": 126958694603.97025,
+              "damping": 9.835926668077252e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495388706218821,
+              "residual": 3.9298158803779285e-05,
+              "initial_objective": -4.495319689797043,
+              "condition": 626295687198.9547,
+              "damping": 9.966737974533182e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.4954353758281735,
+              "residual": 2.46576276415532e-05,
+              "initial_objective": -4.495388706218821,
+              "condition": 346172400411.8677,
+              "damping": 9.939821364403948e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.495490716031636,
+              "residual": 8.308874919941602e-05,
+              "initial_objective": -4.4954353758281735,
+              "condition": 42570635624.79968,
+              "damping": 9.510669183488645e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.495518853747992,
+              "residual": 5.7583491006315183e-05,
+              "initial_objective": -4.495490716031636,
+              "condition": 33690564228.79788,
+              "damping": 9.381679599910603e-09,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.495612614949247,
+              "residual": 4.485159575550136e-05,
+              "initial_objective": -4.495518853747992,
+              "condition": 32610507297.058804,
+              "damping": 9.361189186988481e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495632436487638,
+              "residual": 1.8732347309579455e-05,
+              "initial_objective": -4.495612614949247,
+              "condition": 45017344842.37026,
+              "damping": 9.537233427841165e-09,
+              "backtracks": 2
+            },
+            {
+              "objective": -4.4957064359082874,
+              "residual": 1.6833878052586117e-05,
+              "initial_objective": -4.495632436487638,
+              "condition": 60211000118.28338,
+              "damping": 9.654006923683366e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495769524325553,
+              "residual": 6.610028178339194e-06,
+              "initial_objective": -4.4957064359082874,
+              "condition": 129812413674.37003,
+              "damping": 9.839515013303685e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.49582462600646,
+              "residual": 4.0628711441946075e-06,
+              "initial_objective": -4.495769524325553,
+              "condition": 309730413874.57465,
+              "damping": 9.932738210999351e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495873368544348,
+              "residual": 2.8906680685098028e-06,
+              "initial_objective": -4.49582462600646,
+              "condition": 2261871947455.459,
+              "damping": 9.990789453126504e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495917351233892,
+              "residual": 2.5371540786845366e-06,
+              "initial_objective": -4.495873368544348,
+              "condition": 3602783020393.4272,
+              "damping": 9.994217501199758e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.495937328135948,
+              "residual": 2.259769439001114e-06,
+              "initial_objective": -4.495917351233892,
+              "condition": 5399356863990.723,
+              "damping": 9.996141551105362e-09,
+              "backtracks": 1
+            },
+            {
+              "objective": -4.495974374903321,
+              "residual": 2.091639481800277e-06,
+              "initial_objective": -4.495937328135948,
+              "condition": 20074098487648.508,
+              "damping": 9.998962189112745e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496007598545389,
+              "residual": 1.7452660228051057e-06,
+              "initial_objective": -4.495974374903321,
+              "condition": 94148725627090.27,
+              "damping": 9.999778721396806e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496037593653927,
+              "residual": 1.428831498473996e-06,
+              "initial_objective": -4.496007598545389,
+              "condition": 1.119086807309936e+16,
+              "damping": 9.999998138385667e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496064819526862,
+              "residual": 1.2482282616771155e-06,
+              "initial_objective": -4.496037593653927,
+              "condition": 9.265556282684446e+16,
+              "damping": 9.999999775155897e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496089625964346,
+              "residual": 1.1223816480538147e-06,
+              "initial_objective": -4.496064819526862,
+              "condition": 2.0833031323621788e+301,
+              "damping": 1.0000000417505931e-08,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.49611229676664,
+              "residual": 1.021158919604293e-06,
+              "initial_objective": -4.496089625964346,
+              "condition": 2.0833005038212882e+301,
+              "damping": 1.00000004186328e-08,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.4961329633597575,
+              "residual": 9.373389327844358e-07,
+              "initial_objective": -4.49611229676664,
+              "condition": 9042039434982292.0,
+              "damping": 9.999997695986784e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496151941958155,
+              "residual": 8.875848834120952e-07,
+              "initial_objective": -4.4961329633597575,
+              "condition": 6412024062518292.0,
+              "damping": 9.99999675095662e-09,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496169424486026,
+              "residual": 8.023886502944844e-07,
+              "initial_objective": -4.496151941958155,
+              "condition": 2.0832913546704092e+301,
+              "damping": 1.0000000214156086e-08,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496185581067395,
+              "residual": 7.372174649661166e-07,
+              "initial_objective": -4.496169424486026,
+              "condition": 2.08328868968714e+301,
+              "damping": 1.0000000096878457e-08,
+              "backtracks": 0
+            },
+            {
+              "objective": -4.496200552202918,
+              "residual": 6.842846796552601e-07,
+              "initial_objective": -4.496185581067395,
+              "condition": 2.0832861652170913e+301,
+              "damping": 1.0000001136455774e-08,
+              "backtracks": 0
+            }
+          ]
+        ],
+        "count_m_step_seconds": 59.8978181630373,
+        "runtime": 59.90135581418872,
+        "minimum_loading_sv": 0.20715292103775063
+      }
+    }
+  }
+}

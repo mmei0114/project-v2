@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/root/period3-final-project/research-notes/period3-final-1000/worker.py", line 23, in <module>
+    PLAN,PILOT,CAL,CORE = period3.settings()
+                          ~~~~~~~~~~~~~~~~^^
+  File "/root/period3-final-project/research-notes/toeplitz-pattern-comparison/run.py", line 48, in settings
+    inherited, pilot, cal, core = old.settings()
+                                  ~~~~~~~~~~~~^^
+  File "/root/period3-final-project/research-notes/toeplitz-covariance-pilot/run.py", line 29, in settings
+    pilot,cal,core=easy.settings()
+                   ~~~~~~~~~~~~~^^
+  File "/root/period3-final-project/research-notes/easy-mle-pilot/run.py", line 39, in settings
+    if digest(path)!=pilot[key]:
+       ~~~~~~^^^^^^
+  File "/root/period3-final-project/src/validate_fixed_endpoint.py", line 25, in digest
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+                          ~~~~~~~~~~~~~~~^^
+  File "/root/miniconda3/envs/myconda/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/root/miniconda3/envs/myconda/lib/python3.13/pathlib/_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'configs/endpoint_certificate.json'
+rep 2 certified=True test ARI=0.7343

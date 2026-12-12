@@ -1,0 +1,16 @@
+{
+  "id": "multistart-1-0008",
+  "module": "multistart",
+  "rep": 8,
+  "tag": "1",
+  "needs": [],
+  "ordinal": 289,
+  "seeds": {
+    "init": 1394212864,
+    "fit": 4288282624,
+    "synthetic": 724434944,
+    "subset": 2560622592,
+    "train": 2661023744,
+    "test": 418775040
+  }
+}

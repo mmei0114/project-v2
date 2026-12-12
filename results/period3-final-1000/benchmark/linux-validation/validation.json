@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "initial_differences": {
+    "beta": 1.1102230246251565e-16,
+    "pi": 0.0,
+    "D": 5.689893001203927e-16
+  },
+  "observed": {
+    "train_full_ll_per_subject": 0.0,
+    "train_full_ari": 0.0,
+    "train_pca_ll_per_subject": 0.0,
+    "train_pca_ari": 0.0,
+    "test_full_ll_per_subject": 0.0,
+    "test_full_ari": 0.0,
+    "test_pca_ll_per_subject": 3.552713678800501e-15,
+    "test_pca_ari": 0.0,
+    "mle_endpoint_ll_per_subject": 0.0,
+    "mle_heldout_ari": 0.0,
+    "covariance_recovery": 2.7755575615628914e-15
+  },
+  "original_certificate": {
+    "criteria": {
+      "independent_likelihood": true,
+      "identifiable_score": true,
+      "interior": true,
+      "observed_information": true,
+      "deterministic_px": true,
+      "independent_chains": true,
+      "local_reference": true,
+      "accepted_move_audit": true
+    },
+    "certified": true,
+    "conservative_gap": 0.036811032599871396,
+    "observed_score": 6.052457758259091e-05,
+    "invariant_score": 6.270512278510143e-05
+  },
+  "linux_certificate": {
+    "criteria": {
+      "independent_likelihood": true,
+      "identifiable_score": true,
+      "interior": true,
+      "observed_information": true,
+      "deterministic_px": true,
+      "independent_chains": true,
+      "local_reference": true,
+      "accepted_move_audit": true
+    },
+    "certified": true,
+    "conservative_gap": 0.036811032599871396,
+    "observed_score": 6.052457758257951e-05,
+    "invariant_score": 6.270512278509663e-05
+  },
+  "tolerances": {
+    "likelihood_per_subject": 0.005,
+    "ari": 0.02,
+    "covariance_error": 0.02
+  }
+}

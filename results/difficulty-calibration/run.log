@@ -1,0 +1,52 @@
+search 3 B-g1.0 {'pca': True} 34.0s
+search 1 B-g1.0 {'pca': True} 34.0s
+search 2 B-g1.0 {'pca': True} 34.1s
+search 3 B-g1.5 {'pca': True} 34.7s
+search 1 B-g1.5 {'pca': True} 34.7s
+search 2 B-g1.5 {'pca': True} 34.9s
+search 3 B-g2.0 {'pca': True} 34.7s
+search 1 B-g2.0 {'pca': True} 34.7s
+search 2 B-g2.0 {'pca': True} 34.9s
+search 3 B-g2.5 {'pca': True} 34.7s
+search 1 B-g2.5 {'pca': True} 34.8s
+search 2 B-g2.5 {'pca': True} 34.9s
+search 3 E-g1.0 {'pca': True} 34.6s
+search 1 E-g1.0 {'pca': True} 34.5s
+search 2 E-g1.0 {'pca': True} 34.6s
+search 3 E-g1.5 {'pca': True} 35.3s
+search 1 E-g1.5 {'pca': True} 35.3s
+search 2 E-g1.5 {'pca': True} 35.3s
+search 3 E-g2.0 {'pca': True} 35.3s
+search 1 E-g2.0 {'pca': True} 35.4s
+search 2 E-g2.0 {'pca': True} 35.5s
+search 3 E-g2.5 {'pca': True} 35.3s
+search 1 E-g2.5 {'pca': True} 35.5s
+search 2 E-g2.5 {'pca': True} 35.5s
+search 3 F-g1.0 {'pca': True} 35.1s
+search 1 F-g1.0 {'pca': True} 35.2s
+search 2 F-g1.0 {'pca': True} 35.2s
+search 3 F-g1.5 {'pca': True} 35.7s
+search 1 F-g1.5 {'pca': True} 35.7s
+search 2 F-g1.5 {'pca': True} 35.8s
+search 3 F-g2.0 {'pca': True} 35.8s
+search 1 F-g2.0 {'pca': True} 35.8s
+search 2 F-g2.0 {'pca': True} 36.0s
+search 3 F-g2.5 {'pca': True} 36.4s
+search 1 F-g2.5 {'pca': True} 36.4s
+search 2 F-g2.5 {'pca': True} 36.4s
+Frozen screening decision: {'primary': 'F-g1.5', 'moderate': 'E-g1.0', 'alternative': 'E-g1.5'}
+confirmation 1 F-g1.5 {'pca': True, 'full': True} 104.8s
+confirmation 2 F-g1.5 {'pca': True, 'full': True} 104.8s
+confirmation 2 E-g1.0 {'pca': True, 'full': True} 101.6s
+confirmation 1 E-g1.0 {'pca': True, 'full': True} 101.8s
+confirmation 2 E-g1.5 {'pca': True, 'full': True} 104.5s
+confirmation 1 E-g1.5 {'pca': True, 'full': True} 104.4s
+confirmation 4 F-g1.5 {'pca': True, 'full': True} 105.9s
+confirmation 4 E-g1.0 {'pca': True, 'full': True} 109.6s
+confirmation 4 E-g1.5 {'pca': True, 'full': True} 119.7s
+confirmation 3 F-g1.5 {'pca': True, 'full': True} 478.3s
+confirmation 5 F-g1.5 {'pca': True, 'full': True} 234.0s
+confirmation 5 E-g1.0 {'pca': True, 'full': True} 240.4s
+confirmation 3 E-g1.0 {'pca': True, 'full': True} 518.9s
+confirmation 5 E-g1.5 {'pca': True, 'full': True} 258.2s
+confirmation 3 E-g1.5 {'pca': True, 'full': True} 429.2s

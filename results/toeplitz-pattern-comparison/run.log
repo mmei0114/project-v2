@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 407, in <module>
+    main()
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 378, in main
+    verify(plan,pilot,cal)
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 151, in verify
+    truth,target,audit = inputs(scenario,plan,pilot,cal,preflight=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 116, in inputs
+    raise ArithmeticError(f"{scenario}: single-visit probability check failed.")
+ArithmeticError: original: single-visit probability check failed.
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/toeplitz-pattern-comparison/run.py verify` failed. (See above for error)
+original preflight passed. Minimum eigenvalues [0.04485398449313638, 0.04485398449313638], rank-4 fractions [0.8940931661636824, 0.8940931661636824].
+enhanced preflight passed. Minimum eigenvalues [0.021257676830048308, 0.021257676830048308], rank-4 fractions [0.9489488848127613, 0.9489488848127613].
+period3 preflight passed. Minimum eigenvalues [0.02909450988625149, 0.021257676830048308], rank-4 fractions [0.8945231616284651, 0.9489488848127613].
+oracle enhanced #1 complete
+oracle period3 #1 complete
+oracle enhanced #2 complete
+oracle period3 #2 complete
+oracle enhanced #3 complete
+oracle period3 #3 complete
+fit period3 #1 complete
+fit enhanced #1 complete
+fit enhanced #2 complete
+fit period3 #2 complete
+fit period3 #3 complete
+fit enhanced #3 complete

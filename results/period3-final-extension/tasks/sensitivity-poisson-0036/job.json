@@ -1,0 +1,16 @@
+{
+  "id": "sensitivity-poisson-0036",
+  "module": "sensitivity",
+  "rep": 36,
+  "tag": "poisson",
+  "needs": [],
+  "ordinal": 201,
+  "seeds": {
+    "init": 1868562432,
+    "fit": 426639360,
+    "synthetic": 3847094272,
+    "subset": 1779433472,
+    "train": 1015676928,
+    "test": 72089600
+  }
+}

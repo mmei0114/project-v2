@@ -1,0 +1,17 @@
+{
+  "verified_at_utc": "2026-12-11T16:48:51.740217+00:00",
+  "completed": 100,
+  "terminal_errors": [],
+  "latest_allowed_replication": 100,
+  "certificate_failures": {
+    "local_reference": 5,
+    "observed_information": 3,
+    "identifiable_score": 1,
+    "deterministic_px": 2
+  },
+  "certified": 92,
+  "oracle_precision_issues": 0,
+  "full_scope": "review 1\u2013100",
+  "checked_file_count": 2668,
+  "final_statistics_match": true
+}

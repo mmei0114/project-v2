@@ -1,0 +1,17 @@
+{
+  "protocol": "oracle-difficulty-calibration-v1",
+  "search_seeds": [12165721,12166721,12167721],
+  "confirmation_seeds": [12218711,12219711,12220711,12221711,12222711],
+  "integration_seed": {"search": 1996431, "confirmation": 2996431},
+  "design": {"n": 400, "T": 50, "K": 4, "p": 12, "q": 10, "r": 4, "family": "binary"},
+  "gammas": [1.0,1.5,2.0,2.5],
+  "source_order": ["B","E","F"],
+  "balanced_epsilon": {"E":0.05,"F":0.01},
+  "pca": {"primary_hermite": 9, "check_hermite": 11, "rqmc_powers": [12,13,14]},
+  "full": {"powers": [13,14,15,16], "scrambles_per_power": 2},
+  "precision": {"mean_abs_probability_difference":0.001,"map_disagreement":0.01,"absolute_ll_difference_per_subject":0.002},
+  "saturation_thresholds": [0.01,0.05,0.10],
+  "easy": {"ari":0.80,"fixed_accuracy":0.97,"covariance_accuracy":0.95,"max_mean_conditional_extreme":0.10,"max_ari_gap":0.03},
+  "moderate": {"min_ari":0.65,"max_ari":0.75,"target_ari":0.70},
+  "selection": "Search only. Primary is the simplest numerically eligible PCA target passer, with smaller gamma first then B/E/F, or smallest summed target shortfall including severe-tail excess. Prefer B g=1 for Moderate when its search mean is in-band, otherwise closest to 0.70. Third slot is the best remaining alternative with covariance family different from the primary. Select only numerically eligible results. The same one-pass decision is archived before confirmation."
+}

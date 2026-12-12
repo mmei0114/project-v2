@@ -1,0 +1,42 @@
+数据 ID,场景,起点,失败判据,实测值,阈值,留出 ARI,满秩协方差误差
+14,冻结主实验,0,local_reference,"gap 57.522, reference score 0.008103","gap ≤ 2, reference score < 0.005",0.60125,0.36008
+15,冻结主实验,0,local_reference,"gap 2.4569, reference score 0.00020912","gap ≤ 2, reference score < 0.005",0.6351,0.40945
+49,冻结主实验,0,observed_information,-0.0138388,> 0,0.57493,0.78566
+66,冻结主实验,0,observed_information,-7.0485e-05,> 0,0.55367,0.79811
+74,冻结主实验,0,identifiable_score,"invariant 0.017143, horizontal 0.0031835",both < 0.005,0.67101,0.46523
+74,冻结主实验,0,observed_information,-0.199029,> 0,0.67101,0.46523
+74,冻结主实验,0,deterministic_px,"moves β/π/D 0.1224/0.01714/0.3176, map disagreement 8.063e-05, Q 15.91 to 15.91, M residual 5.472e-07, gain upper 21.93, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.67101,0.46523
+74,冻结主实验,0,local_reference,"gap 62.623, reference score 0.001051","gap ≤ 2, reference score < 0.005",0.67101,0.46523
+89,冻结主实验,0,deterministic_px,"moves β/π/D 0.002219/0.0001371/0.01714, map disagreement 0.0001611, Q 0.007545 to 0.007587, M residual 6.235e-07, gain upper 0.02844, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.5798,0.92705
+94,冻结主实验,0,local_reference,"gap 2.5888, reference score 0.0013402","gap ≤ 2, reference score < 0.005",0.56892,0.60627
+97,冻结主实验,0,local_reference,"gap 2.2567, reference score 0.00059047","gap ≤ 2, reference score < 0.005",0.56111,0.71861
+79,K5,0,observed_information,-0.0072715,> 0,0.63366,—
+79,K5,0,deterministic_px,"moves β/π/D 0.0264/0.003295/0.07508, map disagreement 8.006e-05, Q 1.112 to 1.112, M residual 5.089e-07, gain upper 1.604, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.63366,—
+79,K5,0,local_reference,"gap 2.6093, reference score 0.00027467","gap ≤ 2, reference score < 0.005",0.63366,—
+89,K5,0,deterministic_px,"moves β/π/D 0.008001/0.0005806/0.03275, map disagreement 7.135e-05, Q 0.2314 to 0.2315, M residual 5.935e-07, gain upper 0.351, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.40977,—
+43,K5,0,local_reference,"gap 3.5431, reference score 0.00097205","gap ≤ 2, reference score < 0.005",0.53295,—
+2,n800,0,observed_information,-0.00351799,> 0,0.57343,0.59731
+34,gamma05,0,local_reference,"gap 2.1462, reference score 0.0027399","gap ≤ 2, reference score < 0.005",0.32368,0.57438
+46,T25,0,observed_information,-0.00340726,> 0,0.42511,0.66322
+2,T25,0,observed_information,-0.00428083,> 0,0.30607,0.85867
+2,T25,0,local_reference,"gap 4.3648, reference score 0.0031588","gap ≤ 2, reference score < 0.005",0.30607,0.85867
+43,T25,0,observed_information,-0.0116281,> 0,0.43955,0.49395
+43,T25,0,local_reference,"gap 5.1532, reference score 0.000169","gap ≤ 2, reference score < 0.005",0.43955,0.49395
+8,irregular,0,observed_information,-0.000454992,> 0,0.32387,0.58284
+8,irregular,0,local_reference,"gap 2.0089, reference score 9.2569e-05","gap ≤ 2, reference score < 0.005",0.32387,0.58284
+46,irregular,0,deterministic_px,"moves β/π/D 0.003444/8.515e-05/0.01759, map disagreement 0.0003221, Q 0.007652 to 0.00785, M residual 5.927e-07, gain upper 0.03201, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.24913,1.0523
+79,irregular,0,observed_information,-0.00428945,> 0,0.27873,1.2556
+79,irregular,0,deterministic_px,"moves β/π/D 0.001571/0.0001354/0.01719, map disagreement 0.00183, Q 0.005272 to 0.005939, M residual 6.509e-07, gain upper 0.03673, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.27873,1.2556
+2,variance05,0,local_reference,"gap 2.5756, reference score 8.6557e-05","gap ≤ 2, reference score < 0.005",0.59316,0.33
+89,variance2,0,deterministic_px,"moves β/π/D 0.002011/6.071e-05/0.01666, map disagreement 0.0003043, Q 0.01754 to 0.01755, M residual 6.427e-07, gain upper 0.07793, integral True","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.77152,0.27298
+36,poisson,0,identifiable_score,"invariant 0.085598, horizontal 0.039845",both < 0.005,0.0027605,0.96877
+36,poisson,0,observed_information,-1.30076,> 0,0.0027605,0.96877
+36,poisson,0,deterministic_px,"moves β/π/D 1.886/0.03957/5.327, map disagreement 0.04178, Q 1634 to 1634, M residual 0.1217, gain upper 1906, integral False","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",0.0027605,0.96877
+36,poisson,0,independent_chains,"Q R̂ 0.99985, ESS 1713.8, MCSE 0.32106, Q disagreement 0.4387, subject failures 2/22","R̂ ≤ 1.01, ESS ≥ 400, MCSE ≤ 0.2, Q diff ≤ max(0.2, 3 MCSE), all subject tests pass",0.0027605,0.96877
+36,poisson,0,local_reference,"gap 1821.4, reference score 0.002595","gap ≤ 2, reference score < 0.005",0.0027605,0.96877
+36,nb,0,independent_likelihood,"endpoint GH/RQMC 1.141e-05/0.3467, ref 0.4345/1.552, info-vs-GH 0","GH ≤ 0.15, RQMC ≤ 0.75, info ≤ 0.15",1.9584e-05,0.96553
+36,nb,0,identifiable_score,"invariant 0.087404, horizontal 0.017466",both < 0.005,1.9584e-05,0.96553
+36,nb,0,observed_information,-1.10786,> 0,1.9584e-05,0.96553
+36,nb,0,deterministic_px,"moves β/π/D 5.974/0.01202/52.61, map disagreement 0.1211, Q 1629 to 1629, M residual 0.00328, gain upper 1687, integral False","moves < 0.015, disagreement ≤ 0.005, Q in [−0.015, 2], M ≤ 2e-6, gain upper ≤ 2, reliable integral",1.9584e-05,0.96553
+36,nb,0,independent_chains,"Q R̂ 1.0001, ESS 1736, MCSE 0.33074, Q disagreement 0.4454, subject failures 2/22","R̂ ≤ 1.01, ESS ≥ 400, MCSE ≤ 0.2, Q diff ≤ max(0.2, 3 MCSE), all subject tests pass",1.9584e-05,0.96553
+36,nb,0,local_reference,"gap 1736.2, reference score 0.0016444","gap ≤ 2, reference score < 0.005",1.9584e-05,0.96553

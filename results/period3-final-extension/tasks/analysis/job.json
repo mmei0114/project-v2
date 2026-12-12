@@ -1,0 +1,16 @@
+{
+  "id": "analysis",
+  "module": "analysis",
+  "rep": 0,
+  "tag": "",
+  "needs": [],
+  "ordinal": 0,
+  "seeds": {
+    "init": 1880621056,
+    "fit": 1711013888,
+    "synthetic": 1131413504,
+    "subset": 2432303104,
+    "train": 887881728,
+    "test": 2509504512
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "sensitivity-n800-0046",
+    "module": "sensitivity",
+    "rep": 46,
+    "tag": "n800",
+    "needs": [],
+    "ordinal": 144,
+    "seeds": {
+      "init": 3300130816,
+      "fit": 3020423168,
+      "synthetic": 3754950656,
+      "subset": 3057385472,
+      "train": 3186229248,
+      "test": 2258239488
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0308477878570557,
+  "ended": 1797059927.5477955
+}

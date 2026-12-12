@@ -1,0 +1,301 @@
+Linux wXBl2W 5.15.0-161-generic #171-Ubuntu SMP Sat Oct 11 08:17:01 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu Jammy Jellyfish (development branch)"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04 (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+16
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           43 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  192
+On-line CPU(s) list:                     0-191
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 7K62 48-Core Processor
+CPU family:                              23
+Model:                                   49
+Thread(s) per core:                      2
+Core(s) per socket:                      48
+Socket(s):                               2
+Stepping:                                0
+Frequency boost:                         enabled
+CPU max MHz:                             2600.0000
+CPU min MHz:                             1500.0000
+BogoMIPS:                                5190.20
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr rdpru wbnoinvd amd_ppin arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca sme sev sev_es ibpb_exit_to_user
+Virtualization:                          AMD-V
+L1d cache:                               3 MiB (96 instances)
+L1i cache:                               3 MiB (96 instances)
+L2 cache:                                48 MiB (96 instances)
+L3 cache:                                384 MiB (24 instances)
+NUMA node(s):                            2
+NUMA node0 CPU(s):                       0-47,96-143
+NUMA node1 CPU(s):                       48-95,144-191
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; untrained return thunk; SMT enabled with STIBP protection
+Vulnerability Spec rstack overflow:      Mitigation; safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP always-on; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
+# The following is the parsable format, which can be fed to other
+# programs. Each different item in every column has an unique ID
+# starting usually from zero.
+# CPU,Core,Socket
+0,0,0
+1,1,0
+2,2,0
+3,3,0
+4,4,0
+5,5,0
+6,6,0
+7,7,0
+8,8,0
+9,9,0
+10,10,0
+11,11,0
+12,12,0
+13,13,0
+14,14,0
+15,15,0
+16,16,0
+17,17,0
+18,18,0
+19,19,0
+20,20,0
+21,21,0
+22,22,0
+23,23,0
+24,24,0
+25,25,0
+26,26,0
+27,27,0
+28,28,0
+29,29,0
+30,30,0
+31,31,0
+32,32,0
+33,33,0
+34,34,0
+35,35,0
+36,36,0
+37,37,0
+38,38,0
+39,39,0
+40,40,0
+41,41,0
+42,42,0
+43,43,0
+44,44,0
+45,45,0
+46,46,0
+47,47,0
+48,48,1
+49,49,1
+50,50,1
+51,51,1
+52,52,1
+53,53,1
+54,54,1
+55,55,1
+56,56,1
+57,57,1
+58,58,1
+59,59,1
+60,60,1
+61,61,1
+62,62,1
+63,63,1
+64,64,1
+65,65,1
+66,66,1
+67,67,1
+68,68,1
+69,69,1
+70,70,1
+71,71,1
+72,72,1
+73,73,1
+74,74,1
+75,75,1
+76,76,1
+77,77,1
+78,78,1
+79,79,1
+80,80,1
+81,81,1
+82,82,1
+83,83,1
+84,84,1
+85,85,1
+86,86,1
+87,87,1
+88,88,1
+89,89,1
+90,90,1
+91,91,1
+92,92,1
+93,93,1
+94,94,1
+95,95,1
+96,0,0
+97,1,0
+98,2,0
+99,3,0
+100,4,0
+101,5,0
+102,6,0
+103,7,0
+104,8,0
+105,9,0
+106,10,0
+107,11,0
+108,12,0
+109,13,0
+110,14,0
+111,15,0
+112,16,0
+113,17,0
+114,18,0
+115,19,0
+116,20,0
+117,21,0
+118,22,0
+119,23,0
+120,24,0
+121,25,0
+122,26,0
+123,27,0
+124,28,0
+125,29,0
+126,30,0
+127,31,0
+128,32,0
+129,33,0
+130,34,0
+131,35,0
+132,36,0
+133,37,0
+134,38,0
+135,39,0
+136,40,0
+137,41,0
+138,42,0
+139,43,0
+140,44,0
+141,45,0
+142,46,0
+143,47,0
+144,48,1
+145,49,1
+146,50,1
+147,51,1
+148,52,1
+149,53,1
+150,54,1
+151,55,1
+152,56,1
+153,57,1
+154,58,1
+155,59,1
+156,60,1
+157,61,1
+158,62,1
+159,63,1
+160,64,1
+161,65,1
+162,66,1
+163,67,1
+164,68,1
+165,69,1
+166,70,1
+167,71,1
+168,72,1
+169,73,1
+170,74,1
+171,75,1
+172,76,1
+173,77,1
+174,78,1
+175,79,1
+176,80,1
+177,81,1
+178,82,1
+179,83,1
+180,84,1
+181,85,1
+182,86,1
+183,87,1
+184,88,1
+185,89,1
+186,90,1
+187,91,1
+188,92,1
+189,93,1
+190,94,1
+191,95,1
+Cpus_allowed_list:	140-155
+13:devices:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+12:perf_event:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+11:cpuset:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+10:memory:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+9:misc:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+8:freezer:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+7:rdma:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+6:hugetlb:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+5:cpu,cpuacct:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+4:net_cls,net_prio:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+3:blkio:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+2:pids:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+1:name=systemd:/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+0::/docker/84d5ce64e9f519b9c6b4065fe62f217589cfac3c7e8ebd23629d0b63468a2f2f
+/sys/fs/cgroup/cpu/cpu.cfs_burst_us
+0
+/sys/fs/cgroup/cpu/cpu.cfs_period_us
+100000
+/sys/fs/cgroup/cpu/cpu.cfs_quota_us
+-1
+/sys/fs/cgroup/cpu/cpu.stat
+nr_periods 0
+nr_throttled 0
+throttled_time 0
+/sys/fs/cgroup/memory/memory.limit_in_bytes
+34359738368
+/sys/fs/cgroup/memory/memory.memsw.limit_in_bytes
+68719476736
+               total        used        free      shared  buff/cache   available
+Mem:     34359738368    97992704 34259795968           0     1949696 34261745664
+Swap:              0           0           0
+Filesystem          Type     Size  Used Avail Use% Mounted on
+overlay             overlay   80G  236K   80G   1% /
+tmpfs               tmpfs     64M     0   64M   0% /dev
+tmpfs               tmpfs    378G     0  378G   0% /sys/fs/cgroup
+shm                 tmpfs     16G     0   16G   0% /dev/shm
+fx                  fuse.fx  5.0G     0  5.0G   0% /mnt
+fx                  fuse.fx  5.9T  5.5T  454G  93% /public
+/dev/mapper/vg0-lv0 xfs      7.0T  3.9T  3.2T  55% /etc/hosts
+tmpfs               tmpfs    378G     0  378G   0% /proc/asound
+tmpfs               tmpfs    378G     0  378G   0% /proc/acpi
+tmpfs               tmpfs    378G     0  378G   0% /proc/scsi
+tmpfs               tmpfs    378G     0  378G   0% /sys/firmware
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0
+/usr/bin/tmux
+/usr/bin/rsync

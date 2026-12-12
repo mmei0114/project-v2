@@ -1,0 +1,8 @@
+{
+  "triggered": true,
+  "ari_gaps": {
+    "train": 0.0541031204628029,
+    "test": 0.04021914352828715
+  },
+  "threshold": 0.03
+}

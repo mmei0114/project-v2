@@ -1,0 +1,26 @@
+{
+  "job": {
+    "id": "sensitivity-poisson-0046",
+    "module": "sensitivity",
+    "rep": 46,
+    "tag": "poisson",
+    "needs": [
+      "sensitivity-poisson-0036"
+    ],
+    "ordinal": 204,
+    "seeds": {
+      "init": 898236416,
+      "fit": 3299999744,
+      "synthetic": 2136473600,
+      "subset": 3608674304,
+      "train": 3093299200,
+      "test": 1674969088
+    }
+  },
+  "state": "blocked",
+  "gate": false,
+  "reason": "Numerical preflight prerequisite did not pass.",
+  "causes": [
+    "sensitivity-poisson-0036"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "sensitivity-nb-0079",
+  "module": "sensitivity",
+  "rep": 79,
+  "tag": "nb",
+  "needs": [
+    "sensitivity-nb-0036"
+  ],
+  "ordinal": 217,
+  "seeds": {
+    "init": 3045851136,
+    "fit": 1127874560,
+    "synthetic": 2128871424,
+    "subset": 1724645376,
+    "train": 4059955200,
+    "test": 1406140416
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "workers": [12, 16],
+  "resume_ids": {"16": 29},
+  "dispatch_limit": 100,
+  "decision": "Pause dispatch after formal replications 1–100 and synchronize before review. Retain the measured 12-worker benchmark and the already-started 16-worker batch of replications 29–44."
+}

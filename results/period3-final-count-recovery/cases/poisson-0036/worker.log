@@ -1,0 +1,4 @@
+/root/period3-extension-project/src/model.py:116: RuntimeWarning: overflow encountered in exp
+  return y*e-np.exp(e)
+/root/miniconda3/envs/myconda/lib/python3.13/site-packages/numpy/_core/_methods.py:49: RuntimeWarning: overflow encountered in reduce
+  return umr_sum(a, axis, dtype, out, keepdims, initial, where)

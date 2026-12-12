@@ -1,0 +1,38 @@
+{
+  "job": {
+    "id": "sensitivity-nb-0019",
+    "module": "sensitivity",
+    "rep": 19,
+    "tag": "nb",
+    "needs": [
+      "sensitivity-nb-0036"
+    ],
+    "ordinal": 220,
+    "seeds": {
+      "init": 1576140800,
+      "fit": 1360134144,
+      "synthetic": 3481141248,
+      "subset": 802422784,
+      "train": 2259419136,
+      "test": 2977955840
+    }
+  },
+  "state": "blocked",
+  "exit_code": 76,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0203800201416016,
+  "ended": 1797073688.2255495,
+  "reason": "The count-response preflight failed independent likelihood agreement at its MLE endpoint.",
+  "causes": [
+    "sensitivity-nb-0036"
+  ],
+  "failed": [
+    "independent_likelihood",
+    "identifiable_score",
+    "observed_information",
+    "deterministic_px",
+    "independent_chains",
+    "local_reference"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "sensitivity-variance05-0089",
+  "module": "sensitivity",
+  "rep": 89,
+  "tag": "variance05",
+  "needs": [],
+  "ordinal": 188,
+  "seeds": {
+    "init": 3072720896,
+    "fit": 724697088,
+    "synthetic": 250740736,
+    "subset": 3860856832,
+    "train": 3381002240,
+    "test": 3393454080
+  }
+}

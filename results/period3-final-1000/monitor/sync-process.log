@@ -1,0 +1,6 @@
+root@px2-jcy.matpool.com: Permission denied (publickey,password).
+2026-12-11T11:58:24.759158+00:00 sync: Command '['ssh', '-p', '29282', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-S', '/tmp/period3-matpool-29282.sock', 'root@px2-jcy.matpool.com', 'cat /root/period3-final-project/results/period3-final-1000/monitor/progress.json']' returned non-zero exit status 255.
+/var/folders/ck/dcxb2z_x32x7fcrm846hkj380000gn/T/tmpu90kijr1: line 3: 33651 Terminated: 15          python research-notes/period3-final-1000/sync.py --socket /tmp/period3-matpool-29282.sock --loop
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/period3-final-1000/sync.py --socket /tmp/period3-matpool-29282.sock --loop` failed. (See above for error)
+Connection closed by 198.18.12.136 port 29282
+2026-12-11T16:52:17.661914+00:00 sync: Command '['ssh', '-p', '29282', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=8', '-o', 'ServerAliveInterval=10', '-o', 'ServerAliveCountMax=3', '-S', '/tmp/period3-matpool-recovery.sock', 'root@px2-jcy.matpool.com', 'cat /root/period3-final-project/results/period3-final-1000/monitor/progress.json']' returned non-zero exit status 255.

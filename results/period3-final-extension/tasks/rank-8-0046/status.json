@@ -1,0 +1,34 @@
+{
+  "job": {
+    "id": "rank-8-0046",
+    "module": "rank",
+    "rep": 46,
+    "tag": "8",
+    "needs": [],
+    "ordinal": 324,
+    "seeds": {
+      "init": 1853751296,
+      "fit": 3712876544,
+      "synthetic": 558104576,
+      "subset": 2999058432,
+      "train": 1978662912,
+      "test": 1400897536
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": null,
+  "seconds": 174.43716669082642,
+  "ended": 1797074244.7725422,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "job.json": "2f1b36d9212e15b381ba0ede4391489b124fa37c6620f06a0ea760ff1990edc6",
+    "result.json": "e9edbe76e15d6e54e0aec80964fb5eede65c603468a85238047f4660ea279668",
+    "test.jsonl": "decacdcdf692a0d00c9da4007f719f5d44a8d76e9bd14ebfe0b315b08da99c43",
+    "test.npz": "79bbe53bba8ee7baef4dd554f036ead15582c1eebaae6555f12e95cfc2cdda1e",
+    "train.jsonl": "cc1d51a92c6d353d1e304fd001725cc650e048996ee594550a505bf29a42d755",
+    "train.npz": "cf4c2181fe406ba748c61b4bdda9ab7742045ab3807d73f66be2d37d0dea3214",
+    "worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

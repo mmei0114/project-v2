@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "data_seed": 3308388352,
+    "test_seed": 2830499840,
+    "init_seed": 1370095616,
+    "fit_seed": 1281622016,
+    "train_integration_seed": 3917479936,
+    "test_integration_seed": 3736469504,
+    "rep": 42,
+    "config_sha256": "29ff558949fce8b6f42fb68e62d3679f5529d980355a6fede5ae3e19219b60f5",
+    "study_scenario": "period3-final-1000",
+    "streams": {
+      "train": 3308388352,
+      "test": 2830499840,
+      "mcmc": 1281622016,
+      "newton": 1281641887,
+      "deterministic_px": 1281622145,
+      "endpoint": 1281622837,
+      "fixed_chains": 1281629343,
+      "local_reference": 1281631195
+    }
+  },
+  "audit": {
+    "history": [
+      {
+        "hermite": [
+          {
+            "power": null,
+            "hermite": 9,
+            "seed": null,
+            "ll": -3436.712406739214,
+            "min_ess": 109.31160063105413,
+            "p01_ess": 111.08472838546396,
+            "seconds": 4.947444181889296
+          },
+          {
+            "power": null,
+            "hermite": 11,
+            "seed": null,
+            "ll": -3436.7179885061964,
+            "min_ess": 160.76094889128362,
+            "p01_ess": 163.33888640766844,
+            "seconds": 11.052386429160833
+          }
+        ],
+        "rqmc": {
+          "power": 12,
+          "seed": 3736470327,
+          "ll": -3436.685218601774,
+          "min_ess": 3194.55997089294,
+          "p01_ess": 3265.6909731586616,
+          "seconds": 3.031006831675768
+        },
+        "checks": {
+          "hermite": {
+            "mean_abs_probability_difference": 4.084989623025734e-07,
+            "max_abs_probability_difference": 2.078239683424299e-05,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 4.651472485193153e-05,
+            "passed": true
+          },
+          "independent": {
+            "mean_abs_probability_difference": 9.403126656649659e-06,
+            "max_abs_probability_difference": 0.00016520409597986507,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 0.0002730825368530532,
+            "passed": true
+          }
+        }
+      }
+    ],
+    "passed": true,
+    "chosen_hermite": 11
+  }
+}

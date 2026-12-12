@@ -1,0 +1,13 @@
+{
+  "protocol": "dense-covariance-pilot-v1",
+  "matrix_sha256": "292f2a05d1ffdcc28ef1b4b80f398ef734811e96785e6e0509e22e679133469f",
+  "easy_settings_sha256": "62951b692e16df69739c01258da74983b8abffd892339fe54200c5e3012aeb5a",
+  "representative_rep": 1,
+  "fit_workers": 3,
+  "oracle_workers": 2,
+  "rank_probe_trigger_ari": 0.03,
+  "rank_probe_ranks": [6, 8],
+  "rqmc_powers": {"full": [13, 14, 15, 16], "rank_probe": [12, 13, 14, 15]},
+  "pca_orders": [9, 11],
+  "precision": {"mean_abs_probability_difference": 0.001, "map_disagreement": 0.01, "absolute_ll_difference_per_subject": 0.002}
+}

@@ -1,0 +1,24 @@
+{
+  "residual": 1.2673442602119598e-06,
+  "0.01": {
+    "rejected": false,
+    "old_nonfinite": 0,
+    "max_abs_difference": 9.450218385609332e-12,
+    "min_gain": 87.75107259054582,
+    "mean_gain": 92.24580639545562
+  },
+  "0.1": {
+    "rejected": false,
+    "old_nonfinite": 0,
+    "max_abs_difference": 1.2846612662542611e-11,
+    "min_gain": 599.3094499609412,
+    "mean_gain": 604.745251721289
+  },
+  "1.0": {
+    "rejected": false,
+    "old_nonfinite": 64,
+    "max_abs_difference": null,
+    "min_gain": -1.828666139110434e+16,
+    "mean_gain": -302609908694379.2
+  }
+}

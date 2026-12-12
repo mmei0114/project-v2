@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "kmeans-0090",
+    "module": "kmeans",
+    "rep": 90,
+    "tag": "",
+    "needs": [],
+    "ordinal": 90,
+    "seeds": {
+      "init": 3552182272,
+      "fit": 68288512,
+      "synthetic": 2580676608,
+      "subset": 3279421440,
+      "train": 681050112,
+      "test": 1729363968
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0113649368286133,
+  "ended": 1797059803.9042008
+}

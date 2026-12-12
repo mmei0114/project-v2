@@ -1,0 +1,41 @@
+FINAL PROJECT — REMAINING EXPERIMENTS
+
+Status: FINISHED
+Last updated: 2026-12-12T14:02:55+00:00
+MLE total: 122 / 140
+sensitivity: 102 / 120
+multistart: 20 / 20
+vb: 60 / 60
+kmeans: 100 / 100
+rank: 30 / 30
+analysis: 1 / 1
+
+Scenario progress:
+  gamma05: 10 / 10
+  n200: 10 / 10
+  n800: 10 / 10
+  T25: 10 / 10
+  irregular: 10 / 10
+  K2: 10 / 10
+  K3: 10 / 10
+  K5: 10 / 10
+  variance05: 10 / 10
+  variance2: 10 / 10
+  poisson: 1 / 10
+  nb: 1 / 10
+
+Active workers: 0 / 12
+Ready tasks: 0
+Blocked tasks: 18
+Pending tasks: 0
+CPU utilization: 0.2%
+Memory usage: 1.56 / 24.00 GiB
+Elapsed seconds: 24228
+Completions last hour: {'sensitivity': 9}
+Estimated remaining: 0 hours
+Certification passed: 107
+Certification failed: 15
+Computational errors: 0
+Last local sync: {'utc': '2026-12-12T13:59:42Z', 'verified': 321}
+
+Final inventory: {'complete': 313, 'blocked': 18}

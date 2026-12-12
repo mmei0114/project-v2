@@ -1,0 +1,32 @@
+{
+  "rep": 4,
+  "spec_sha256": "62951b692e16df69739c01258da74983b8abffd892339fe54200c5e3012aeb5a",
+  "production_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5",
+  "data_seed": 12221711,
+  "test_seed": 12919713,
+  "init_seed": 589346121,
+  "fit_seed": 675247442,
+  "test_integration_seed": 8201975,
+  "error": "Traceback (most recent call last):\n  File \"/Users/dum/Documents/\u672c\u79d1\u8d44\u6599/\u8d1d\u53f6\u65af/project-v2/research-notes/easy-mle-pilot/run.py\", line 193, in worker\n    archive=read(source.with_suffix(\".json\"))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/dum/Documents/\u672c\u79d1\u8d44\u6599/\u8d1d\u53f6\u65af/project-v2/src/joint_validation.py\", line 24, in read\n    return json.loads(path.read_text())\n                      ^^^^^^^^^^^^^^^^\n  File \"/Users/dum/miniconda3/envs/yellow/lib/python3.11/pathlib.py\", line 1058, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/dum/miniconda3/envs/yellow/lib/python3.11/pathlib.py\", line 1044, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'results/difficulty-calibration/confirmation/rep-04/F-g1.json'\n",
+  "profile": {
+    "wall_seconds": 0.03658591699786484,
+    "cpu_seconds": 0.03664199999999984,
+    "core_utilization_percent": 100.15329122989667,
+    "peak_rss_bytes": 213745664,
+    "phases": [
+      {
+        "name": "simulation",
+        "wall_seconds": 0.011395208013709635,
+        "cpu_seconds": 0.011390000000000011,
+        "peak_rss_to_date_bytes": 213581824
+      }
+    ]
+  },
+  "status": "error",
+  "machine": {
+    "system": "macOS-15.8.1-arm64-arm-64bit",
+    "logical_cpus": 8,
+    "physical_cpus": 8,
+    "physical_ram_bytes": 17179869184
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "vb-prior035-0036",
+  "module": "vb",
+  "rep": 36,
+  "tag": "prior035",
+  "needs": [
+    "vb-default-0036",
+    "vb-default-0074",
+    "vb-default-0008",
+    "vb-default-0046",
+    "vb-default-0002"
+  ],
+  "ordinal": 271,
+  "seeds": {
+    "init": 2618163200,
+    "fit": 3533307904,
+    "synthetic": 1328021504,
+    "subset": 3263299584,
+    "train": 3220307968,
+    "test": 1081737216
+  }
+}

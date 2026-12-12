@@ -1,0 +1,19 @@
+{
+  "offset": -7.557869315961215,
+  "phi": 3.0,
+  "conditional_mean_at_zero": 0.0005073383574201363,
+  "marginal_mean": 2.0000000000000027,
+  "response_mean": 0.0075,
+  "zero_fraction": 0.9923,
+  "quantiles": [
+    0.0,
+    0.0,
+    0.0,
+    8.001000000000204,
+    4876.0
+  ],
+  "train_mean": 0.46395,
+  "max_gradient_difference": 8.438805210175815e-12,
+  "max_curvature_difference": 3.754596460125992e-12,
+  "no_count_truncation": true
+}

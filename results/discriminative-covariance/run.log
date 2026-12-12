@@ -1,0 +1,21 @@
+Dataset 1 passed structural, degeneracy, and derivative checks.
+Dataset 1, A, certified=True, fit & audit 1732.2 seconds
+Dataset 3, A, certified=True, fit & audit 1299.7 seconds
+Dataset 2, A, certified=True, fit & audit 1362.3 seconds
+Dataset 2, B, certified=True, fit & audit 863.3 seconds
+Dataset 3, B, certified=True, fit & audit 1015.5 seconds
+Dataset 1, B, certified=True, fit & audit 1156.2 seconds
+Dataset 2, C, certified=True, fit & audit 479.4 seconds
+Dataset 3, C, certified=True, fit & audit 590.9 seconds
+Dataset 1, C, certified=True, fit & audit 606.5 seconds
+Dataset 2, D, certified=True, fit & audit 555.5 seconds
+Dataset 4, A, certified=True, fit & audit 1403.9 seconds
+Dataset 3, D, certified=True, fit & audit 936.1 seconds
+Dataset 5, A, certified=True, fit & audit 1456.5 seconds
+Dataset 1, D, certified=True, fit & audit 832.7 seconds
+Dataset 4, B, certified=False, fit & audit 975.5 seconds
+Dataset 4, C, certified=True, fit & audit 500.4 seconds
+Dataset 5, B, certified=True, fit & audit 879.2 seconds
+Dataset 5, C, certified=True, fit & audit 431.6 seconds
+Dataset 4, D, certified=True, fit & audit 577.0 seconds
+Dataset 5, D, certified=True, fit & audit 429.9 seconds

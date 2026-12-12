@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "rep": 3,
+    "config_sha256": "6e5e626bcaa3f8c346ae519584ba664e3309c71cc07f80b3194934439fbec9ff",
+    "data_seed": 12220711,
+    "test_seed": 12918713,
+    "init_seed": 589336121,
+    "fit_seed": 675237442,
+    "test_integration_seed": 8101972,
+    "train_integration_seed": 3296440,
+    "paired_dense_sha256": "844f1e0f32529a61b19e7b913ff2d267e67eb50d835372d5b2d9606d1b0f71a0",
+    "study_scenario": "period3",
+    "paired_toeplitz_sha256": "1ec01750c82196fd392238b140bd374107a95b18b7f8f3b6eccb46431c5df502"
+  },
+  "audit": {
+    "history": [
+      {
+        "hermite": [
+          {
+            "power": null,
+            "hermite": 9,
+            "seed": null,
+            "ll": -3398.648978055113,
+            "min_ess": 109.96234685032398,
+            "p01_ess": 111.06222528513793,
+            "seconds": 2.493305042036809
+          },
+          {
+            "power": null,
+            "hermite": 11,
+            "seed": null,
+            "ll": -3398.654034437617,
+            "min_ess": 161.7458991910197,
+            "p01_ess": 163.3261456125306,
+            "seconds": 5.53851250000298
+          }
+        ],
+        "rqmc": {
+          "power": 12,
+          "seed": 8102795,
+          "ll": -3398.6422464612465,
+          "min_ess": 3216.6655700050565,
+          "p01_ess": 3235.539514084875,
+          "seconds": 1.6309482919750735
+        },
+        "checks": {
+          "hermite": {
+            "mean_abs_probability_difference": 4.3957934518960375e-07,
+            "max_abs_probability_difference": 4.988997737209733e-05,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 4.21365208694624e-05,
+            "passed": true
+          },
+          "independent": {
+            "mean_abs_probability_difference": 1.2714470923037911e-05,
+            "max_abs_probability_difference": 0.00029390210141444495,
+            "map_disagreement": 0.0,
+            "map_disagreement_by_target": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "absolute_ll_difference_per_subject": 9.8233136422247e-05,
+            "passed": true
+          }
+        }
+      }
+    ],
+    "passed": true,
+    "chosen_hermite": 11
+  }
+}

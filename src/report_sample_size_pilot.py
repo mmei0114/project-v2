@@ -145,14 +145,15 @@ def render(cases, groups, benchmark):
                       "| 内核 | 方案 | 墙钟秒（中位数） | 峰值 RSS (GiB) | 最大绝对似然差 | 最大绝对得分差 |",
                       "|---|---|---:|---:|---:|---:|"])
         for x in benchmark["kernels"]:
-            lines.append(f'| {x["family"]} | {x["variant"]} | {show(x["wall_median"],3)} | '
+            wall = f'{x["wall_median"]:.2e}' if x["wall_median"] < .001 else show(x["wall_median"],3)
+            lines.append(f'| {x["family"]} | {x["variant"]} | {wall} | '
                          f'{show(x["peak_rss_bytes"]/GIB,3)} | {x["ll_error"]:.2e} | {x["score_error"]:.2e} |')
         lines.extend(["", "| 固定批次工作进程 | 墙钟秒 | 加速比 | 并行效率 | 进程总 CPU 秒 | 峰值进程 RSS 同时和 (GiB，采样) |",
                       "|---:|---:|---:|---:|---:|---:|"])
         for x in benchmark["parallel"]:
             lines.append(f'| {x["workers"]} | {show(x["elapsed"],2)} | {show(x["speedup"],2)} | '
                          f'{x["efficiency"]:.1%} | {show(x["task_cpu_seconds"],2)} | {show(x["peak_total_rss_bytes"]/GIB,3)} |')
-        lines.extend(["", "并行效率是同工作量加速比除以工作进程数。批次包含子进程启动。RSS 相加可能重复计算共享页面。",
+        lines.extend(["", "缓存命中时间不含首次求积。并行效率使用六个固定 GH7 任务的加速比除以工作进程数，批次包含子进程启动。RSS 相加可能重复计算共享页面。",
                       "内核基准中的替代实现仅用于验证候选工程改进，pilot 使用冻结实现。"])
     (ROOT/"report.md").write_text("\n".join(lines)+"\n")
 

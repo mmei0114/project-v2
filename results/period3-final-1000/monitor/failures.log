@@ -1,0 +1,9 @@
+[2026-12-11 10:47:58 UTC] SCHEDULER_ERROR Historical validation failed. See benchmark/linux-validation.log.
+[2026-12-11 12:16:10 UTC] CERTIFICATION_FAIL replication_0015 local_reference
+[2026-12-11 12:20:28 UTC] CERTIFICATION_FAIL replication_0014 local_reference
+[2026-12-11 14:24:52 UTC] CERTIFICATION_FAIL replication_0049 observed_information
+[2026-12-11 14:54:40 UTC] CERTIFICATION_FAIL replication_0066 observed_information
+[2026-12-11 15:34:47 UTC] CERTIFICATION_FAIL replication_0074 identifiable_score,observed_information,deterministic_px,local_reference
+[2026-12-11 16:07:19 UTC] CERTIFICATION_FAIL replication_0089 deterministic_px
+[2026-12-11 16:16:24 UTC] CERTIFICATION_FAIL replication_0094 local_reference
+[2026-12-11 16:36:52 UTC] CERTIFICATION_FAIL replication_0097 local_reference

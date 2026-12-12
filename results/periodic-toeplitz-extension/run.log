@@ -1,0 +1,90 @@
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 211, in <module>
+    main()
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 182, in main
+    plan,pilot,cal,core = settings()
+                          ^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 40, in settings
+    inherited,pilot,cal,core = parent.settings()
+                               ^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 49, in settings
+    if plan["dimensions"] != inherited["dimensions"] or plan["replicates"] != inherited["replicates"]:
+       ~~~~^^^^^^^^^^^^^^
+KeyError: 'dimensions'
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/periodic-toeplitz-extension/run.py verify` failed. (See above for error)
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 188, in main
+    verify_scenario(plan,pilot,cal,s)
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 81, in verify_scenario
+    truth,target,audit = parent.inputs(scenario,plan,pilot,cal,preflight=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 88, in inputs
+    np.testing.assert_allclose(eig[0], eig[1], atol=1e-13, rtol=0)
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1768, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=1e-13
+
+Mismatched elements: 10 / 10 (100%)
+First 5 mismatches are at indices:
+ [0]: 0.04549600524882436 (ACTUAL), 0.021257676830048308 (DESIRED)
+ [1]: 0.04549600524882484 (ACTUAL), 0.022902489053081503 (DESIRED)
+ [2]: 0.06155677077681203 (ACTUAL), 0.0260408102352315 (DESIRED)
+ [3]: 0.06155677077681233 (ACTUAL), 0.03147575554394686 (DESIRED)
+ [4]: 0.10932728602558583 (ACTUAL), 0.04095019245408126 (DESIRED)
+Max absolute difference among violations: 1.42426637
+Max relative difference among violations: 2.11450878
+ ACTUAL: array([0.045496, 0.045496, 0.061557, 0.061557, 0.109327, 0.109327,
+       0.298466, 0.298466, 1.455865, 1.455865])
+ DESIRED: array([0.021258, 0.022902, 0.026041, 0.031476, 0.04095 , 0.058587,
+       0.095831, 0.193624, 0.570621, 2.880131])
+
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 188, in main
+    verify_scenario(plan,pilot,cal,s)
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/periodic-toeplitz-extension/run.py", line 81, in verify_scenario
+    truth,target,audit = parent.inputs(scenario,plan,pilot,cal,preflight=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/toeplitz-pattern-comparison/run.py", line 88, in inputs
+    np.testing.assert_allclose(eig[0], eig[1], atol=1e-13, rtol=0)
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1768, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 983, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=0, atol=1e-13
+
+Mismatched elements: 10 / 10 (100%)
+First 5 mismatches are at indices:
+ [0]: 0.0338027503409744 (ACTUAL), 0.021257676830048308 (DESIRED)
+ [1]: 0.04148057018412184 (ACTUAL), 0.022902489053081503 (DESIRED)
+ [2]: 0.059605443819530035 (ACTUAL), 0.0260408102352315 (DESIRED)
+ [3]: 0.06912052070141614 (ACTUAL), 0.03147575554394686 (DESIRED)
+ [4]: 0.10868289307325665 (ACTUAL), 0.04095019245408126 (DESIRED)
+Max absolute difference among violations: 1.41885056
+Max relative difference among violations: 2.10744764
+ ACTUAL: array([0.033803, 0.041481, 0.059605, 0.069121, 0.108683, 0.11366 ,
+       0.297789, 0.302197, 1.453802, 1.461281])
+ DESIRED: array([0.021258, 0.022902, 0.026041, 0.031476, 0.04095 , 0.058587,
+       0.095831, 0.193624, 0.570621, 2.880131])
+
+oracle issues ["period4: [Errno 2] No such file or directory: 'results/period4-toeplitz-pilot/design.json'", "period5: [Errno 2] No such file or directory: 'results/period5-toeplitz-pilot/design.json'"]
+Excluded scenarios: ["period4: [Errno 2] No such file or directory: 'results/period4-toeplitz-pilot/design.json'", "period5: [Errno 2] No such file or directory: 'results/period5-toeplitz-pilot/design.json'"]
+fit issues ["period4: [Errno 2] No such file or directory: 'results/period4-toeplitz-pilot/design.json'", "period5: [Errno 2] No such file or directory: 'results/period5-toeplitz-pilot/design.json'"]
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/periodic-toeplitz-extension/run.py fit` failed. (See above for error)
+period4 preflight passed minimum eigenvalues [0.04549600524882436, 0.021257676830048308] rank-four fractions [0.8902020148126347, 0.9489488848127613]
+period5 preflight passed minimum eigenvalues [0.0338027503409744, 0.021257676830048308] rank-four fractions [0.8918277490534673, 0.9489488848127613]
+oracle period4 1 complete
+oracle period5 1 complete
+oracle period4 2 complete
+oracle period5 2 complete
+oracle period4 3 complete
+oracle period5 3 complete
+fit period4 1 complete
+fit period4 2 complete
+fit period5 1 complete
+fit period5 2 complete
+fit period4 3 complete
+fit period5 3 complete

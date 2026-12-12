@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/period3-final-extension/verify.py", line 37, in <module>
+    main()
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/period3-final-extension/verify.py", line 18, in main
+    if digest(p.parent/filename)!=expected:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/Documents/本科资料/贝叶斯/project-v2/research-notes/period3-final-extension/common.py", line 35, in digest
+    with Path(p).open("rb") as f:
+         ^^^^^^^^^^^^^^^^^^
+  File "/Users/dum/miniconda3/envs/yellow/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/period3-final-extension/tasks/kmeans-0100/case.lock'
+ERROR conda.cli.main_run:execute(127): `conda run python research-notes/period3-final-extension/verify.py` failed. (See above for error)

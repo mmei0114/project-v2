@@ -1,0 +1,32 @@
+{
+  "job": {
+    "id": "kmeans-0079",
+    "module": "kmeans",
+    "rep": 79,
+    "tag": "",
+    "needs": [],
+    "ordinal": 79,
+    "seeds": {
+      "init": 3322413056,
+      "fit": 1007288320,
+      "synthetic": 1771044864,
+      "subset": 3793223680,
+      "train": 42205184,
+      "test": 1302724608
+    }
+  },
+  "state": "complete",
+  "exit_code": 0,
+  "gate": true,
+  "certified": null,
+  "seconds": 3.0357282161712646,
+  "ended": 1797059962.8674188,
+  "sha256": {
+    "case.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "job.json": "515396433abef8df5d864118effda0e00fd9edf805585d24fa8bee9f5fa2b0b9",
+    "prediction.npz": "1a6029e1a08c636270cf34ebb00bd0963f463391245f0b26fbb109f56f85eced",
+    "result.json": "03a7385c6b8f4638ec281dab52a9756760da5c0e6db82785405a72c0547b8845",
+    "startup-error.json": "14cf78c2c6678780b6ce5f2d043f88110906f1c4660b7c80b3edd1370c96c4cb",
+    "worker.log": "33dc08d9c6a81da1659a4a2a529ce33be49a2a3999b7aac603d9947b1b7fe21d"
+  }
+}

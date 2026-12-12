@@ -1,0 +1,24 @@
+{
+  "job": {
+    "id": "sensitivity-T25-0019",
+    "module": "sensitivity",
+    "rep": 19,
+    "tag": "T25",
+    "needs": [],
+    "ordinal": 170,
+    "seeds": {
+      "init": 1977745408,
+      "fit": 2493382656,
+      "synthetic": 672661504,
+      "subset": 2859597824,
+      "train": 3347185664,
+      "test": 3633184768
+    }
+  },
+  "state": "error",
+  "exit_code": 1,
+  "gate": false,
+  "certified": null,
+  "seconds": 3.0200719833374023,
+  "ended": 1797059933.6697776
+}

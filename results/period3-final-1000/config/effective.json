@@ -1,0 +1,297 @@
+{
+  "formal": {
+    "protocol": "period3-final-1000-v1",
+    "replications": 1000,
+    "seed_entropy": 15943895831072618111,
+    "seed_block_size": 131072,
+    "workers": [
+      8,
+      4,
+      10,
+      12,
+      14,
+      16
+    ],
+    "system_reserve_gib": 5,
+    "profile_seconds": 15,
+    "milestones": [
+      20,
+      100,
+      250,
+      500,
+      750,
+      1000
+    ],
+    "historical_replication": 2,
+    "compatibility": {
+      "likelihood_per_subject": 0.005,
+      "ari": 0.02,
+      "covariance_error": 0.02
+    }
+  },
+  "prior": {
+    "protocol": "toeplitz-pattern-comparison-v1",
+    "scenarios": {
+      "enhanced": "enhanced-toeplitz-pilot",
+      "period3": "period3-toeplitz-pilot"
+    },
+    "rho": 0.9,
+    "trace": 3.94142136,
+    "replicates": [
+      1,
+      2,
+      3
+    ],
+    "original": "results/toeplitz-covariance-pilot",
+    "dimensions": {
+      "n": 400,
+      "test_n": 120,
+      "T": 50,
+      "K": 4,
+      "p": 12,
+      "q": 10,
+      "r": 4
+    },
+    "oracle_hermite_fallback_pairs": [
+      [
+        11,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ]
+    ],
+    "oracle_rqmc_fallback_powers": [
+      17,
+      18
+    ],
+    "marginal_orders": [
+      256,
+      512
+    ],
+    "oracle_workers": 3,
+    "fit_workers": 3,
+    "precision": {
+      "mean_abs_probability_difference": 0.001,
+      "map_disagreement": 0.01,
+      "absolute_ll_difference_per_subject": 0.002
+    },
+    "rqmc_powers": {
+      "full": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "pca_orders": [
+      9,
+      11
+    ]
+  },
+  "easy": {
+    "name": "easy-mle-pilot-v1",
+    "scenario": "F-g1.5",
+    "replicates": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "representative_rep": 1,
+    "train_n": 400,
+    "test_n": 120,
+    "test_seeds": [
+      12916713,
+      12917713,
+      12918713,
+      12919713,
+      12920713
+    ],
+    "init_seeds": [
+      589316121,
+      589326121,
+      589336121,
+      589346121,
+      589356121
+    ],
+    "sample_seeds": [
+      674313723,
+      674323723,
+      674333723,
+      674343723,
+      674353723
+    ],
+    "test_oracle_seed_base": 7801963,
+    "worker_count": 3,
+    "audit_profile_interval_seconds": 1.0,
+    "calibration_sha256": "4d3dee2986c715ead6e6dbdff4b21fec77f66fdfada6ddd19418f66fef32cde1",
+    "calibration_design_sha256": "819748c8e77ab9deb5ddccd9c0eff709b7162394bc76f53dc4a1532eb0afba28",
+    "production_sha256": "494b45f7efc9159a3b17485192267a0527cb2ecd30f7d300bafd97561ccb96a5"
+  },
+  "calibration": {
+    "protocol": "oracle-difficulty-calibration-v1",
+    "search_seeds": [
+      12165721,
+      12166721,
+      12167721
+    ],
+    "confirmation_seeds": [
+      12218711,
+      12219711,
+      12220711,
+      12221711,
+      12222711
+    ],
+    "integration_seed": {
+      "search": 1996431,
+      "confirmation": 2996431
+    },
+    "design": {
+      "n": 400,
+      "T": 50,
+      "K": 4,
+      "p": 12,
+      "q": 10,
+      "r": 4,
+      "family": "binary"
+    },
+    "gammas": [
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ],
+    "source_order": [
+      "B",
+      "E",
+      "F"
+    ],
+    "balanced_epsilon": {
+      "E": 0.05,
+      "F": 0.01
+    },
+    "pca": {
+      "primary_hermite": 9,
+      "check_hermite": 11,
+      "rqmc_powers": [
+        12,
+        13,
+        14
+      ]
+    },
+    "full": {
+      "powers": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "scrambles_per_power": 2
+    },
+    "precision": {
+      "mean_abs_probability_difference": 0.001,
+      "map_disagreement": 0.01,
+      "absolute_ll_difference_per_subject": 0.002
+    },
+    "saturation_thresholds": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "easy": {
+      "ari": 0.8,
+      "fixed_accuracy": 0.97,
+      "covariance_accuracy": 0.95,
+      "max_mean_conditional_extreme": 0.1,
+      "max_ari_gap": 0.03
+    },
+    "moderate": {
+      "min_ari": 0.65,
+      "max_ari": 0.75,
+      "target_ari": 0.7
+    },
+    "selection": "Search only. Primary is the simplest numerically eligible PCA target passer, with smaller gamma first then B/E/F, or smallest summed target shortfall including severe-tail excess. Prefer B g=1 for Moderate when its search mean is in-band, otherwise closest to 0.70. Third slot is the best remaining alternative with covariance family different from the primary. Select only numerically eligible results. The same one-pass decision is archived before confirmation."
+  },
+  "estimator": {
+    "protocol": "fixed-endpoint-v1",
+    "base_sha256": "957999fd7dc6d0e4bb88ab43d425e35a62b59bab7ee36364acfa56b3b9b6d39d",
+    "joint_sha256": "f7a461ffa559ff798ecddae05792dcd4b057fff57fc09a58c3e7bc817a56e4a6",
+    "study_sha256": "c3682e352f49d60c209cf57baba3eb33dfe69696778f429620ee592ca5f95083",
+    "validation_replicates": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "retrospective_replicates": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "methods": [
+      "pxmcem",
+      "pxsquare",
+      "joint"
+    ],
+    "initialization": 0,
+    "px_updates": 26,
+    "px_seconds": 650,
+    "optimization_seconds": 1500,
+    "newton_updates": 28,
+    "newton_small_gain_per_subject": 0.0003,
+    "newton_small_covariance": 0.003,
+    "map_orders": [
+      7,
+      9
+    ],
+    "map_rqmc_power": 11,
+    "map_mstep_steps": 45,
+    "map_agreement_fraction": 0.3333333333333333,
+    "information_orders": [
+      7,
+      9
+    ],
+    "diagnostic_draws": [
+      256,
+      512
+    ],
+    "reference_stages": [
+      [
+        5,
+        25
+      ],
+      [
+        7,
+        15
+      ]
+    ],
+    "minimum_certified": 9,
+    "sensitivity_scenarios": [
+      "n100",
+      "n1000",
+      "T20",
+      "q6",
+      "q20",
+      "r2",
+      "tail",
+      "weakcov",
+      "irregular"
+    ]
+  }
+}

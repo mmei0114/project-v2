@@ -1,0 +1,6 @@
+poisson formal completed 0 / 10; full preflights completed 0 / 2
+nb formal completed 0 / 10; full preflights completed 0 / 2
+Assigned workers: 1
+Ready: 0
+nb-0036 Adaptive PX and joint Newton elapsed 835s
+Review: preliminary Markdown available; final recovery report pending

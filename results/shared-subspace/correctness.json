@@ -1,0 +1,166 @@
+{
+  "rep": 1,
+  "checks": {
+    "4": {
+      "pass_": true,
+      "errors": [
+        {
+          "score": 7.327264484047191e-08,
+          "hessian": 1.541727812082172e-08
+        },
+        {
+          "score": 1.7892872961056128e-08,
+          "hessian": 2.2194228677108185e-08
+        },
+        {
+          "score": 5.2515773063532833e-08,
+          "hessian": 1.8295907011633972e-08
+        },
+        {
+          "score": 2.0587309634834128e-09,
+          "hessian": 1.8748622210296162e-08
+        }
+      ],
+      "dimension": 115,
+      "jacobian_min_sv": 0.9999907601526172,
+      "loading_error": 3.3306690738754696e-16,
+      "rotation_covariance_error": 1.1102230246251565e-15,
+      "orthogonality": 3.7074983391863824e-16,
+      "s10_covariance_error": null,
+      "s10_GH9_difference": null,
+      "rank": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "6": {
+      "pass_": true,
+      "errors": [
+        {
+          "score": 3.1949852541401924e-08,
+          "hessian": 1.1021342061212636e-08
+        },
+        {
+          "score": 4.3168320473796484e-08,
+          "hessian": 2.9750992780464003e-08
+        },
+        {
+          "score": 8.629456260678126e-09,
+          "hessian": 1.0547815065820032e-08
+        },
+        {
+          "score": 2.5928624580728865e-08,
+          "hessian": 1.2674079563623764e-08
+        }
+      ],
+      "dimension": 147,
+      "jacobian_min_sv": 0.999971387446737,
+      "loading_error": 5.551115123125783e-16,
+      "rotation_covariance_error": 4.440892098500626e-16,
+      "orthogonality": 1.3830899965174132e-15,
+      "s10_covariance_error": null,
+      "s10_GH9_difference": null,
+      "rank": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "8": {
+      "pass_": true,
+      "errors": [
+        {
+          "score": 7.185817418875473e-08,
+          "hessian": 1.4968371431223204e-08
+        },
+        {
+          "score": 3.1880418305263447e-09,
+          "hessian": 1.092598722607363e-08
+        },
+        {
+          "score": 4.082729532228768e-08,
+          "hessian": 1.452792730560759e-08
+        },
+        {
+          "score": 9.272341383592675e-08,
+          "hessian": 1.2636668600407575e-08
+        }
+      ],
+      "dimension": 171,
+      "jacobian_min_sv": 0.40288001729388995,
+      "loading_error": 7.771561172376096e-16,
+      "rotation_covariance_error": 6.661338147750939e-16,
+      "orthogonality": 1.7227006457067155e-15,
+      "s10_covariance_error": null,
+      "s10_GH9_difference": null,
+      "rank": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "10": {
+      "pass_": true,
+      "errors": [
+        {
+          "score": 2.2338671745725236e-08,
+          "hessian": 8.158664854818198e-09
+        },
+        {
+          "score": 5.164192740103601e-09,
+          "hessian": 1.3824987377120124e-08
+        },
+        {
+          "score": 8.0724062434534e-09,
+          "hessian": 8.854019739601426e-09
+        },
+        {
+          "score": 3.876258780621811e-08,
+          "hessian": 9.631184738623233e-09
+        }
+      ],
+      "dimension": 187,
+      "jacobian_min_sv": 1.0,
+      "loading_error": 6.661338147750939e-16,
+      "rotation_covariance_error": 1.1102230246251565e-15,
+      "orthogonality": 0.0,
+      "s10_covariance_error": 0.0,
+      "s10_GH9_difference": 0.0,
+      "rank": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "degeneracy": {
+    "lower_joint_span": {
+      "min_pi": 0.13212376492472958,
+      "individual_ratio": 0.01018661210545675,
+      "pooled_ratio": 7.29792957461515e-17,
+      "pooled_tail": 2.7331106400112992e-17,
+      "feasible": false
+    },
+    "individual_rank_loss": {
+      "min_pi": 0.13212376492472958,
+      "individual_ratio": 0.0,
+      "pooled_ratio": 0.09170936763313028,
+      "pooled_tail": 0.0,
+      "feasible": false
+    },
+    "small_weight": {
+      "min_pi": 1e-05,
+      "individual_ratio": 0.4711463456105366,
+      "pooled_ratio": 0.10234487229412668,
+      "pooled_tail": 0.0,
+      "feasible": false
+    }
+  },
+  "passed": true,
+  "seconds": 17.53015200002119
+}

@@ -1,0 +1,21 @@
+{
+  "data_seed": 1503526912,
+  "test_seed": 1985740800,
+  "init_seed": 1419902976,
+  "fit_seed": 1529741312,
+  "train_integration_seed": 1604452352,
+  "test_integration_seed": 1115815936,
+  "rep": 81,
+  "config_sha256": "29ff558949fce8b6f42fb68e62d3679f5529d980355a6fede5ae3e19219b60f5",
+  "study_scenario": "period3-final-1000",
+  "streams": {
+    "train": 1503526912,
+    "test": 1985740800,
+    "mcmc": 1529741312,
+    "newton": 1529761183,
+    "deterministic_px": 1529741441,
+    "endpoint": 1529742133,
+    "fixed_chains": 1529748639,
+    "local_reference": 1529750491
+  }
+}

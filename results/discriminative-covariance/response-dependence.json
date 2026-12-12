@@ -1,0 +1,852 @@
+{
+  "1": {
+    "A": {
+      "response_mean_rmse": 0.07377912140811428,
+      "response_variance_rmse": 0.013935612899660653,
+      "response_offdiag_rmse": 0.022547251645858957,
+      "max_moment_quadrature_difference": 1.8790110547256544e-05,
+      "variance_equalized": {
+        "ari": 0.26483090892595224,
+        "nmi": 0.3076710268782652,
+        "accuracy": 0.5583333333333333,
+        "misclassification": 0.44166666666666665,
+        "fixed": 0.7333333333333333,
+        "covariance": 0.8,
+        "brier": 0.686729509658485,
+        "confusion": [
+          [
+            8,
+            4,
+            22,
+            1
+          ],
+          [
+            4,
+            9,
+            3,
+            5
+          ],
+          [
+            2,
+            0,
+            19,
+            4
+          ],
+          [
+            0,
+            0,
+            8,
+            31
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "B": {
+      "response_mean_rmse": 0.060050969615580665,
+      "response_variance_rmse": 0.014816107223374533,
+      "response_offdiag_rmse": 0.022996400689043142,
+      "max_moment_quadrature_difference": 1.0872092223723762e-07,
+      "variance_equalized": {
+        "ari": 0.2637130625631097,
+        "nmi": 0.27596917088297634,
+        "accuracy": 0.5083333333333333,
+        "misclassification": 0.49166666666666664,
+        "fixed": 0.7083333333333334,
+        "covariance": 0.7666666666666667,
+        "brier": 0.733441316629587,
+        "confusion": [
+          [
+            10,
+            4,
+            20,
+            1
+          ],
+          [
+            10,
+            5,
+            1,
+            5
+          ],
+          [
+            4,
+            3,
+            16,
+            2
+          ],
+          [
+            0,
+            2,
+            7,
+            30
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "C": {
+      "response_mean_rmse": 0.12147166551588674,
+      "response_variance_rmse": 0.02210243510325531,
+      "response_offdiag_rmse": 0.030917618108438273,
+      "max_moment_quadrature_difference": 2.857610061579585e-06,
+      "variance_equalized": {
+        "ari": 0.27152809450482956,
+        "nmi": 0.29229021016735174,
+        "accuracy": 0.55,
+        "misclassification": 0.45,
+        "fixed": 0.6916666666666667,
+        "covariance": 0.8166666666666667,
+        "brier": 0.720763928113136,
+        "confusion": [
+          [
+            24,
+            9,
+            2,
+            0
+          ],
+          [
+            6,
+            12,
+            1,
+            2
+          ],
+          [
+            20,
+            3,
+            1,
+            1
+          ],
+          [
+            4,
+            5,
+            1,
+            29
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "D": {
+      "response_mean_rmse": 0.07246975949158477,
+      "response_variance_rmse": 0.021909081801073323,
+      "response_offdiag_rmse": 0.018903307327628918,
+      "max_moment_quadrature_difference": 6.497051164844336e-07,
+      "variance_equalized": {
+        "ari": 0.41100891966618625,
+        "nmi": 0.4041947622928387,
+        "accuracy": 0.675,
+        "misclassification": 0.325,
+        "fixed": 0.8583333333333333,
+        "covariance": 0.8083333333333333,
+        "brier": 0.5169030373676503,
+        "confusion": [
+          [
+            27,
+            3,
+            3,
+            2
+          ],
+          [
+            10,
+            1,
+            1,
+            9
+          ],
+          [
+            2,
+            1,
+            20,
+            2
+          ],
+          [
+            0,
+            0,
+            6,
+            33
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    }
+  },
+  "2": {
+    "A": {
+      "response_mean_rmse": 0.052496861395437945,
+      "response_variance_rmse": 0.01250069036142666,
+      "response_offdiag_rmse": 0.01526331912817244,
+      "max_moment_quadrature_difference": 1.3193298585567614e-06,
+      "variance_equalized": {
+        "ari": 0.40705852092639605,
+        "nmi": 0.4418615208643757,
+        "accuracy": 0.725,
+        "misclassification": 0.275,
+        "fixed": 0.8666666666666667,
+        "covariance": 0.8416666666666667,
+        "brier": 0.37818013121961525,
+        "confusion": [
+          [
+            18,
+            5,
+            5,
+            0
+          ],
+          [
+            4,
+            23,
+            2,
+            3
+          ],
+          [
+            1,
+            0,
+            24,
+            7
+          ],
+          [
+            0,
+            5,
+            1,
+            22
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "B": {
+      "response_mean_rmse": 0.052388080343124595,
+      "response_variance_rmse": 0.012470339678104906,
+      "response_offdiag_rmse": 0.015228388934554837,
+      "max_moment_quadrature_difference": 1.2379333720058394e-06,
+      "variance_equalized": {
+        "ari": 0.40705852092639605,
+        "nmi": 0.4418615208643757,
+        "accuracy": 0.725,
+        "misclassification": 0.275,
+        "fixed": 0.8666666666666667,
+        "covariance": 0.8416666666666667,
+        "brier": 0.37736439851097336,
+        "confusion": [
+          [
+            18,
+            5,
+            5,
+            0
+          ],
+          [
+            4,
+            23,
+            2,
+            3
+          ],
+          [
+            1,
+            0,
+            24,
+            7
+          ],
+          [
+            0,
+            5,
+            1,
+            22
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "C": {
+      "response_mean_rmse": 0.05108711543750643,
+      "response_variance_rmse": 0.011642754540775208,
+      "response_offdiag_rmse": 0.013050112347237686,
+      "max_moment_quadrature_difference": 5.033367359574825e-07,
+      "variance_equalized": {
+        "ari": 0.42877977022427355,
+        "nmi": 0.4466017548413905,
+        "accuracy": 0.7416666666666667,
+        "misclassification": 0.25833333333333336,
+        "fixed": 0.875,
+        "covariance": 0.8583333333333333,
+        "brier": 0.3457263650339112,
+        "confusion": [
+          [
+            18,
+            6,
+            4,
+            0
+          ],
+          [
+            2,
+            25,
+            3,
+            2
+          ],
+          [
+            3,
+            0,
+            24,
+            5
+          ],
+          [
+            0,
+            4,
+            2,
+            22
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "D": {
+      "response_mean_rmse": 0.05118141816277834,
+      "response_variance_rmse": 0.011693900166233543,
+      "response_offdiag_rmse": 0.012995623086119543,
+      "max_moment_quadrature_difference": 5.038463038453678e-07,
+      "variance_equalized": {
+        "ari": 0.4453368783337149,
+        "nmi": 0.46043304096689713,
+        "accuracy": 0.75,
+        "misclassification": 0.25,
+        "fixed": 0.8833333333333333,
+        "covariance": 0.8583333333333333,
+        "brier": 0.34452524090421655,
+        "confusion": [
+          [
+            18,
+            6,
+            4,
+            0
+          ],
+          [
+            3,
+            25,
+            2,
+            2
+          ],
+          [
+            2,
+            0,
+            25,
+            5
+          ],
+          [
+            0,
+            4,
+            2,
+            22
+          ]
+        ],
+        "max_achieved_variance_difference": 1.7763568394002505e-15
+      }
+    }
+  },
+  "3": {
+    "A": {
+      "response_mean_rmse": 0.04204218756905602,
+      "response_variance_rmse": 0.009092160676815994,
+      "response_offdiag_rmse": 0.016305318365101403,
+      "max_moment_quadrature_difference": 4.287683198767045e-07,
+      "variance_equalized": {
+        "ari": 0.3239962651727358,
+        "nmi": 0.3680819326249417,
+        "accuracy": 0.6583333333333333,
+        "misclassification": 0.3416666666666667,
+        "fixed": 0.9,
+        "covariance": 0.75,
+        "brier": 0.47293339777599486,
+        "confusion": [
+          [
+            21,
+            8,
+            2,
+            0
+          ],
+          [
+            7,
+            13,
+            1,
+            3
+          ],
+          [
+            4,
+            0,
+            25,
+            8
+          ],
+          [
+            1,
+            1,
+            6,
+            20
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    },
+    "B": {
+      "response_mean_rmse": 0.05078860404752505,
+      "response_variance_rmse": 0.013542521319681654,
+      "response_offdiag_rmse": 0.021334305081375966,
+      "max_moment_quadrature_difference": 4.691955099139777e-06,
+      "variance_equalized": {
+        "ari": 0.32144826318691416,
+        "nmi": 0.40143657172787944,
+        "accuracy": 0.6166666666666667,
+        "misclassification": 0.38333333333333336,
+        "fixed": 0.8333333333333334,
+        "covariance": 0.775,
+        "brier": 0.6694015182414224,
+        "confusion": [
+          [
+            24,
+            5,
+            2,
+            0
+          ],
+          [
+            7,
+            17,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            25,
+            8
+          ],
+          [
+            0,
+            13,
+            7,
+            8
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "C": {
+      "response_mean_rmse": 0.06428269864631792,
+      "response_variance_rmse": 0.016379319385351025,
+      "response_offdiag_rmse": 0.01369269298424324,
+      "max_moment_quadrature_difference": 2.4030982079259466e-07,
+      "variance_equalized": {
+        "ari": 0.4013377926421405,
+        "nmi": 0.44889290106343444,
+        "accuracy": 0.7166666666666667,
+        "misclassification": 0.2833333333333333,
+        "fixed": 0.8916666666666667,
+        "covariance": 0.8083333333333333,
+        "brier": 0.42373336957462154,
+        "confusion": [
+          [
+            24,
+            6,
+            1,
+            0
+          ],
+          [
+            5,
+            14,
+            0,
+            5
+          ],
+          [
+            6,
+            0,
+            26,
+            5
+          ],
+          [
+            1,
+            0,
+            5,
+            22
+          ]
+        ],
+        "max_achieved_variance_difference": 1.7763568394002505e-15
+      }
+    },
+    "D": {
+      "response_mean_rmse": 0.08144315619408742,
+      "response_variance_rmse": 0.02289529173628264,
+      "response_offdiag_rmse": 0.021499226851004846,
+      "max_moment_quadrature_difference": 6.005482897364356e-07,
+      "variance_equalized": {
+        "ari": 0.1995536544541566,
+        "nmi": 0.2707706618835563,
+        "accuracy": 0.5583333333333333,
+        "misclassification": 0.44166666666666665,
+        "fixed": 0.8333333333333334,
+        "covariance": 0.7,
+        "brier": 0.7595151638027128,
+        "confusion": [
+          [
+            17,
+            9,
+            5,
+            0
+          ],
+          [
+            10,
+            10,
+            0,
+            4
+          ],
+          [
+            7,
+            2,
+            21,
+            7
+          ],
+          [
+            3,
+            0,
+            6,
+            19
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    }
+  },
+  "4": {
+    "A": {
+      "response_mean_rmse": 0.06200995027143057,
+      "response_variance_rmse": 0.013208278424227263,
+      "response_offdiag_rmse": 0.023068213397327862,
+      "max_moment_quadrature_difference": 1.1440149890740159e-06,
+      "variance_equalized": {
+        "ari": 0.1388046522747783,
+        "nmi": 0.20434805531548703,
+        "accuracy": 0.475,
+        "misclassification": 0.525,
+        "fixed": 0.7416666666666667,
+        "covariance": 0.7,
+        "brier": 0.8114349241060914,
+        "confusion": [
+          [
+            20,
+            8,
+            4,
+            3
+          ],
+          [
+            6,
+            10,
+            1,
+            8
+          ],
+          [
+            14,
+            0,
+            17,
+            5
+          ],
+          [
+            1,
+            1,
+            12,
+            10
+          ]
+        ],
+        "max_achieved_variance_difference": 2.6645352591003757e-15
+      }
+    },
+    "B": {
+      "response_mean_rmse": 0.09757210120596266,
+      "response_variance_rmse": 0.022411161906195482,
+      "response_offdiag_rmse": 0.02908808109891242,
+      "max_moment_quadrature_difference": 1.567843674332714e-07,
+      "variance_equalized": {
+        "ari": 0.13785399152887506,
+        "nmi": 0.20410698730887245,
+        "accuracy": 0.39166666666666666,
+        "misclassification": 0.6083333333333333,
+        "fixed": 0.6666666666666666,
+        "covariance": 0.625,
+        "brier": 0.9992788950936595,
+        "confusion": [
+          [
+            5,
+            8,
+            20,
+            2
+          ],
+          [
+            10,
+            7,
+            7,
+            1
+          ],
+          [
+            0,
+            1,
+            22,
+            13
+          ],
+          [
+            1,
+            7,
+            3,
+            13
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    },
+    "C": {
+      "response_mean_rmse": 0.09745070824129425,
+      "response_variance_rmse": 0.02805604501990412,
+      "response_offdiag_rmse": 0.023318324404471125,
+      "max_moment_quadrature_difference": 6.525533216561463e-07,
+      "variance_equalized": {
+        "ari": 0.22227842758825872,
+        "nmi": 0.3337065406202705,
+        "accuracy": 0.5416666666666666,
+        "misclassification": 0.4583333333333333,
+        "fixed": 0.7333333333333333,
+        "covariance": 0.7666666666666667,
+        "brier": 0.752540015427125,
+        "confusion": [
+          [
+            8,
+            6,
+            21,
+            0
+          ],
+          [
+            2,
+            19,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            25,
+            11
+          ],
+          [
+            0,
+            7,
+            4,
+            13
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    },
+    "D": {
+      "response_mean_rmse": 0.09369735684755459,
+      "response_variance_rmse": 0.026129048417202323,
+      "response_offdiag_rmse": 0.02253140065767631,
+      "max_moment_quadrature_difference": 1.906370181159467e-07,
+      "variance_equalized": {
+        "ari": 0.23597228456449237,
+        "nmi": 0.33167005116577875,
+        "accuracy": 0.44166666666666665,
+        "misclassification": 0.5583333333333333,
+        "fixed": 0.675,
+        "covariance": 0.725,
+        "brier": 0.8571520848772405,
+        "confusion": [
+          [
+            23,
+            7,
+            0,
+            5
+          ],
+          [
+            3,
+            6,
+            0,
+            16
+          ],
+          [
+            18,
+            1,
+            16,
+            1
+          ],
+          [
+            1,
+            0,
+            15,
+            8
+          ]
+        ],
+        "max_achieved_variance_difference": 1.7763568394002505e-15
+      }
+    }
+  },
+  "5": {
+    "A": {
+      "response_mean_rmse": 0.04563023691382382,
+      "response_variance_rmse": 0.01071067672548398,
+      "response_offdiag_rmse": 0.0183227874044839,
+      "max_moment_quadrature_difference": 3.703287118628218e-07,
+      "variance_equalized": {
+        "ari": 0.3631843169345268,
+        "nmi": 0.40257038272469325,
+        "accuracy": 0.6583333333333333,
+        "misclassification": 0.3416666666666667,
+        "fixed": 0.8916666666666667,
+        "covariance": 0.7333333333333333,
+        "brier": 0.5066951092419595,
+        "confusion": [
+          [
+            22,
+            8,
+            3,
+            2
+          ],
+          [
+            8,
+            13,
+            1,
+            7
+          ],
+          [
+            0,
+            0,
+            32,
+            6
+          ],
+          [
+            0,
+            0,
+            6,
+            12
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    },
+    "B": {
+      "response_mean_rmse": 0.056405272117281864,
+      "response_variance_rmse": 0.016125817850836492,
+      "response_offdiag_rmse": 0.018366469178033244,
+      "max_moment_quadrature_difference": 2.536234508798696e-07,
+      "variance_equalized": {
+        "ari": 0.3905854021161094,
+        "nmi": 0.4392108170612731,
+        "accuracy": 0.7,
+        "misclassification": 0.3,
+        "fixed": 0.9083333333333333,
+        "covariance": 0.7833333333333333,
+        "brier": 0.4602231380201675,
+        "confusion": [
+          [
+            21,
+            9,
+            5,
+            0
+          ],
+          [
+            1,
+            26,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            28,
+            8
+          ],
+          [
+            0,
+            3,
+            6,
+            9
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    },
+    "C": {
+      "response_mean_rmse": 0.05942900591482155,
+      "response_variance_rmse": 0.01680343441875371,
+      "response_offdiag_rmse": 0.014793692491557752,
+      "max_moment_quadrature_difference": 2.763492971680215e-07,
+      "variance_equalized": {
+        "ari": 0.4324448092990079,
+        "nmi": 0.45949705885688835,
+        "accuracy": 0.7333333333333333,
+        "misclassification": 0.26666666666666666,
+        "fixed": 0.9166666666666666,
+        "covariance": 0.8083333333333333,
+        "brier": 0.36888396475473934,
+        "confusion": [
+          [
+            23,
+            6,
+            6,
+            0
+          ],
+          [
+            2,
+            24,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            31,
+            6
+          ],
+          [
+            0,
+            1,
+            7,
+            10
+          ]
+        ],
+        "max_achieved_variance_difference": 1.7763568394002505e-15
+      }
+    },
+    "D": {
+      "response_mean_rmse": 0.07735089286573785,
+      "response_variance_rmse": 0.022708995419261253,
+      "response_offdiag_rmse": 0.016599764003444647,
+      "max_moment_quadrature_difference": 2.427401197407919e-07,
+      "variance_equalized": {
+        "ari": 0.35980213774298553,
+        "nmi": 0.4076906322916057,
+        "accuracy": 0.6833333333333333,
+        "misclassification": 0.31666666666666665,
+        "fixed": 0.8666666666666667,
+        "covariance": 0.7833333333333333,
+        "brier": 0.4652418558321524,
+        "confusion": [
+          [
+            22,
+            7,
+            6,
+            0
+          ],
+          [
+            2,
+            26,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            27,
+            8
+          ],
+          [
+            0,
+            6,
+            5,
+            7
+          ]
+        ],
+        "max_achieved_variance_difference": 2.220446049250313e-15
+      }
+    }
+  }
+}

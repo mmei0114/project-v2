@@ -372,6 +372,8 @@ Scrambled Sobol importance quadrature with conditional Student-$t$ geometry comp
 
 \ifdefined\HybridN
 \input{formal-hybrid-results.tex}
+\IfFileExists{generated/shared-subspace-results.tex}{\input{shared-subspace.tex}}{}
+\IfFileExists{generated/oracle-attribution.tex}{\input{oracle-attribution.tex}}{}
 \section{Archived experiment and controls}
 \else
 \section{Experimental results}
