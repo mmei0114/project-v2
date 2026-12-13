@@ -442,4 +442,6 @@ The [count recovery archive](results/period3-final-count-recovery/README.md) con
 
 ### Four-class Bayesian separation study
 
+The [original VB comparison](research-notes/grid-vb-separation/REPO-VB.md) calls the unchanged `src/vb.py` estimator and evaluates simple averaging of fixed effects and covariance matrices on the original four-class design.
+
 The [grid VB study](research-notes/grid-vb-separation/README.md) pairs the original 50-visit binary model with four alternative separation scenarios. It evaluates training-only spectral preprocessing, row and column shrinkage, and an independent replication on new seeds. The study keeps the archived MCEM implementation and results unchanged.

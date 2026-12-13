@@ -1,0 +1,236 @@
+{
+  "start": "default",
+  "best": {
+    "smooth": true,
+    "row": 0.125,
+    "column": 1.0,
+    "score": -29.535332046824863,
+    "stage": 3
+  },
+  "grid": [
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 0.0,
+      "score": -29.61751152338068,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 0.5,
+      "score": -29.63346171976997,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 1.0,
+      "score": -29.676084969491967,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.5,
+      "column": 0.0,
+      "score": -29.72099416156358,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.5,
+      "column": 0.5,
+      "score": -29.73201361538356,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.5,
+      "column": 1.0,
+      "score": -29.768271598609644,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 1.0,
+      "column": 0.0,
+      "score": -30.083680200106016,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 1.0,
+      "column": 0.5,
+      "score": -30.07115206469166,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 1.0,
+      "column": 1.0,
+      "score": -30.083391198589293,
+      "stage": 1
+    },
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 0.25,
+      "score": -29.607348059412008,
+      "stage": 2
+    },
+    {
+      "smooth": false,
+      "row": 0.25,
+      "column": 0.0,
+      "score": -29.630603792479672,
+      "stage": 2
+    },
+    {
+      "smooth": false,
+      "row": 0.25,
+      "column": 0.25,
+      "score": -29.620485184864204,
+      "stage": 2
+    },
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 0.125,
+      "score": -29.609744840669237,
+      "stage": 3
+    },
+    {
+      "smooth": false,
+      "row": 0.0,
+      "column": 0.375,
+      "score": -29.629430501357167,
+      "stage": 3
+    },
+    {
+      "smooth": false,
+      "row": 0.125,
+      "column": 0.125,
+      "score": -29.60671928604179,
+      "stage": 3
+    },
+    {
+      "smooth": false,
+      "row": 0.125,
+      "column": 0.25,
+      "score": -29.604230212830874,
+      "stage": 3
+    },
+    {
+      "smooth": false,
+      "row": 0.125,
+      "column": 0.375,
+      "score": -29.625970040499,
+      "stage": 3
+    },
+    {
+      "smooth": true,
+      "row": 0.0,
+      "column": 0.0,
+      "score": -29.61751152338068,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.0,
+      "column": 0.5,
+      "score": -29.565906868637835,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.0,
+      "column": 1.0,
+      "score": -29.536682101514014,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.5,
+      "column": 0.0,
+      "score": -29.72099416156358,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.5,
+      "column": 0.5,
+      "score": -29.67188884582447,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.5,
+      "column": 1.0,
+      "score": -29.640832484650442,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 1.0,
+      "column": 0.0,
+      "score": -30.083680200106016,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 1.0,
+      "column": 0.5,
+      "score": -30.009682315229686,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 1.0,
+      "column": 1.0,
+      "score": -29.96395056336125,
+      "stage": 1
+    },
+    {
+      "smooth": true,
+      "row": 0.0,
+      "column": 0.75,
+      "score": -29.557512351787704,
+      "stage": 2
+    },
+    {
+      "smooth": true,
+      "row": 0.25,
+      "column": 0.75,
+      "score": -29.574350714158516,
+      "stage": 2
+    },
+    {
+      "smooth": true,
+      "row": 0.25,
+      "column": 1.0,
+      "score": -29.552448783715466,
+      "stage": 2
+    },
+    {
+      "smooth": true,
+      "row": 0.0,
+      "column": 0.875,
+      "score": -29.53842655408556,
+      "stage": 3
+    },
+    {
+      "smooth": true,
+      "row": 0.125,
+      "column": 0.875,
+      "score": -29.537555267726443,
+      "stage": 3
+    },
+    {
+      "smooth": true,
+      "row": 0.125,
+      "column": 1.0,
+      "score": -29.535332046824863,
+      "stage": 3
+    }
+  ]
+}
