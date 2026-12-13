@@ -439,3 +439,7 @@ The final primary cohort is frozen at 100 replications. The [extension archive](
 ### Period-3 count-response recovery and review
 
 The [count recovery archive](results/period3-final-count-recovery/README.md) contains the original count preflight diagnostics, targeted numerical tests, and follow-up validation. The [self-contained review](results/period3-final-extension/reports/COMPREHENSIVE_REVIEW.md) compiles the frozen primary study, sensitivity analyses, baselines, multi-start runs, and VB comparisons.
+
+### Four-class Bayesian separation study
+
+The [grid VB study](research-notes/grid-vb-separation/README.md) pairs the original 50-visit binary model with four alternative separation scenarios. It evaluates training-only spectral preprocessing, row and column shrinkage, and an independent replication on new seeds. The study keeps the archived MCEM implementation and results unchanged.
