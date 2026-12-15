@@ -1,0 +1,61 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage{lmodern}
+\usepackage[round,authoryear]{natbib}
+\pdfstringdefDisableCommands{\def\translate#1{#1}}
+\usetheme{default}
+\definecolor{Ink}{HTML}{112F40}
+\definecolor{Teal}{HTML}{007E80}
+\definecolor{Mist}{HTML}{ECEFF0}
+\definecolor{Slate}{HTML}{486273}
+\definecolor{Ochre}{HTML}{AA6329}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{frametitle}{fg=Ink,bg=white}
+\setbeamercolor{block title}{fg=white,bg=Ink}
+\setbeamercolor{block body}{fg=Ink,bg=Mist}
+\setbeamercolor{footline}{fg=Slate,bg=white}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{bibliography item}[text]
+\setbeamerfont{bibliography entry author}{size=\small}
+\setbeamerfont{bibliography entry title}{size=\small}
+\setbeamerfont{bibliography entry location}{size=\footnotesize}
+\setbeamercolor{bibliography entry location}{fg=Slate}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamertemplate{frametitle}{
+  \vskip1.4mm
+  \usebeamerfont{frametitle}\insertframetitle\par\vskip1mm}
+\setbeamertemplate{footline}{\leavevmode
+  \begin{beamercolorbox}[wd=\paperwidth,ht=3.1ex,dp=1.5ex,leftskip=8mm,rightskip=8mm]{footline}
+  \scriptsize\insertsectionhead\hfill\hyperlink{contents}{\textcolor{Teal}{Outline}}\hspace{5mm}\insertframenumber
+  \end{beamercolorbox}}
+\hypersetup{colorlinks=true,urlcolor=Teal,linkcolor=Teal,citecolor=Teal,
+  pdftitle={Clustering Discrete Longitudinal Data with Mixtures of Generalized Linear Mixed Models}}
+\graphicspath{{final-assets/}}
+\newcommand{\E}{\operatorname{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Tr}{^{\mathsf T}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\citework}[1]{\citeauthor{#1}~(\citeyear{#1})}
+\newcommand{\FN}[1]{\par\vspace{1.7mm}{\footnotesize\color{Slate}#1\par}}
+\newcommand{\fig}[2][.97]{{\centering\includegraphics[width=#1\textwidth,height=.62\textheight,keepaspectratio]{#2}\par}}
+\newcommand{\widefig}[2][.98]{{\centering\includegraphics[width=#1\textwidth,height=.70\textheight,keepaspectratio]{#2}\par}}
+\makeatletter
+\newcommand{\tbl}[1]{\@@input final-assets/#1.tex }
+\makeatother
+\newcommand{\met}[1]{\begin{center}\small\begin{tabular}{lrrrr}\toprule
+Metric & Mean & SD & MCSE & 95\% MC interval\\\midrule
+\tbl{#1}\bottomrule\end{tabular}\end{center}}
+\newcommand{\familytbl}[1]{\begin{center}\small\begin{tabular}{lrrr}\toprule
+Metric & Bernoulli & Poisson & NB2\\\midrule
+\tbl{#1}\bottomrule\end{tabular}\end{center}}
+\newcommand{\fulltitle}{Clustering Discrete Longitudinal Data with Mixtures of Generalized Linear Mixed Models}
+\title{\fulltitle}
+\subtitle{Bayesian Statistics Project}
+\renewcommand{\arraystretch}{1.13}
+\makeatletter\@namedef{ver@epstopdf-base.sty}{2020/01/01}\makeatother\setbeamertemplate{footline}{\hfill\scriptsize Bayesian extension\quad\insertframenumber\hspace*{8mm}\vskip2mm}
+\begin{document}
+\input{final-bayes.tex}
+\end{document}
